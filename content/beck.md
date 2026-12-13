@@ -5,32 +5,32 @@ category: people
 tags:
   - people
   - protagonist
-sessions: [1, 2, 3, 4, 5, 81, 82, 83, 84, 85, 86]
-last_updated: 2026-11-23
+sessions: [1, 2, 3, 4, 5, 80, 81, 82, 83, 84, 85, 86, 87, 88]
+last_updated: 2026-12-13
 ---
 # Beck
 
 **Summary**: High-society psychological profiler from [[kidderminster|Kidderminster]] who serves as medical specialist, interrogator, and social engineer for the crew.
 
-**Last updated**: 2026-11-23
+**Last updated**: 2026-12-13
 
 ---
 
 ## Background & Demographics
 
-Beck originates from [[kidderminster|Kidderminster]] (1227), the high-technology subsector capital of the Sanlucar subsector (Sessions 1–5). Coming from an elite social stratum and high-tech world, she enjoys advanced Imperial medical and cellular rejuvenation benefits: although chronologically 55 years old, she physically appears to be 30 (Sessions 1–5).
+Beck originates from [[kidderminster|Kidderminster]] (1227), the high-technology subsector capital of the Sanlucar subsector (Sessions 1â€“5). Coming from an elite social stratum and high-tech world, she enjoys advanced Imperial medical and cellular rejuvenation benefits: although chronologically 55 years old, she physically appears to be 30 (Sessions 1â€“5).
 
-Following the loss of her regular professional position, Beck entered corporate espionage alongside [[asher|Asher]], [[isambard|Isambard]], and [[sarik|Sarik]] (Sessions 1–5).
+Following the loss of her regular professional position, Beck entered corporate espionage alongside [[asher|Asher]], [[isambard|Isambard]], and [[sarik|Sarik]] (Sessions 1â€“5).
 
 ## Operational Role
 
 Beck specializes in psychological profiling, behavior reading, and subtle interrogation:
-- **Cover Identity**: Posed as an incoming medical officer at [[kc-station|K.C. Station]] on [[mirassol|Mirassol]] (Sessions 1–5).
-- **Station Deployment**: Stationed in the Redshed, managing the medical bay and interacting with personnel in common recreational areas (Sessions 1–5).
-- **Techniques**: Utilized psychological manipulation, emotional profiling, and genuine rapport-building to extract intelligence regarding station activities and personnel movements (Sessions 1–5).
+- **Cover Identity**: Posed as an incoming medical officer at [[kc-station|K.C. Station]] on [[mirassol|Mirassol]] (Sessions 1â€“5).
+- **Station Deployment**: Stationed in the Redshed, managing the medical bay and interacting with personnel in common recreational areas (Sessions 1â€“5).
+- **Techniques**: Utilized psychological manipulation, emotional profiling, and genuine rapport-building to extract intelligence regarding station activities and personnel movements (Sessions 1â€“5).
 
 - **Manipulation of Dr. Dumont**: Circa Day 32-1105, Beck expertly manipulated station Chief Medical Officer [[elena-dumont|Elena Dumont]], appealing to her career ambition and anxiety over corporate reputation to secure official secret authorization for a nighttime search party, providing cover to enter the [[mirassol-pyramid|Mirassol Pyramid]] (Session 6).
-- **Cognitive Risk Assessment**: Calculated psychological decay rates under the pyramid's psionic emissions, determining the crew had only a 60–120 minute window before lapsing into violent insanity (Session 6).
+- **Cognitive Risk Assessment**: Calculated psychological decay rates under the pyramid's psionic emissions, determining the crew had only a 60â€“120 minute window before lapsing into violent insanity (Session 6).
 
 - **Neurological Diagnosis & Contagion Ruse**: On Day 35-1105, Beck analyzed team blood and imaging diagnostics, discovering that psionic exposure had left [[isambard|Isambard]] and [[sarik|Sarik]] with latent neural instability carrying a 1-in-36 daily chance of temporary insanity (Session 8). To bypass incoming corporate investigators, she convinced Base Manager [[tricia-schelling|Tricia Schelling]] and Dr. [[elena-dumont|Elena Dumont]] that deceased mechanic [[liam|Liam]]'s body was a bio-hazard requiring immediate evacuation, securing early shuttle launch to [[romentino|Romentino]] (Session 8).
 
@@ -56,7 +56,7 @@ On Day 47-1105, Beck received an urgent comms call from [[commodore-koroleva|Com
 
 ## Tactical Deduction and Augmentation Clinic
 
-During the Csabai Palace investigation on Day 57-1105, Beck coordinated the clandestine search of [[vivienne-lacroix|Vivienne LaCroix]]'s suite, providing the crucial radio directive to inspect behind hung wall art that led to [[asher|Asher]] recovering the stolen [[beaugard-painting|Beaugard Painting]] (Sessions 22–23). Following the mission, Beck attended the grand palace ball and underwent a month of intensive physical enhancement at [[viscount-rittenhouse|Viscount Rittenhouse of Csabai]]'s private augmentation clinic (Sessions 22–23).
+During the Csabai Palace investigation on Day 57-1105, Beck coordinated the clandestine search of [[vivienne-lacroix|Vivienne LaCroix]]'s suite, providing the crucial radio directive to inspect behind hung wall art that led to [[asher|Asher]] recovering the stolen [[beaugard-painting|Beaugard Painting]] (Sessions 22â€“23). Following the mission, Beck attended the grand palace ball and underwent a month of intensive physical enhancement at [[viscount-rittenhouse|Viscount Rittenhouse of Csabai]]'s private augmentation clinic (Sessions 22â€“23).
 
 ## Counter-Ambush at Berth 17 and The Doves
 
@@ -64,11 +64,11 @@ Discharged from the Rittenhouse Clinic on Day 89-1105, Beck discovered the poiso
 
 ## Investigation on Cal's Dream and Travel to Apex
 
-On Day 90-1105, Beck inspected ***[[cals-dream|Cal's Dream]]*** at Berth 17, coordinating with [[lt-tony-mcintyre|Lt. Tony McIntyre]] following the discovery of three murdered crew members (Session 25). Beck negotiated with royal attaché [[margaux-evans|Margaux Evans]] to obtain library clearance for [[asher|Asher]] at [[csabai-palace|Csabai Palace]], and traveled to the floating city of [[apex|Apex]] on Day 91 to investigate the regional offices of [[ling-standard-products|Ling Standard Products]] (Session 25).
+On Day 90-1105, Beck inspected ***[[cals-dream|Cal's Dream]]*** at Berth 17, coordinating with [[lt-tony-mcintyre|Lt. Tony McIntyre]] following the discovery of three murdered crew members (Session 25). Beck negotiated with royal attachÃ© [[margaux-evans|Margaux Evans]] to obtain library clearance for [[asher|Asher]] at [[csabai-palace|Csabai Palace]], and traveled to the floating city of [[apex|Apex]] on Day 91 to investigate the regional offices of [[ling-standard-products|Ling Standard Products]] (Session 25).
 
 ## Unmasking the Witchfinder and LSP Corporate Detention
 
-On Days 91–92-1105, Beck investigated [[darnes|Darnes]] at [[ling-standard-products|Ling Standard Products]] headquarters in [[apex|Apex]], unmasking his background as the "Witchfinder General" and deducing that he possessed [[psionics|psionic telepathic abilities]] (Session 26). Arriving for an appointment with Darnes on the evening of Day 92, Beck was locked into a secure room and placed under corporate detention by two armed LSP Corporate Security Agents demanding answers regarding the assassination plot against Darnes (Session 26).
+On Days 91â€“92-1105, Beck investigated [[darnes|Darnes]] at [[ling-standard-products|Ling Standard Products]] headquarters in [[apex|Apex]], unmasking his background as the "Witchfinder General" and deducing that he possessed [[psionics|psionic telepathic abilities]] (Session 26). Arriving for an appointment with Darnes on the evening of Day 92, Beck was locked into a secure room and placed under corporate detention by two armed LSP Corporate Security Agents demanding answers regarding the assassination plot against Darnes (Session 26).
 
 ## Debrief with LSP Security and Exposing The Doves
 
@@ -124,11 +124,11 @@ When Sky drew a knife as Julie exited, Beck commanded her to stand down, preserv
 
 On the morning of Day 132-1105, following an encrypted tip from [[julie|Julie]], Beck and [[sarik|Sarik]] moved on foot to the [[stardust-casino|Stardust Casino]] to investigate allegations that its owner had tried to contract an assassination on [[conde-borbon|Conde Borbon]] (Session 50). After waiting through a delay imposed by security head [[vince|Vince]], Beck and Sarik interviewed casino owner [[ortega-frey|Ortega Frey]], who confirmed past efforts to set up a meeting with Borbon but denied current involvement.
 
-Reconnecting with broker [[stadler|Stadler]] in the coffee shop, Beck negotiated a down payment to learn the whereabouts of Borbon's best friend, [[rico-mathers|Rico Mathers]] (Session 50). Taking rail transit to the Homestead Apartments in Jonestown, Beck defused local civilian tension caused by Sarik displaying his knife and hired a guide to find Rico's flat. Interrogating Rico, Beck confirmed Borbon was now an independent narcotics dealer and deduced that an earlier visitor—a "big guy in an orange suit"—was an operative from rival mercenary band [[hunters-heroes|Hunter's Heroes]] (Session 50).
+Reconnecting with broker [[stadler|Stadler]] in the coffee shop, Beck negotiated a down payment to learn the whereabouts of Borbon's best friend, [[rico-mathers|Rico Mathers]] (Session 50). Taking rail transit to the Homestead Apartments in Jonestown, Beck defused local civilian tension caused by Sarik displaying his knife and hired a guide to find Rico's flat. Interrogating Rico, Beck confirmed Borbon was now an independent narcotics dealer and deduced that an earlier visitorâ€”a "big guy in an orange suit"â€”was an operative from rival mercenary band [[hunters-heroes|Hunter's Heroes]] (Session 50).
 
 ## Bonding with Rico & The Cafe Dimitri Infiltration
 
-At 4:15 PM on Day 132, Beck spent several hours bonding with Rico over video games in his apartment, gaining his trust and learning that Borbon had gone into hiding without a comms phone after witnessing Louise Soto's shooting (Session 51). Rico identified a [[zero-g-vipers|Zero-G Vipers]] hangout, [[cafe-dimitri|Cafe Dimitri]], linked to a contact named [[montanez|Montañez]]. En route to Dimitri's, Beck contacted journalist [[risiano-tiler|Risiano Tiler]], who confirmed the venue was an active Vipers enforcement hub.
+At 4:15 PM on Day 132, Beck spent several hours bonding with Rico over video games in his apartment, gaining his trust and learning that Borbon had gone into hiding without a comms phone after witnessing Louise Soto's shooting (Session 51). Rico identified a [[zero-g-vipers|Zero-G Vipers]] hangout, [[cafe-dimitri|Cafe Dimitri]], linked to a contact named [[montanez|MontaÃ±ez]]. En route to Dimitri's, Beck contacted journalist [[risiano-tiler|Risiano Tiler]], who confirmed the venue was an active Vipers enforcement hub.
 
 At 7:30 PM, Beck set up surveillance overwatch across from Cafe Dimitri while Sarik searched the building, discovering three executed corpses (Session 51). Using his scanner, Beck detected unsecured hostile communications monitoring both the cafe and his position. When two hostiles equipped with psionic shield headsets approached down the street, Beck and Sarik utilized a foam fire extinguisher to lay down a smoke screen, escaping cleanly into the Jonestown alleys with an unpowered laptop and recovered documents (Session 51).
 
@@ -158,15 +158,15 @@ On Day 133-1105, Beck received a call from Palmas summoning BIAS CCR to a nearby
 At the [[stardust-casino|Stardust Casino]] fourth-floor charity gala on the evening of Day 133-1105, Beck leveraged her high-society social background to navigate the Grand Ballroom (Session 55):
 - **Eavesdropping on VIP Comms**: Utilizing her neural communication implant, Beck monitored internal radio feeds, detecting the arrival of [[ortega-frey|Ortega Frey]] and observing that [[orslo-jollynn|Marie Orslo Jollynn]] kept her phone constantly in hand while protected by [[the-man-with-the-gun|The Man With The Gun]].
 - **VIP Enclosure Rejection**: When Beck attempted to access the cordoned VIP lounge to get close to Jollynn, an on-duty police officer denied her entry.
-- **Uncovering the Midnight Flight**: Intercepting comms from Jollynn's executive assistant, Beck discovered orders directing a starship crew to prepare for an immediate off-world departure that night. Beck identified the assistant's data tablet—containing flight manifests and route itineraries—as the mission's primary target, orchestrating a plan with the team to lure the assistant backstage under the guise of consulting event planner [[javier|Javier]] (Session 55).
+- **Uncovering the Midnight Flight**: Intercepting comms from Jollynn's executive assistant, Beck discovered orders directing a starship crew to prepare for an immediate off-world departure that night. Beck identified the assistant's data tabletâ€”containing flight manifests and route itinerariesâ€”as the mission's primary target, orchestrating a plan with the team to lure the assistant backstage under the guise of consulting event planner [[javier|Javier]] (Session 55).
 
-## The Jollynn Estate Ambush, Safe Heist & Bounty Closure (Session 56–57)
+## The Jollynn Estate Ambush, Safe Heist & Bounty Closure (Session 56â€“57)
 
-On the night of Day 133-1105, Beck monitored Marie Orslo Jollynn at the gala until 8:30 PM, then sprinted on foot to Jollynn's gated mansion to rendezvous with the assault team (Sessions 56–57):
+On the night of Day 133-1105, Beck monitored Marie Orslo Jollynn at the gala until 8:30 PM, then sprinted on foot to Jollynn's gated mansion to rendezvous with the assault team (Sessions 56â€“57):
 - **Hovercart Ambush**: As the arriving hovercart carrying Jollynn pulled up, Beck smashed the side window, commanding the occupants to exit. When the assistant opened fire and wounded Beck, Beck returned fire, severely injuring her before Sarik finished her off.
 - **Recovering the ACR & Safe Blasting**: Led by intelligence from subdued maid [[isabel|Isabel]], Beck discovered the secret room behind the library bookcase, recovering an Advanced Combat Rifle (ACR). As police sirens approached, Beck used the ACR to blast open the concealed safe, seizing **Cr 65,000** in hard currency.
 - **Tunnel Escape & Maid Bribe**: Beck led the team's escape through the subterranean tunnel emerging in a public park, paying Isabel Cr 10,000 to guarantee her silence and safe flight.
-- **Closing the Stratemeyer Contract**: Collaborating with [[palmas|Palmas]] on a 50/50 evidence pool, Beck and the crew submitted proof of Jollynn's death to attorney [[ridpath|Ridpath]], netting **Cr 800,000** from [[yandee|Demon Prince Yandee]]. Decrypted logs confirmed escaped bank president [[tora-takanabe|Tora Takanabe]] was the informant "The President," allowing the crew to set their sights on [[eternity-station|Eternity Station]] and [[metropolis-station|Project Metropolis]] (Sessions 56–57).
+- **Closing the Stratemeyer Contract**: Collaborating with [[palmas|Palmas]] on a 50/50 evidence pool, Beck and the crew submitted proof of Jollynn's death to attorney [[ridpath|Ridpath]], netting **Cr 800,000** from [[yandee|Demon Prince Yandee]]. Decrypted logs confirmed escaped bank president [[tora-takanabe|Tora Takanabe]] was the informant "The President," allowing the crew to set their sights on [[eternity-station|Eternity Station]] and [[metropolis-station|Project Metropolis]] (Sessions 56â€“57).
 
 ## Eternity Station Sabbatical & Metropolis Preparation (Session 58)
 During the seven-week preparation period on [[eternity-station|Eternity Station]] under [[yandee|Demon Prince Yandee's]] hospitality (Session 58):
@@ -278,7 +278,7 @@ On Day 192+ (Session 75):
 - **Marbles Analysis**: Inspected a recovered bag of Precursor metallic marbles during downtime aboard the starship.
 
 ## Loading Dock Encampment, Comms Interception & Exposing the Psalmist Bluff (Session 76)
-During Days 201–206 aboard *The Raconteur* in the Loading Dock (Session 76):
+During Days 201â€“206 aboard *The Raconteur* in the Loading Dock (Session 76):
 - **Advocating Intelligence Gathering**: Advocated spending a full week analyzing station intelligence and blueprints rather than rushing into an immediate assault on Level 3, reviewing station layouts with [[kira|Kira]].
 - **Investigating Kilroy's Silence**: Attempted to establish contact with Commander Kilroy following the arrival of her courier shuttle; discovered Kilroy had vanished and was being replaced by the hostile naval officer [[conway|Officer Conway]].
 - **Intercepting Psalmist Communications**: While monitoring station transmissions, successfully intercepted private communications between [[monarch|Monarch]] and the Psalmist fleet. The transmissions proved that the Psalmists felt betrayed by Monarch and had begun a full tactical retreat, exposing their boarding threats against the *Raconteur* as an empty bluff.
@@ -286,7 +286,7 @@ During Days 201–206 aboard *The Raconteur* in the Loading Dock (Session 76):
 ## Brain-Scan Data Exfiltration, Corporate Propaganda & Drone Surveillance (Session 77)
 On Day 208 during the incursion through Micro-Hangar C-118 toward the nuclear warhead (Session 77):
 - **Equipment & Radio Intercepts**: Carried the Iris Opener; monitored external communications to confirm partial Psalmist evacuations while stragglers remained trapped inside.
-- **Brain-Scan Purge**: Collaborated with Asher in Micro-Hangar C-118 to discover that docked scout ships held complete digitized brain scans of hundreds of individuals—including their own full cognitive personalities. Helped copy the archives to Asher's computer and scrubbed the shipboard files.
+- **Brain-Scan Purge**: Collaborated with Asher in Micro-Hangar C-118 to discover that docked scout ships held complete digitized brain scans of hundreds of individualsâ€”including their own full cognitive personalities. Helped copy the archives to Asher's computer and scrubbed the shipboard files.
 - **Looky-Loo Sensor Detection**: Her "Looky-Loo" sensor system detected nearby Psalmist radio transmissions outside the Seminar Room, alerting the squad prior to Isambard's frag grenade strike.
 - **Hacking Wu-Ketai Presentation**: In the Seminar Room, accessed station presentation systems, discovering Wu-Ketai corporate slide decks reassuring investors that Metropolis was functioning normally and denying shutdown plans.
 - **Drone Recon in Inspection Booth**: Flew a scout drone into the zero-g Inspection Booth, spotting fresh blood droplets and identifying a wounded Psalmist hiding by the quarantine hatch for Sarik to eliminate.
@@ -305,7 +305,7 @@ On Day 208 during the station-wide evacuation (Session 79):
 - **Conway Parley Support**: Supported Isambard's negotiation with Officer Officer Conway, backing the artifact selection draft and the protection of Kira.
 - **Transponder-Silent Escape**: Monitored comms and sensor evasion as the *Raconteur* plunged into the asteroid belt with transponders disabled, watching the nuclear detonation obliterate Metropolis Station.
 
-## Tutin Planning & Outfitting (Sessions 81–82)
+## Tutin Planning & Outfitting (Sessions 81â€“82)
 
 For the [[dr-pearson|Dr. Pearson]] rescue, Beck takes the direct climbing route to [[the-ranch-near-hampton|the ranch]] alone, aiming to arrive a day early, scout it and report by communicator. She noted the ranch's climbable walls and flat roof, and her looky-loo can intercept unencrypted radio traffic or detect encrypted transmissions (Session 81). Her contact in [[duchess-margaret|the Duchess]]'s inner circle, [[elsa-fisher|Elsa Fisher]], is on [[kidderminster|Kidderminster]], and Beck wants to return there to update her contacts (Session 81). The [[heavy-marbles|Heavy Marbles]] and a beetle artifact have gone to [[lord-baltimore|Lord Baltimore]], and Beck no longer holds Data Drive 73 (Session 81).
 
@@ -331,10 +331,25 @@ As keeper of the shared funds, Beck paid Cr 10,000 each to [[isambard|Isambard]]
 
 ## The Assault (Session 86)
 
-- **René:** She assessed the captured [[rene-desjardins|René Desjardins]] over the walkie-talkie and said he was already frightened (Session 86).
+- **RenÃ©:** She assessed the captured [[rene-desjardins|RenÃ© Desjardins]] over the walkie-talkie and said he was already frightened (Session 86).
 - **The plan:** She and [[sky|Sky]] would cover the northern terrace from the hill. Beck kept a gas mask for herself and had six more to distribute, and lent [[isambard|Isambard]] her chameleon suit. Both firing teams were to open on her first shot (Session 86).
 - **The failed shutdown:** Beck pressed the switch intended to shut down the ranch systems, but the cameras remained active. She told Sky to use automatic fire (Session 86).
 - **The fight:** Her armor-piercing round badly wounded **Aronis** without dropping him; she and Sky fired on him again after the breach, and after her final round he appeared dead. She also fired two concussion rounds at an upstairs bedroom window; the first did not enter and the second went over the building. She heard sounds beneath them (Session 86).
+
+## The Fight Inside the House (Session 87)
+
+- **The window:** She clarified that she had removed a window earlier with her rifle, rather than throwing anything into the room, and that the crew believed it was **Duquette** who usually stayed in that bedroom (Session 87).
+- **Gas and concussion:** She reminded the crew they had gas masks, then fired a concussion round through the opening toward the bedroom (Session 87).
+- **Into the house:** She came down the hill, moved closer to the great room, and entered the house as the fighting ended. With the ranch taken, she volunteered to sweep the second floor (Session 87).
+
+## Aftermath & the Voyage (Session 88)
+
+- **Wounded:** Her foot was bleeding when the crew checked for wounds after the fight (Session 88).
+- **The safe:** She found the safe holding the ranch's ownership papers, which [[asher|Asher]] took (Session 88).
+- **The nuke:** She valued the pocket nuke found on the ranch at Cr 250,000 (Session 88).
+- **RenÃ©:** She judged [[rene-desjardins|RenÃ© Desjardins]] honest and a low-level criminal (Session 88).
+- **Dr. Pearson:** She continued speaking with [[dr-pearson|Dr. Pearson]] through the jump to [[kidderminster|Kidderminster]], learning his account of the three tribes of [[the-ancients|the Ancients]] and how he came to be at the ranch (Session 88).
+- **The belts:** She opposed handing the [[nanite-belt|nanite belts]] over to [[lord-baltimore|Lord Baltimore]] (Session 88).
 
 ## Related pages
 
@@ -404,7 +419,7 @@ As keeper of the shared funds, Beck paid Cr 10,000 each to [[isambard|Isambard]]
 - [[omni|Omni]]
 - [[freeport|Park 32]]
 - [[cafe-dimitri|Cafe Dimitri]]
-- [[montanez|Montañez]]
+- [[montanez|MontaÃ±ez]]
 - [[zero-g-vipers|Zero-G Vipers]]
 - [[ortega-frey|Ortega Frey]]
 - [[vince|Vince]]

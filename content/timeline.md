@@ -1,6 +1,6 @@
 ---
 title: "Campaign Master Timeline"
-sessions: [80, 81, 82, 83, 84, 85, 86]
+sessions: [80, 81, 82, 83, 84, 85, 86, 87, 88]
 ---
 # Solo Subsector J — Campaign Master Timeline
 
@@ -166,3 +166,11 @@ sessions: [80, 81, 82, 83, 84, 85, 86]
 | **Day 236** | Above [[the-ranch-near-hampton\|the ranch]] | Questioned René about the belt; Sarik adjusted it to fit and wore it. Three teams took position; René worked the radio with the rock squid cover story as the calls grew suspicious (Session 86). |
 | **Day 236** | [[the-ranch-near-hampton\|The ranch]] | Assault at sunset: the shutdown failed and the cameras stayed active. Beck and Sky wounded [[aronis\|Aronis]] and Hedwig; Sarik's fire dropped Brigitte and wounded Gertrude; Asher's charge breached the Den (Session 86). |
 | **Day 236** | The ranch, guest suite | [[sarik\|Sarik]] and [[tomas\|Tomas]] found the unarmed [[dr-pearson\|Dr. Pearson]] hiding under a bed and kept him alive. An unidentified armoured man came down the stairs with a Gauss rifle (Session 86). |
+| **Day 236** | [[the-ranch-near-hampton\|The ranch]] | Alfred, the first gunman down the stairs, was injured by [[asher\|Asher]]'s opening bursts and dropped by [[isambard\|Isambard]]. Beck fired a concussion round into Duquette's bedroom, then entered the house (Session 87). |
+| **Day 236** | The ranch, upstairs | [[isambard\|Isambard]] hit [[duquette\|Duquette]] twice; [[sky\|Sky]] shot him down and fired twice more while he was prone, and his [[nanite-belt\|nanite belt]] could no longer keep him alive. [[isaiah\|Isaiah]] grappled Genrich twice and [[sarik\|Sarik]] wounded him. Duquette and Genrich were both killed (Session 87). |
+| **Day 236** | [[the-ranch-near-hampton\|The ranch]] | After eighteen seconds of fighting the ranch was taken. The crew proposed looting the house, sweeping the second floor and finding vehicles; none of it had been done (Session 87). |
+| **Day 236** | [[the-ranch-near-hampton\|The ranch]] | Post-battle search with [[rene-desjardins\|René Desjardins]]'s help: Gauss rifles, ammunition, combat armor, Cr 250,000 cash, a Cr 250,000 bearer bond, an unarmed but highly illegal [[pocket-nuke\|pocket nuke]], and ranch-ownership papers. The crew left after about an hour rather than search further or burn the ranch (Session 88). |
+| **Day 236** | [[hampton\|Hampton]] | Withdrawal through Hampton: René left tied to a hotel bed, Sybil not revisited, the contact's false lead sending the Subsector Navy elsewhere. The contact relayed [[lord-baltimore\|Lord Baltimore]]'s wish for the two [[nanite-belt\|nanite belts]]; no decision made (Session 88). |
+| **After Day 236** | Deep space | Two-day run to the jump point: [[sky\|Sky]] paid Cr 250,000 against her expected Orb share; Sky, [[isaiah\|Isaiah]] and [[tomas\|Tomas]] each given Cr 10,000; the [[raconteur\|Raconteur]] enters jumpspace (Session 88). |
+| **After Day 236** | Jumpspace | Jump to [[marcolandia\|Marcolandia]], then on to [[kidderminster\|Kidderminster]]. Training and routines continued and tensions eased; [[beck\|Beck]] drew [[dr-pearson\|Dr. Pearson]]'s account of the three tribes of [[the-ancients\|the Ancients]] (Session 88). |
+| **After Day 236** | [[kidderminster\|Kidderminster]] | Dr. Pearson handed over without incident; MCr 4 collected; ranch-ownership papers given to Lord Baltimore, who asked the crew to stay and meet [[duchess-margaret\|the Duchess]] about future work. The crew waited four weeks, still divided over the belts (Session 88). |

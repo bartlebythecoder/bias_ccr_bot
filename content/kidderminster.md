@@ -8,14 +8,14 @@ tags:
 sources:
   - "[[news-1105-vol-2]]"
   - "[[news-1105-vol-10]]"
-last_updated: 2026-10-27
-sessions: [81]
+last_updated: 2026-12-13
+sessions: [81, 88]
 ---
 # Kidderminster
 
 **Summary**: Major system 1226 in Solo Sector Subsector J, historical naval anchor during the [[hessian-revolt|Hessian Revolt]], and administrator of Tutin following the 1077–1083 Pacification.
 
-**Last updated**: 2026-10-27
+**Last updated**: 2026-12-13
 
 ---
 
@@ -48,6 +48,14 @@ In 1105, Kidderminster mediated the resolution of the Sanlucar conflict:
 ## Recent Developments (Session 81)
 
 [[dr-pearson|Dr. Pearson]] is to be returned to Kidderminster after his rescue from [[tutin|Tutin]]. [[elsa-fisher|Elsa Fisher]], [[beck|Beck]]'s contact in [[duchess-margaret|Duchess Margaret]]'s inner circle, is on Kidderminster, and the crew's new ship is to be collected there (Sessions 80–81).
+
+## The Handover (Session 88)
+
+The crew brought [[dr-pearson|Dr. Pearson]] to Kidderminster and handed him over without incident, collecting the agreed MCr 4 fee. They also gave [[lord-baltimore|Lord Baltimore]] the ranch-ownership papers from [[the-ranch-near-hampton|the ranch]] (Session 88).
+
+Pearson had been unable to contact anyone in Kidderminster or [[nesvorny|Nesvorny]] since being taken to the ranch (Session 88).
+
+Baltimore asked the crew to remain in the city to meet [[duchess-margaret|the Duchess]] and discuss future work, and they waited four weeks (Session 88).
 
 ## Related pages
 

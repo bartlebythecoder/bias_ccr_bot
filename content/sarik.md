@@ -5,27 +5,27 @@ category: people
 tags:
   - people
   - protagonist
-sessions: [1, 2, 3, 4, 5, 80, 81, 82, 83, 84, 85, 86]
-last_updated: 2026-11-23
+sessions: [1, 2, 3, 4, 5, 80, 81, 82, 83, 84, 85, 86, 87, 88]
+last_updated: 2026-12-13
 ---
 # Sarik
 
 **Summary**: Former Imperial marine veteran of the [[sanlucar-civil-war|Sanlucar Civil War]] and Tutin colonist, operating as the heavy combatant and field operative for the crew.
 
-**Last updated**: 2026-11-23
+**Last updated**: 2026-12-13
 
 ---
 
 ## Background & Service History
 
-Sarik is a seasoned veteran of the Imperial Marines who saw active combat during the brutal [[sanlucar-civil-war|Sanlucar Civil War]] (1089) (Sessions 1–5). Following his military discharge, he spent an extended period as an agricultural/frontier colonist on the lush garden world of [[tutin|Tutin]] (1624), developing substantial stamina and comfort operating in wide-open, rugged environments (Sessions 1–5).
+Sarik is a seasoned veteran of the Imperial Marines who saw active combat during the brutal [[sanlucar-civil-war|Sanlucar Civil War]] (1089) (Sessions 1â€“5). Following his military discharge, he spent an extended period as an agricultural/frontier colonist on the lush garden world of [[tutin|Tutin]] (1624), developing substantial stamina and comfort operating in wide-open, rugged environments (Sessions 1â€“5).
 
-Upon losing his regular employment, Sarik joined [[beck|Beck]], [[asher|Asher]], and [[isambard|Isambard]] in high-stakes corporate espionage (Sessions 1–5).
+Upon losing his regular employment, Sarik joined [[beck|Beck]], [[asher|Asher]], and [[isambard|Isambard]] in high-stakes corporate espionage (Sessions 1â€“5).
 
 ## Traits & Role
 
-- **Combat Toughness**: Recognized as the physical enforcer and frontline anchor of the team. He possesses immense physical strength and durability, although he lacks sprinting speed (Sessions 1–5).
-- **Field Support Operations**: Infiltrated [[kc-station|K.C. Station]] on [[mirassol|Mirassol]] as an exterior field support laborer, braving the frigid sub-zero environment and hazardous atmospheric conditions (Sessions 1–5). Participated in repelling a ferocious native [[mursa|Mursa]] cryo-bear and co-discovered the buried [[mirassol-pyramid|Mirassol Pyramid]] alongside [[isambard|Isambard]] (Sessions 1–5).
+- **Combat Toughness**: Recognized as the physical enforcer and frontline anchor of the team. He possesses immense physical strength and durability, although he lacks sprinting speed (Sessions 1â€“5).
+- **Field Support Operations**: Infiltrated [[kc-station|K.C. Station]] on [[mirassol|Mirassol]] as an exterior field support laborer, braving the frigid sub-zero environment and hazardous atmospheric conditions (Sessions 1â€“5). Participated in repelling a ferocious native [[mursa|Mursa]] cryo-bear and co-discovered the buried [[mirassol-pyramid|Mirassol Pyramid]] alongside [[isambard|Isambard]] (Sessions 1â€“5).
 
 - **Mirassol Pyramid Point Scout**: Circa Day 32-1105, Sarik utilized his forensic tracking skills at the pyramid entrance to identify that while an operative had entered, an unknown non-human creature had departed (Session 6). Took front point scout position alongside fellow former marine [[sky|Sky]], operating under a 60-minute psionic sanity time limit (Session 6).
 
@@ -39,7 +39,7 @@ Upon losing his regular employment, Sarik joined [[beck|Beck]], [[asher|Asher]],
 
 - **BIAS CCR & Shanty Market Armament**: Co-founded [[bias-ccr|BIAS Corporate Conflict Resolution]] on Day 39-1105, and purchased a concealed walking stick rifle in the Shanty market of Startown Liberty (Session 11). Attended the gala at Baltimore House (Session 11).
 
-- **Casino Investigation & Psionic Cure Leads**: On Days 42–43-1105, visited the [[blue-parrot|Blue Parrot]] and [[rickeys-casino|Rickeys Casino]], tracking [[elin-butler|Elin Butler]]'s associate [[marcus|Marcus]] (Session 12). Medical research by [[beck|Beck]] identified two potential treatments for their latent psionic degradation: a specialized clinic on [[arico-el-nuevo|Arico El Nuevo]] or querying [[alexandria-ai|Alexandria AI]] on [[lachat|Lachat]] (Session 12).
+- **Casino Investigation & Psionic Cure Leads**: On Days 42â€“43-1105, visited the [[blue-parrot|Blue Parrot]] and [[rickeys-casino|Rickeys Casino]], tracking [[elin-butler|Elin Butler]]'s associate [[marcus|Marcus]] (Session 12). Medical research by [[beck|Beck]] identified two potential treatments for their latent psionic degradation: a specialized clinic on [[arico-el-nuevo|Arico El Nuevo]] or querying [[alexandria-ai|Alexandria AI]] on [[lachat|Lachat]] (Session 12).
 
 - **Extortion Extraction from Marcus**: Cornered teenage gambler [[marcus|Marcus]] at Rickeys casino, using overt physical intimidation to extract the confession regarding Elin's Cr 500,000 gambling debt to mob boss [[eminshi-moth|Eminshi Moth]] (Session 13).
 
@@ -61,7 +61,7 @@ Arriving on Csabai on Day 56-1105 amid widespread media attention, Sarik learned
 
 ## The Vivienne Sting and Physical Augmentation
 
-On Day 57-1105, Sarik executed a social diversion at [[csabai-palace|Csabai Palace]], charming suspect [[vivienne-lacroix|Vivienne LaCroix]] and enticing her away from her quarters with fine vintage wine, enabling [[isambard|Isambard]] and [[asher|Asher]] to recover the stolen [[beaugard-painting|Beaugard Painting]] (Sessions 22–23). Following the case, Sarik spent a month undergoing extensive treatments in [[viscount-rittenhouse|Viscount Rittenhouse of Csabai]]'s private augmentation clinic, significantly upgrading his physical capabilities (Sessions 22–23).
+On Day 57-1105, Sarik executed a social diversion at [[csabai-palace|Csabai Palace]], charming suspect [[vivienne-lacroix|Vivienne LaCroix]] and enticing her away from her quarters with fine vintage wine, enabling [[isambard|Isambard]] and [[asher|Asher]] to recover the stolen [[beaugard-painting|Beaugard Painting]] (Sessions 22â€“23). Following the case, Sarik spent a month undergoing extensive treatments in [[viscount-rittenhouse|Viscount Rittenhouse of Csabai]]'s private augmentation clinic, significantly upgrading his physical capabilities (Sessions 22â€“23).
 
 ## Neutralizing the Irklan Assassin
 
@@ -69,11 +69,11 @@ On Day 89-1105, following his physical upgrade surgery, Sarik joined Beck and As
 
 ## Contact with Inkulan and Evidence Handover
 
-On Days 90–91-1105, Sarik consulted with [[irklan|Irklan]] liaison [[inkulan|Inkulan]] at [[theos-bar|Theos Bar]], trading fine spirits for invaluable lore on Irklan honor codes and securing vials of [[csabaipede|Csabaipede]] venom antidote (Session 25). Sarik also surrendered the slain assassin's kukri blade to [[lt-tony-mcintyre|Lt. Tony McIntyre]] at the ***[[cals-dream|Cal's Dream]]*** crime scene and met with royal attaché [[margaux-evans|Margaux Evans]] (Session 25).
+On Days 90â€“91-1105, Sarik consulted with [[irklan|Irklan]] liaison [[inkulan|Inkulan]] at [[theos-bar|Theos Bar]], trading fine spirits for invaluable lore on Irklan honor codes and securing vials of [[csabaipede|Csabaipede]] venom antidote (Session 25). Sarik also surrendered the slain assassin's kukri blade to [[lt-tony-mcintyre|Lt. Tony McIntyre]] at the ***[[cals-dream|Cal's Dream]]*** crime scene and met with royal attachÃ© [[margaux-evans|Margaux Evans]] (Session 25).
 
 ## Orb Decoys and Tina's Underworld Broker
 
-On Days 91–92-1105, Sarik operated across [[csabai-starport-alpha|Csabai Starport Alpha]], purchasing souvenir snow globes and backpacks to deploy as visual decoys for the [[ancient-orb|Ancient Orb]] (Session 26). Meeting with [[tina|Tina]], Sarik received guidance on interrogation narcotics and identified the underworld broker responsible for contracting [[irklan|Irklan]] assassins, initiating a plan to track down who hired the assassin sent after BIAS CCR (Session 26).
+On Days 91â€“92-1105, Sarik operated across [[csabai-starport-alpha|Csabai Starport Alpha]], purchasing souvenir snow globes and backpacks to deploy as visual decoys for the [[ancient-orb|Ancient Orb]] (Session 26). Meeting with [[tina|Tina]], Sarik received guidance on interrogation narcotics and identified the underworld broker responsible for contracting [[irklan|Irklan]] assassins, initiating a plan to track down who hired the assassin sent after BIAS CCR (Session 26).
 
 ## The Reshka Deal and Infiltrating Basin City
 
@@ -86,7 +86,7 @@ On Day 93-1105 in [[basin-city|Basin City]], Sarik stormed the restricted upper 
 ## Infiltration of Suliman as Rick
 On Day 115-1105, Sarik accompanied the team onto the [[wu-ketai|Wu-Ketai]] mining asteroid [[suliman|Suliman]] under the alias **Rick**, claiming a security and protection role for their workers' rights fact-finding mission (Session 34). Questioned during checkpoint interrogations, Sarik asserted his dedication to group safety while openly disclaiming knowledge of administrative details, cleanly deflecting corporate suspicion (Session 34).
 
-Later, as the team investigated [[the-warrens|The Warrens]] following [[asher|Asher]]'s cyber intrusion into [[project-chimera|Project Chimera]], their inquiries triggered the hostility of a local laborer named [[ruffian|Ruffian]], who threw a punch at Sarik with electrified brass knuckles (Sessions 34–35). Sarik's concealed body armor absorbed the electric shock, and Sarik retaliated by drawing his knife and stabbing the attacker through the hand, dropping him and scattering the ruffian's companions (Session 35).
+Later, as the team investigated [[the-warrens|The Warrens]] following [[asher|Asher]]'s cyber intrusion into [[project-chimera|Project Chimera]], their inquiries triggered the hostility of a local laborer named [[ruffian|Ruffian]], who threw a punch at Sarik with electrified brass knuckles (Sessions 34â€“35). Sarik's concealed body armor absorbed the electric shock, and Sarik retaliated by drawing his knife and stabbing the attacker through the hand, dropping him and scattering the ruffian's companions (Session 35).
 
 When [[anderton|Officer Anderton]] and corporate security arrived, Sarik surrendered his blade and spent the night in light handcuffs during a formal detention inquiry before being released (Session 35).
 
@@ -106,11 +106,11 @@ On Day 119-1105, Sarik joined Isambard and Asher in tracking Sargon's girlfriend
 On Day 127-1105, upon discharging from Eternity Station's slickbays, Sarik discovered that a **Cr 1,000,000** (MCr 1.0) dark web bounty had been placed on his life, listed under the alias "Sarik Sterling" and traced by [[asher|Asher]] to the [[maseru|Maseru]] system requiring in-person collection via a cartel cutout (Session 45). Deploying to [[freeport|Freeport]] on Day 130-1105, Sarik and [[isambard|Isambard]] conducted physical reconnaissance in The Lux, identifying severe surveillance blind spots outside [[club-strata|Club Strata]] where Wu-Ketai designer [[louise-soto|Louise Soto]] was assassinated. Sarik interviewed bouncer [[andre|Andre]] regarding gambling networks and questioned bartender [[cadre|Cadre]], who corroborated suspect [[david-parker|David Parker]]'s abusive record (Session 45).
 
 ## Infiltration of the Wu-Ketai Corporate Tower
-Later on Day 130-1105, Sarik mounted a solo infiltration of the local [[wu-ketai|Wu-Ketai]] corporate office tower (Session 46). To bypass security checkpoints, Sarik created a diversion by igniting a small fire in a tavern restroom across the street, stealing employee credentials from unattended bags during the ensuing evacuation. Breaching the tower, Sarik searched the graphics design division where Louise Soto worked before ascending to the legal department. There, he exfiltrated classified contracts referencing **Project '[[metropolis-station|Metropolis]]'**, Carbrooke Minerals, and corporate operations on the **[[janus|Janus]]** asteroid—cross-referencing with his datapad that an Ancient precursor artifact was suspected to exist on Janus (Session 46).
+Later on Day 130-1105, Sarik mounted a solo infiltration of the local [[wu-ketai|Wu-Ketai]] corporate office tower (Session 46). To bypass security checkpoints, Sarik created a diversion by igniting a small fire in a tavern restroom across the street, stealing employee credentials from unattended bags during the ensuing evacuation. Breaching the tower, Sarik searched the graphics design division where Louise Soto worked before ascending to the legal department. There, he exfiltrated classified contracts referencing **Project '[[metropolis-station|Metropolis]]'**, Carbrooke Minerals, and corporate operations on the **[[janus|Janus]]** asteroidâ€”cross-referencing with his datapad that an Ancient precursor artifact was suspected to exist on Janus (Session 46).
 
 ## Psionic Ambush and Abduction by Julie
 
-On the morning of Day 131-1105, a woman claiming to be [[julie|Julie]]—allegedly a coworker of Louise Soto—arrived at the crew's lodging in a visibly anxious state, refusing to enter due to the presence of uplifted simians and claiming she was being followed (Session 47). When Sarik agreed to escort her alone back to her apartment to retrieve medication, Sarik's instincts warned him of an ambush upon arrival. However, before he could react, Julie struck him with a telepathic psionic *Suggestion*, incapacitating and abducting him (Session 47). The crew subsequently checked corporate records and confirmed that the woman was an imposter and telepathic assassin targeting the Cr 1,000,000 bounty on Sarik's life (Session 47).
+On the morning of Day 131-1105, a woman claiming to be [[julie|Julie]]â€”allegedly a coworker of Louise Sotoâ€”arrived at the crew's lodging in a visibly anxious state, refusing to enter due to the presence of uplifted simians and claiming she was being followed (Session 47). When Sarik agreed to escort her alone back to her apartment to retrieve medication, Sarik's instincts warned him of an ambush upon arrival. However, before he could react, Julie struck him with a telepathic psionic *Suggestion*, incapacitating and abducting him (Session 47). The crew subsequently checked corporate records and confirmed that the woman was an imposter and telepathic assassin targeting the Cr 1,000,000 bounty on Sarik's life (Session 47).
 
 ## Sedation, Triangulation, and Julie's Terms
 
@@ -118,7 +118,7 @@ While held captive, Sarik remained equipped with his discreet comms earbud, whic
 
 ## Liberation from the Crate and Fast-Drug Antidote
 
-During the apartment breach on the 8th floor of the condo tower, Sarik remained unconscious and trapped inside the shipping container crate while Beck and Sky faced off against Julie's dead-man trigger (Session 49). Following the negotiation—wherein Julie released Sarik and renounced the dark web bounty in exchange for a one-sixth share of the [[the-stratemeyers|Stratemeyer]] assassination payout—Beck procured a fast-drug antidote from a local commercial pharmacy and administered it to Sarik (Session 49). 
+During the apartment breach on the 8th floor of the condo tower, Sarik remained unconscious and trapped inside the shipping container crate while Beck and Sky faced off against Julie's dead-man trigger (Session 49). Following the negotiationâ€”wherein Julie released Sarik and renounced the dark web bounty in exchange for a one-sixth share of the [[the-stratemeyers|Stratemeyer]] assassination payoutâ€”Beck procured a fast-drug antidote from a local commercial pharmacy and administered it to Sarik (Session 49). 
 
 Sarik regained full consciousness after several hours of medical stabilization, with the crew ribbing him that Julie's one-sixth cut of the MCr 2.0 bounty was coming straight out of his personal share (Session 49).
 
@@ -164,16 +164,16 @@ Following the investigation:
 
 At the [[stardust-casino|Stardust Casino]] charity gala on the evening of Day 133-1105, Sarik proposed the operational strategy of pickpocketing Jollynn or subjecting [[the-man-with-the-gun|The Man With The Gun]] to enhanced interrogation (Session 55):
 - **Backstage Corridor Infiltration**: Arriving early, Sarik slipped past security into an employees-only service corridor while Sky distracted the guards. Overhearing staff discussions about event planner [[javier|Javier]], Sarik attempted to approach him under the alias "Sarik" before withdrawing to monitor the foyer.
-- **Tracking Hunter's Heroes**: When an emergency dispatch summoned [[palmas|Palmas]] and his squad of [[hunters-heroes|Hunter's Heroes]] away from the ballroom, Sarik tailed them down a spiral staircase to their staging area. Eavesdropping on their panicked dispute, Sarik discovered that their kidnapped captive—[[jollynn-trust|Jollynn Trust]] bank president [[tora-takanabe|Tora Takanabe]]—had escaped their custody, radically altering the balance of power (Session 55).
+- **Tracking Hunter's Heroes**: When an emergency dispatch summoned [[palmas|Palmas]] and his squad of [[hunters-heroes|Hunter's Heroes]] away from the ballroom, Sarik tailed them down a spiral staircase to their staging area. Eavesdropping on their panicked dispute, Sarik discovered that their kidnapped captiveâ€”[[jollynn-trust|Jollynn Trust]] bank president [[tora-takanabe|Tora Takanabe]]â€”had escaped their custody, radically altering the balance of power (Session 55).
 
-## Storming the Jollynn Estate & Executing the Syndicate Overlord (Session 56–57)
+## Storming the Jollynn Estate & Executing the Syndicate Overlord (Session 56â€“57)
 
-During the raid on [[orslo-jollynn|Marie Orslo Jollynn's]] mansion on the night of Day 133-1105, Sarik served as primary assault point (Sessions 56–57):
+During the raid on [[orslo-jollynn|Marie Orslo Jollynn's]] mansion on the night of Day 133-1105, Sarik served as primary assault point (Sessions 56â€“57):
 - **Balcony Guards Firefight & CQB**: When two balcony guards investigated noise inside, Sarik initiated an ambush, shooting one and sustaining return fire before closing into savage close-quarters melee, severely wounding and incapacitating both guards. He received field trauma aid from Sky and Asher before gearing up in a captured flak jacket.
 - **Hovercart Interception**: Taking position outside for the ambush, Sarik opened fire as the returning hovercart attempted to flee, killing the driver instantly with a shot through the windshield.
 - **Eliminating the Assistant**: After Beck was wounded in an exchange with Jollynn's assistant, Sarik fired, finishing off the assistant.
 - **Execution of Marie Orslo Jollynn**: Reaching into the disabled vehicle, Sarik delivered a chilling final message directly to Marie Orslo Jollynn before executing her, terminating the clandestine leader of [[the-stratemeyers|The Stratemeyers]].
-- **Phone Seizure & Tunnel Escape**: Sarik secured Jollynn's phone, passed it to Asher to crack, and exfiltrated through the secret basement tunnel with the crew (Sessions 56–57).
+- **Phone Seizure & Tunnel Escape**: Sarik secured Jollynn's phone, passed it to Asher to crack, and exfiltrated through the secret basement tunnel with the crew (Sessions 56â€“57).
 
 ## Eternity Station Sabbatical & Metropolis Transit (Session 58)
 During the seven-week rest and outfitting period on [[eternity-station|Eternity Station]] (Session 58):
@@ -225,7 +225,7 @@ Advancing deeper into Level 2 on Day 189-1105 (Session 64):
 - **Securing Corpse Retrieval**: Cleared the Welcome/Reception hallway of traps, allowing Isambard and Beck to cut down the hanged young woman's corpse.
 
 ## Skepticism, Magnus's Debrief & The One-Handed Man (Session 65)
-Aboard *The Bell* and the *BIAS CCR* ship across Days 189–190 (Session 65):
+Aboard *The Bell* and the *BIAS CCR* ship across Days 189â€“190 (Session 65):
 - **Late-Night Skepticism**: Over beers with Asher and Isambard, Sarik expressed deep doubts regarding Arkady's authenticity and motives, agreeing that Ghost Eater knew more than he let on and should be recruited or further questioned.
 - **Magnus Interview**: Accompanied Isambard to interview Magnus in the bunks, observing his severe trauma ("The Bends") and learning of the faded child photograph, Noriko's worship of the Minotaur, and Ghost Eater's cybernetic estrangement.
 - **Zero-G Beers with Ghost Eater**: Shared two beers in microgravity with Ghost Eater, discussing station anomalies. When Sarik mentioned seeing a ghost, Ghost Eater cryptically replied that true ghosts were yet to come and that Sarik would know a real ghost when he encountered one.
@@ -299,7 +299,7 @@ On Day 192+ (Session 75):
 - **Precursor Tablet Analysis**: Inspected an ancient Precursor data tablet recovered from the station, studying its scrolling, dispassionate running script during the shipboard downtime.
 
 ## Loading Dock Downtime, Psalmist Vigilance & Precursor Tactics (Session 76)
-During the six-day operational downtime (Days 201–206) aboard the *Raconteur* in the Loading Dock (Session 76):
+During the six-day operational downtime (Days 201â€“206) aboard the *Raconteur* in the Loading Dock (Session 76):
 - **Psalmist Threat Assessment**: Cautioned Isambard against underestimating the Psalmist blockade outside Metropolis, pointing out that religious zealots backed by gunboats would not easily abandon their hunt for the [[ancient-orb|Ancient Orb]] and the tablet.
 - **Downtime Preparation**: Maintained constant weapons readiness and physical training alongside the crew, monitoring perimeter security as Kilroy's shuttle delivered repaired combat gear and EMP supplies.
 - **Precursor Relic Security**: Supported the squad consensus to retain all Precursor artifacts rather than capitulate to Psalmist ultimatums or station surrender requests.
@@ -326,7 +326,7 @@ On Day 208 during the high-speed evacuation from the nuclear warhead (Session 79
 - **Duchess Retrieval & Laser Cut**: Secured the [[exact-replica-of-the-duchess|Duchess's cloned body]] in the Infiltrator Android Room, then executed a grueling 30-minute laser cut through the bulkheads into Micro-Hangar C-118 under **Defense Condition 14**.
 - **Extraction to the Belt**: Escorted the Duchess replica onto the shuttle bus and safely boarded *The Raconteur*, watching from the asteroid belt as the nuclear explosion incinerated Metropolis Station.
 
-## The Cove & The Tutin Contract (Sessions 80–81)
+## The Cove & The Tutin Contract (Sessions 80â€“81)
 
 Sarik rested after suffering the bends during the flight to [[the-cove|The Cove]] (Session 80). He accepted the crew's classification of friends and enemies but said he did not personally hate [[wu-ketai|Wu-Ketai]]. At dinner with [[lord-baltimore|Lord Baltimore]] he told Baltimore that no one needed to worry about [[monarch|Monarch]] anymore, and he joined [[asher|Asher]] and [[isambard|Isambard]] in choosing the [[tutin|Tutin]] hostage rescue (Session 80). Sarik's family lives on Tutin (Session 81); for the rescue he takes the northern route and offered to provide medical care (Session 81).
 
@@ -348,21 +348,33 @@ Sarik rested after suffering the bends during the flight to [[the-cove|The Cove]
 ## The March North (Session 84)
 
 - **Day 232:** Sarik left his shotgun behind and navigated the team north toward [[the-ranch-near-hampton|the ranch]] (Session 84).
-- **Days 233–234:** [[hill-monkey|Hill monkeys]] took his goggles from the camp. He tracked a [[rock-squid|rock squid]] that had recently crossed the route and guided the party around it (Session 84).
+- **Days 233â€“234:** [[hill-monkey|Hill monkeys]] took his goggles from the camp. He tracked a [[rock-squid|rock squid]] that had recently crossed the route and guided the party around it (Session 84).
 
 ## The Ranch Ambush (Session 85)
 
 - **Day 236:** At the ambush site west of [[the-ranch-near-hampton|the ranch]], Sarik attacked [[rajiv|Rajiv]] with a knife, badly wounding him without damaging his radio. Once [[isaiah|Isaiah]] had caught and held him, Sarik killed and decapitated him so he could not regenerate (Session 85).
-- **René:** Sarik argued that [[rene-desjardins|René Desjardins]] should be killed. Overruled, he kept René's identification and a photograph of Jennifer, threatening her if René betrayed them (Session 85).
+- **RenÃ©:** Sarik argued that [[rene-desjardins|RenÃ© Desjardins]] should be killed. Overruled, he kept RenÃ©'s identification and a photograph of Jennifer, threatening her if RenÃ© betrayed them (Session 85).
 
 ## The Assault on the Ranch (Session 86)
 
-- **The belt:** Sarik questioned René about [[rajiv|Rajiv]]'s [[nanite-belt|Nanite Belt]], then adjusted it to fit and wore it himself (Session 86).
+- **The belt:** Sarik questioned RenÃ© about [[rajiv|Rajiv]]'s [[nanite-belt|Nanite Belt]], then adjusted it to fit and wore it himself (Session 86).
 - **Third team:** He and [[tomas|Tomas]] approached the ranch by the terrace near the guest suite (Session 86).
 - **The fight:** His automatic fire dropped **Brigitte** and wounded **Gertrude**. He then moved to a clearer firing position and reported **Aronis** down (Session 86).
 - **The order:** Sarik ordered Tomas to finish Brigitte and Gertrude, then ran to the guest suite (Session 86).
 - **Dr. Pearson:** He found the unarmed [[dr-pearson|Dr. Pearson]] crawling under a bed and had Tomas pull him out, telling Tomas to keep him subdued and alive (Session 86).
 - **The stairs:** Looking across the foyer, he saw an unidentified man in full battle armor coming down the stairs with a Gauss rifle (Session 86).
+
+## The Fight Inside the House (Session 87)
+
+- **Scouting the stairs:** Sarik moved toward the stairs and spotted one armoured figure beyond the railing at the opening between floors, then a second man at the top of the stairs, both in combat armour and carrying Gauss rifles. He went back downstairs and positioned himself beneath **Duquette**, reporting that both men were upstairs (Session 87).
+- **Genrich:** He got a direct view of **Genrich** and fired three shots, the second injuring him. He then advanced up the stairs past the grapple between Genrich and [[isaiah|Isaiah]] (Session 87).
+- **The basement:** He asked about basement access, which he had heard was in the mudroom, and said he had no tranquilizer when [[isambard|Isambard]] asked whether [[dr-pearson|Dr. Pearson]] could be sedated (Session 87).
+
+## Aftermath & the Voyage (Session 88)
+
+- **His wife:** In [[hampton|Hampton]] Sarik declined to visit his wife, because he believed he was being followed and did not want to lead anyone to her (Session 88).
+- **The belts:** He opposed handing the [[nanite-belt|nanite belts]] over to [[lord-baltimore|Lord Baltimore]], against [[asher|Asher]]'s willingness to give them up for payment (Session 88).
+- **Training:** Through both jumps he kept to the crew's training and routines (Session 88).
 
 ## Related pages
 
@@ -432,7 +444,7 @@ Sarik rested after suffering the bends during the flight to [[the-cove|The Cove]
 - [[palmas|Palmas]]
 - [[hunters-heroes|Hunter's Heroes]]
 - [[cafe-dimitri|Cafe Dimitri]]
-- [[montanez|Montañez]]
+- [[montanez|MontaÃ±ez]]
 - [[zero-g-vipers|Zero-G Vipers]]
 - [[ortega-frey|Ortega Frey]]
 - [[vince|Vince]]
@@ -535,4 +547,4 @@ Sarik rested after suffering the bends during the flight to [[the-cove|The Cove]
 - [[rock-squid|Rock Squid]]
 - [[hill-monkey|Hill Monkey]]
 - [[rajiv|Rajiv]]
-- [[rene-desjardins|René Desjardins]]
+- [[rene-desjardins|RenÃ© Desjardins]]

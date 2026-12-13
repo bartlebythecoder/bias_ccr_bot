@@ -7,14 +7,14 @@ tags:
   - establishment
 aliases:
   - The Ranch
-sessions: [81, 82, 83, 84, 85, 86]
-last_updated: 2026-11-23
+sessions: [81, 82, 83, 84, 85, 86, 87, 88]
+last_updated: 2026-12-13
 ---
 # The Ranch near Hampton
 
 **Summary**: Heavily defended luxury wilderness retreat on [[tutin|Tutin]], beyond the hills from [[hampton|Hampton]], run by [[duquette|Duquette]], where [[dr-pearson|Dr. Pearson]] is held hostage; target of [[bias-ccr|BIAS CCR]]'s covert Redshirt rescue mission.
 
-**Last updated**: 2026-11-23
+**Last updated**: 2026-12-13
 
 ---
 
@@ -134,6 +134,35 @@ The team reviewed the patrol routes, the two guards inside and the guards who pa
 
 **Inside:** Sarik found an unarmed man crawling under a bed in the guest suite and had Tomas pull him out; he was [[dr-pearson|Dr. Pearson]], kept restrained and alive. Sky cleared the living room and entered the kitchen. Beck's two concussion rounds at an upstairs bedroom window both missed. Isambard reported someone upstairs. As Sarik looked across the foyer, an unidentified man in full battle armor came down the stairs with a Gauss rifle (Session 86).
 
+## Taking the House (Day 236-1105)
+
+The whole fight inside the house lasted eighteen seconds. The unidentified man on the stairs was **Alfred**, the ranch's second-in-command, and the first of three armoured gunmen coming down onto the crew. [[asher|Asher]] fired his Gauss rifle on full automatic; his first two shots hit and injured Alfred, and [[isambard|Isambard]] moved out and brought him down with a single shot. Alfred's armour was too badly damaged to salvage (Session 87).
+
+[[beck|Beck]] clarified that she had removed a window earlier with her rifle rather than throwing anything into the room, then fired a concussion round through the opening toward the bedroom the crew believed [[duquette|Duquette]] used. [[tomas|Tomas]] held [[dr-pearson|Dr. Pearson]] throughout, and Isambard asked him not to tighten his grip. Beck then came down the hill and entered the house as the fighting ended (Session 87).
+
+The other two gunmen were **Duquette** and **Genrich**. [[isambard|Isambard]] hit Duquette twice and injured him before missing a third shot; [[sky|Sky]] shot Duquette down, leaving him alive but prone, and fired twice more into him. His [[nanite-belt|nanite belt]] had been healing him, and once he was down he was dying. [[isaiah|Isaiah]] rushed Genrich and grappled him, twice keeping hold rather than throwing him or forcing him down, and [[sarik|Sarik]] wounded Genrich with rifle fire before advancing up the stairs past the two of them. Both Duquette and Genrich were killed (Session 87). Duquette's belt was taken from his body and identified as a [[nanite-belt|nanite belt]] (Session 87).
+
+With that the ranch was taken. The crew proposed looting the house, checking the second floor for anyone else and looking for vehicles; Beck volunteered to sweep the upper floor. Those searches had not been made when the fighting ended (Session 87).
+
+## Aftermath (Day 236-1105)
+
+With the fight over, [[isaiah|Isaiah]] finished off a man who was barely alive. The crew checked each other for wounds: [[beck|Beck]]'s foot was bleeding, [[isambard|Isambard]] had been injured, [[dr-pearson|Dr. Pearson]] was in shock, and [[rajiv|Rajiv]] was dead (Session 88).
+
+They then searched the property, with [[rene-desjardins|René Desjardins]]'s help. The ranch had alerted law enforcement, and the subsector Navy's military police were expected to take the report seriously (Session 88).
+
+The search uncovered (Session 88):
+
+- Gauss rifles and ammunition;
+- combat armor;
+- Cr 250,000 in cash;
+- a bearer bond worth another Cr 250,000;
+- a highly illegal [[pocket-nuke|pocket nuke]], which [[asher|Asher]] confirmed was unarmed;
+- complicated papers on the ranch's ownership, taken by Asher from a safe Beck found.
+
+[[beck|Beck]] valued the [[pocket-nuke|nuke]] at Cr 250,000; [[isambard|Isambard]] thought it might bring more at a black-market auction (Session 88).
+
+After about an hour the crew chose to leave rather than search further or burn the ranch. They withdrew with their air/rafts and their two prisoners, [[dr-pearson|Dr. Pearson]] and René, by a route offworld through [[hampton|Hampton]] (Session 88).
+
 ## Related pages
 
 - [[duquette|Duquette]]
@@ -150,4 +179,5 @@ The team reviewed the patrol routes, the two guards inside and the guards who pa
 - [[rene-desjardins|René Desjardins]]
 - [[rajiv|Rajiv]]
 - [[nanite-belt|Nanite Belt]]
+- [[pocket-nuke|Pocket Nuke]]
 - [[aronis|Aronis]]

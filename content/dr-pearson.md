@@ -5,14 +5,14 @@ category: people
 tags:
   - people
   - npc
-sessions: [11, 80, 81, 84, 85, 86]
-last_updated: 2026-11-23
+sessions: [11, 80, 81, 84, 85, 86, 87, 88]
+last_updated: 2026-12-13
 ---
 # Dr. Pearson
 
-**Summary**: [[nesvorny-university|Nesvorny University]] archaeologist who wrote on [[ancient-orb|Ancient Orbs]], held hostage at [[the-ranch-near-hampton|a ranch]] on [[tutin|Tutin]] and freed by BIAS CCR on Day 236-1105.
+**Summary**: [[nesvorny-university|Nesvorny University]] archaeologist who wrote on [[ancient-orb|Ancient Orbs]] and specialised in Enochian artifacts of [[the-ancients|the Ancients]], held hostage at [[the-ranch-near-hampton|a ranch]] on [[tutin|Tutin]] and freed by BIAS CCR on Day 236-1105.
 
-**Last updated**: 2026-11-23
+**Last updated**: 2026-12-13
 
 ---
 
@@ -43,6 +43,32 @@ The captured guard [[rene-desjardins|René Desjardins]] did not know who Pearson
 During the assault on the ranch, [[sarik|Sarik]] found Pearson unarmed, crawling under a bed in the ground-floor guest suite, and had [[tomas|Tomas]] pull him out. Tomas kept him restrained while Sarik moved toward the door, and Sarik told Tomas to keep him subdued and alive. [[asher|Asher]] refused to approach him in the open while the house was not yet cleared (Session 86).
 
 Pearson was alive and in the crew's hands when an unidentified armoured man came down the stairs with a Gauss rifle (Session 86).
+
+## Held Through the Fight (Day 236-1105)
+
+[[tomas|Tomas]] held Pearson for the whole of the fight inside the house, and [[isambard|Isambard]] asked him not to tighten his grip. [[sarik|Sarik]] asked about basement access, which he had heard was in the mudroom, and said he had no tranquilizer when Isambard asked whether Pearson could be sedated (Session 87).
+
+Pearson was still held by Tomas when the ranch was taken eighteen seconds later (Session 87).
+
+## After the Rescue (Day 236-1105)
+
+Pearson was in shock when the crew checked for wounds after the fight (Session 88).
+
+On the two-day trip to the jump point he remained suspicious of the crew, and [[isambard|Isambard]]'s attempt to gain his confidence went badly (Session 88).
+
+## The Three Tribes of the Ancients (Session 88)
+
+During the jump to [[kidderminster|Kidderminster]], Pearson spoke at length with [[beck|Beck]]. He described the three tribes of the Ancients: the **Enochians**, associated with artifacts involving time; the **Canaanites**, associated with nanites; and the **Amorites**, associated with pseudo-flesh and advanced AI. Scholars disagreed about whether these were three civilizations of one species or three separate species (Session 88).
+
+Pearson specialised in Enochian artifacts. He believed many remained undiscovered across the Lower Circuit, and that Enochian pyramids lay buried there. He knew nothing of [[metropolis-station|Metropolis]] (Session 88).
+
+## How He Came to the Ranch (Session 88)
+
+Pearson said that people claiming to be high-level Imperial secret police had taken him to [[the-ranch-near-hampton|the ranch]] for his own safety, but he had never been sure they were genuine. Since then he had been unable to contact anyone in [[kidderminster|Kidderminster]] or [[nesvorny|Nesvorny]] (Session 88).
+
+## Handover at Kidderminster (Session 88)
+
+At [[kidderminster|Kidderminster]] the crew handed Pearson over without incident and received the agreed MCr 4 fee (Session 88).
 
 ## Related pages
 

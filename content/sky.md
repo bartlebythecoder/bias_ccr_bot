@@ -5,14 +5,14 @@ category: people
 tags:
   - people
   - protagonist
-sessions: [6, 80, 82, 83, 84, 85, 86]
-last_updated: 2026-11-23
+sessions: [6, 80, 82, 83, 84, 85, 86, 87, 88]
+last_updated: 2026-12-13
 ---
 # Sky
 
 **Summary**: Commercial flyer pilot at [[kc-station|K.C. Station]], former Imperial Marine, and [[cooper|Cooper]]'s local contact who joined the crew's raid on the [[mirassol-pyramid|Mirassol Pyramid]] for an equal share of artifacts.
 
-**Last updated**: 2026-11-23
+**Last updated**: 2026-12-13
 
 ---
 
@@ -60,7 +60,7 @@ Upon touching down at Csabai starport on Day 56-1105, Sky helped introduce a pat
 
 ## Forensic Log Analysis at Csabai Palace
 
-On Day 57-1105, Sky assisted [[asher|Asher]] in auditing the sensor logs of [[csabai-palace|Csabai Palace]], identifying the key timestamp anomaly where [[vivienne-lacroix|Vivienne LaCroix]] spent ten unmonitored minutes with [[lord-edgar|Lord Edgar]] before drugging [[lord-julian|Lord Julian]] (Sessions 22–23).
+On Day 57-1105, Sky assisted [[asher|Asher]] in auditing the sensor logs of [[csabai-palace|Csabai Palace]], identifying the key timestamp anomaly where [[vivienne-lacroix|Vivienne LaCroix]] spent ten unmonitored minutes with [[lord-edgar|Lord Edgar]] before drugging [[lord-julian|Lord Julian]] (Sessions 22â€“23).
 
 ## Starport Errands and Interrogation
 
@@ -69,7 +69,7 @@ On Day 89-1105, while running errands in [[csabai-starport-alpha|Csabai Starport
 On Day 115-1105, as the team prepared at [[freeport|Freeport]] for the three-hour transit flight to the [[wu-ketai|Wu-Ketai]] mining asteroid [[suliman|Suliman]], the group deliberated whether Sky should accompany the landing team under Asher's fabricated cover story, aligning on a cohesive narrative before departure (Session 34).
 
 ## Social Diversion at The Blue Moose
-On Day 116-1105, Sky operated alongside [[beck|Beck]] at [[the-blue-moose|The Blue Moose]] tavern, sharing drinks with two off-duty asteroid laborers occupying the surveillance blind spot (Session 36). Her engaging conversation kept the workers thoroughly occupied—eventually drinking them into complete incapacitation—while Asher and Sarik breached the secret utility corridor. Equipped with a discrete communications earpiece from Sarik, Sky maintained perimeter watch and communications link from the tavern as the infiltration team entered the core labs (Session 36).
+On Day 116-1105, Sky operated alongside [[beck|Beck]] at [[the-blue-moose|The Blue Moose]] tavern, sharing drinks with two off-duty asteroid laborers occupying the surveillance blind spot (Session 36). Her engaging conversation kept the workers thoroughly occupiedâ€”eventually drinking them into complete incapacitationâ€”while Asher and Sarik breached the secret utility corridor. Equipped with a discrete communications earpiece from Sarik, Sky maintained perimeter watch and communications link from the tavern as the infiltration team entered the core labs (Session 36).
 
 ## Extraction of Romero to Freeport
 On Day 117-1105, during the base-wide alert triggered by the simian breakout and chrono lab breach, Sky received an emergency radio communication from the team inside the core labs (Session 39). Per their instructions, Sky located underworld informant [[romero|Romero]], fulfilling BIAS CCR's promise to help him escape the asteroid, and escorted him aboard an outbound shuttle bound for [[freeport|Freeport]] (Session 39).
@@ -115,7 +115,7 @@ On Day 133-1105, Sky deployed armed with concealed assault weaponry and tranquil
 
 Later in the day, when the crew investigated [[jollynn-trust|Jollynn Trust]]:
 - Sky set up a surveillance stakeout outside the bank tower in the financial district, observing perimeter and lobby security.
-- Sky made a breakthrough identification: she spotted [[the-man-with-the-gun|The Man With The Gun]]—the very same operative she had intercepted and disarmed outside Park 32—acting openly as part of bank CEO [[orslo-jollynn|Marie Orslo Jollynn's]] personal security detail (Session 54).
+- Sky made a breakthrough identification: she spotted [[the-man-with-the-gun|The Man With The Gun]]â€”the very same operative she had intercepted and disarmed outside Park 32â€”acting openly as part of bank CEO [[orslo-jollynn|Marie Orslo Jollynn's]] personal security detail (Session 54).
 - Sky prepared with the team to infiltrate Jollynn's evening speaking engagement to facilitate the theft and cloning of Jollynn's phone (Session 54).
 
 ## Stardust Charity Gala Infiltration & Covert Overwatch
@@ -124,13 +124,13 @@ At the [[stardust-casino|Stardust Casino]] charity gala on the evening of Day 13
 - **Security Distraction**: Sky engaged casino security guards in extended casual conversation in the foyer, extracting details on event logistics and guard shifts while allowing Sarik to slip unnoticed into the employees-only corridor.
 - **Ballroom Overwatch**: Taking a seat at an inconspicuous back table, Sky monitored venue security and police presence during the speeches, ready to provide cover fire or tactical extraction if the team's tablet-snatch operation was compromised (Session 55).
 
-## Breaching the Jollynn Mansion & Neutralizing Richard (Session 56–57)
+## Breaching the Jollynn Mansion & Neutralizing Richard (Session 56â€“57)
 
-During the direct assault on Marie Orslo Jollynn's gated mansion on Day 133-1105, Sky served as point scout and stealth infiltrator (Sessions 56–57):
+During the direct assault on Marie Orslo Jollynn's gated mansion on Day 133-1105, Sky served as point scout and stealth infiltrator (Sessions 56â€“57):
 - **Perimeter Breach**: Sky led the team over the estate's perimeter fence while the gatehouse guard was distracted, locating the unlocked service entrance into the mansion.
 - **Maid's Room Skirmish**: Entering an interior room, Sky surprised an armed guard and housemaid [[isabel|Isabel]]. Sky slashed the guard, sustained a gunshot wound in return, and assisted Tomas in neutralizing him.
 - **Takedown of Richard**: When chief bodyguard Richard ([[the-man-with-the-gun|The Man With The Gun]]) entered the residence calling for Isabel, Sky ambushed him in tandem with Tomas, stabbing Richard in the neck and incapacitating him without gunfire.
-- **Mansion Sweep & Tunnel Escape**: Outfitted in captured guard flak armor, Sky cleaned foyer evidence and assisted in securing the perimeter while Beck blasted open the safe, safely extracting through the underground escape tunnel into a public park (Sessions 56–57).
+- **Mansion Sweep & Tunnel Escape**: Outfitted in captured guard flak armor, Sky cleaned foyer evidence and assisted in securing the perimeter while Beck blasted open the safe, safely extracting through the underground escape tunnel into a public park (Sessions 56â€“57).
 
 ## Permanent Contract & Project Metropolis Transit (Session 58)
 During the crew's seven-week sabbatical on [[eternity-station|Eternity Station]], Sky negotiated a permanent formal contract with [[bias-ccr|BIAS CCR]], securing a guaranteed base salary supplemented by hazard pay bonuses for high-risk combat operations (Session 58).
@@ -150,7 +150,7 @@ Aboard the *BIAS CCR* starship following the team's extraction from Level 2 (Ses
 - **Baltimore Transmission**: Sky received and displayed a confidential message thread from **[[lord-baltimore|Lord Baltimore]]**, disclosing that she was currently operating on an active assignment on his behalf.
 
 ## The One-Handed Man Alert & Baltimore In-System (Session 65)
-Aboard the starship across Days 189–190 (Session 65):
+Aboard the starship across Days 189â€“190 (Session 65):
 - **Overnight Security**: Confirmed with the operatives that neither she nor the uplifted simians had departed the vessel overnight.
 - **Relaying Dana Westby's Alert**: Relayed an urgent transmission from [[dana-westby|Dana Westby]] on Eternity Station warning that a **[[one-handed-man|One-Handed Man]]** had arrived hunting Sarik. Sky aggressively proposed mounting an immediate preemptive strike to eliminate the pursuer before he tracked them to Metropolis.
 - **Lord Baltimore In-System Comms**: Received a direct transmission from [[lord-baltimore|Lord Baltimore]], who arrived in-system and inquired whether BIAS CCR still had possession of the **[[ancient-orb|Ancient Orb]]**.
@@ -159,9 +159,9 @@ Aboard the starship across Days 189–190 (Session 65):
 
 When flight control challenged the [[raconteur|Raconteur]] for approaching [[lord-baltimore|Lord Baltimore]]'s asteroid base without a transponder, Sky activated it, identified the ship and received clearance to enter [[the-cove|The Cove]] (Session 80).
 
-## Down to Tutin (Sessions 82–83)
+## Down to Tutin (Sessions 82â€“83)
 
-Sky came down to [[hampton|Hampton]] on [[tutin|Tutin]] with the crew (Sessions 82–83). On Day 230-1105 she stayed at the [[desperado-karaoke-bar|Desperado]] with [[isambard|Isambard]] and [[sarik|Sarik]] after the others left for the inn (Session 83).
+Sky came down to [[hampton|Hampton]] on [[tutin|Tutin]] with the crew (Sessions 82â€“83). On Day 230-1105 she stayed at the [[desperado-karaoke-bar|Desperado]] with [[isambard|Isambard]] and [[sarik|Sarik]] after the others left for the inn (Session 83).
 
 On Day 231, sharing drinks and stories with Sarik, Sky said she spent her first year in the Navy before becoming a Marine. She is content to work with the crew for now, but does not want to become an equal partner or stay indefinitely, and has not decided on a future path. She confirmed she is still in contact with [[tina|Tina]], who remains on [[csabai|Csabai]], but refused to discuss the pink valise, which she kept covered with a coat (Session 83).
 
@@ -182,6 +182,17 @@ Sky and [[beck|Beck]] were to cover the northern terrace from the hill and open 
 Her Gauss rifle fire hit **Aronis** and **Hedwig**. After [[asher|Asher]]'s charge breached the Den she fired on Aronis again (Session 86).
 
 Later she cleared the living room and entered the kitchen (Session 86).
+
+## The Fight Inside the House (Session 87)
+
+- **Duquette:** She shot **Duquette**, leaving him down but alive, and fired twice more while he was prone. The men upstairs could see at least part of [[isambard|Isambard]] but not Sky (Session 87).
+- **After the fight:** The ranch was taken eighteen seconds into the fight, and Sky was still in the house when it ended (Session 87).
+
+## After the Ranch (Session 88)
+
+- **Her share:** During the two-day trip to the jump point Sky said she had expected a share of the [[ancient-orb|Orb]] under her deal at [[mirassol|Mirassol]], though she did not bargain over an amount. The crew paid her Cr 250,000 in digital cash, then awarded her Cr 10,000 for her actions at the ranch (Session 88).
+- **Isambard:** She called [[isambard|Isambard]] selfish and an embarrassment and told him to return to his stateroom (Session 88).
+- **Tomas:** She and [[tomas|Tomas]] no longer enjoyed being in the same room (Session 88).
 
 ## Related pages
 

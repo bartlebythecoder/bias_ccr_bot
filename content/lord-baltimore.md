@@ -5,8 +5,8 @@ category: people
 tags:
   - people
   - npc
-sessions: [11, 80, 81]
-last_updated: 2026-10-27
+sessions: [11, 80, 81, 88]
+last_updated: 2026-12-13
 ---
 # Lord Baltimore
 
@@ -14,7 +14,7 @@ last_updated: 2026-10-27
 
 **Summary**: Imperial noble and Redshirt naval intelligence officer for [[duchess-margaret|Duchess Margaret]] who bought BIAS CCR's artifacts at [[the-cove|The Cove]] and hired them to rescue [[dr-pearson|Dr. Pearson]]; confidant of [[cooper|Cooper]].
 
-**Last updated**: 2026-10-27
+**Last updated**: 2026-12-13
 
 ---
 
@@ -74,6 +74,14 @@ The hostage is [[dr-pearson|Dr. Pearson]], held at [[the-ranch-near-hampton|a wi
 
 Baltimore also promised to use his influence to secure the favor [[duchess-margaret|Duchess Margaret]] owes the crew for the return of her body, and to brief her personally. The favor could bring an audience with her, or help if the team is jailed (Session 81).
 
+## The Belts & the Handover at Kidderminster (Session 88)
+
+Through the crew's [[hampton|Hampton]] contact, Baltimore let it be known that he wanted the two [[nanite-belt|nanite belts]] the crew had taken from the ranch, though he did not ask for them himself (Session 88).
+
+At [[kidderminster|Kidderminster]] the crew handed [[dr-pearson|Dr. Pearson]] over without incident, collected the agreed MCr 4, and gave Baltimore the ranch-ownership papers taken from the safe (Session 88).
+
+Baltimore then asked the crew to remain in the city to meet [[duchess-margaret|the Duchess]] and discuss future work. They waited four weeks (Session 88).
+
 ## Related pages
 
 - [[cooper|Cooper]]
@@ -107,3 +115,5 @@ Baltimore also promised to use his influence to secure the favor [[duchess-marga
 - [[fagan|Fagan]]
 - [[exact-replica-of-the-duchess|Exact Replica of the Duchess]]
 - [[heavy-marbles|Heavy Marbles]]
+- [[nanite-belt|Nanite Belt]]
+- [[kidderminster|Kidderminster]]

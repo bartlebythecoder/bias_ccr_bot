@@ -5,14 +5,14 @@ category: people
 tags:
   - people
   - npc
-sessions: [84, 85, 86]
-last_updated: 2026-11-23
+sessions: [84, 85, 86, 87]
+last_updated: 2026-11-30
 ---
 # Duquette
 
-**Summary**: Boss of [[the-ranch-near-hampton|the ranch near Hampton]] on [[tutin|Tutin]], where [[dr-pearson|Dr. Pearson]] is held; head-mounted equipment, possibly an [[ettailla-drive|Ettailla Drive]], makes [[deborah|Deborah]] think him an android.
+**Summary**: Boss of [[the-ranch-near-hampton|the ranch near Hampton]] on [[tutin|Tutin]], where [[dr-pearson|Dr. Pearson]] was held; head-mounted equipment, possibly an [[ettailla-drive|Ettailla Drive]], made [[deborah|Deborah]] think him an android. Shot down by [[sky|Sky]] and killed when the ranch was taken.
 
-**Last updated**: 2026-11-23
+**Last updated**: 2026-11-30
 
 ---
 
@@ -40,6 +40,16 @@ The eight men who arrived carry rifles and radios and keep their weapons with th
 - René told the crew that Duquette was the only other person at the ranch with a nanite belt (Session 86).
 - An unidentified man in full battle armor came down the stairs with a Gauss rifle at the end of the assault. The crew did not identify him, and he is not named as Duquette (Session 86).
 
+## Shot Down (Session 87)
+
+The man on the stairs was not Duquette: the first gunman down was **Alfred**, and Duquette came down with **Genrich** behind him (Session 87).
+
+- [[isambard|Isambard]] hit Duquette twice, injuring him, then missed with a third shot (Session 87).
+- [[sky|Sky]] shot him down, leaving him alive but prone, and fired twice more into him while he was down. The men upstairs could see part of Isambard but not Sky (Session 87).
+- His [[nanite-belt|nanite belt]] had been healing him. Once he was down and the belt could no longer keep pace, he was dying (Session 87).
+
+Duquette was killed in the fight, and his belt was taken from his body and identified as a [[nanite-belt|nanite belt]] (Session 87).
+
 ## Related pages
 
 - [[the-ranch-near-hampton|The Ranch near Hampton]]
@@ -51,3 +61,5 @@ The eight men who arrived carry rifles and radios and keep their weapons with th
 - [[bias-ccr|BIAS CCR]]
 - [[rene-desjardins|René Desjardins]]
 - [[nanite-belt|Nanite Belt]]
+- [[sky|Sky]]
+- [[isambard|Isambard]]

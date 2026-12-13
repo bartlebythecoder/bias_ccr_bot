@@ -1,6 +1,6 @@
 ---
 title: "BIAS CCR Campaign Ledger & Asset Tracker"
-sessions: [80, 81, 82, 83, 84, 85]
+sessions: [80, 81, 82, 83, 84, 85, 86, 87, 88]
 ---
 # Solo Subsector J — BIAS CCR Campaign Ledger & Asset Tracker
 
@@ -48,6 +48,11 @@ sessions: [80, 81, 82, 83, 84, 85]
 | **Day 231-1105** | Starport Weapons Release | `-Cr 5,000` | Paid by Beck to a starport bureaucrat for early release of the crew's rifles, promised for Day 232 (Session 83). |
 | **Day 231-1105** | Poker Game at the Desperado | `-Cr 5,000` | Isambard's stake, lost on purpose while gathering information (Session 83). |
 | **Day 231-1105** | Payment to Sybil | `-Cr 500` | Paid by Isambard to [[deborah\|Deborah]]'s mother for Deborah's account of the ranch (Session 84). |
+| **Day 236-1105** | Ranch Search | `+Cr 250,000` cash | Found in the search of [[the-ranch-near-hampton\|the ranch]] after the assault (Session 88). |
+| **Day 236-1105** | Ranch Search | Bearer bond, Cr 250,000 | A second Cr 250,000 in a bearer bond, found with the cash (Session 88). |
+| **Day 236-1105** | Sky's Orb Share | `-Cr 250,000` | Paid in digital cash during the trip to the jump point, against her expected share of the [[ancient-orb\|Orb]] from the [[mirassol\|Mirassol]] deal; she did not bargain over an amount (Session 88). |
+| **Day 236-1105** | Ranch Bonuses | `-Cr 30,000` | Cr 10,000 each to [[sky\|Sky]], [[isaiah\|Isaiah]] and [[tomas\|Tomas]] for their actions at the ranch. [[kira\|Kira]] received no bonus (Session 88). |
+| **Post-236-1105** | Dr. Pearson Handover | `+MCr 4.0` (Cr 4,000,000) | Balance of the Redshirt fee, collected at [[kidderminster\|Kidderminster]] when [[dr-pearson\|Dr. Pearson]] was handed over without incident (Sessions 80–81, 88). |
 
 ---
 
@@ -89,12 +94,18 @@ sessions: [80, 81, 82, 83, 84, 85]
 | **Data Drive 73** | Metropolis Goods Elevator | No longer held by the crew | Encrypted drive recovered by Asher (Sessions 74, 81). |
 | **Four Named Bullets** | Metropolis Filtration Hall | Sarik | Custom high-penetration munitions etched with precursor glyphs. |
 | **[[nanite-belt\|Nanite Belt]]** | Guard [[rajiv\|Rajiv]], ambush west of the ranch (Day 236) | Worn by [[sarik\|Sarik]] | Nanite belt that lets the ranch guards regenerate; adjusted to fit and worn from Day 236 (Sessions 85-86). |
+| **Duquette's Nanite Belt** | [[duquette\|Duquette]], at the ranch (Day 236) | BIAS CCR | Kept Duquette healing through the fight until he was shot down and killed; taken from his body and identified as a [[nanite-belt\|nanite belt]] (Session 87). [[lord-baltimore\|Lord Baltimore]] has asked for both belts through the crew's contact; the crew has not decided whether to hand them over (Session 88). |
 | **Captured Patrol Radio** | Guards at [[the-ranch-near-hampton\|the ranch]] (Day 236) | BIAS CCR | Decryption computer deciphers incoming ranch transmissions (Session 85). |
 | **Kill Switch** | Redshirt Intelligence cache (Day 232) | [[asher\|Asher]] | Cuts the ranch's camera and alarm feeds; unused as of Day 236, held back for an alarm (Sessions 81, 84–85). |
 | **René's ID & Photograph of Jennifer** | [[rene-desjardins\|René Desjardins]] (Day 236) | [[sarik\|Sarik]] | Held as leverage against René (Session 85). |
 | **Gas Masks** | Crew's own kit | Distributed before the assault (Day 236) | Beck kept one and had six more to hand out (Session 86). |
 | **Breaching Charge** | Crew's own kit | Expended (Day 236) | Remote charge placed by Asher; blew a hole in the wall of the Den (Session 86). |
 | **Big-Game Rifle** | Crew's own kit | Carried by [[isaiah\|Isaiah]] (Day 236) | Taken ahead of the third team during the assault (Session 86). |
+| **Divided Special Ammunition** | [[isaiah\|Isaiah]]'s own stock | Split among the crew (Day 236) | Neurotoxin, incendiary, armour-piercing, smoke and aerosol rounds, divided by [[beck\|Beck]] so each of the crew had one of each type (Session 87). |
+| **[[pocket-nuke\|Pocket Nuke]]** | Safe house at [[the-ranch-near-hampton\|the ranch]] (Day 236) | BIAS CCR | Highly illegal portable nuclear device, confirmed unarmed by [[asher\|Asher]]; valued by [[beck\|Beck]] at Cr 250,000, and by [[isambard\|Isambard]] at more if auctioned (Session 88). |
+| **Ranch Ownership Papers** | Safe found by [[beck\|Beck]] at [[the-ranch-near-hampton\|the ranch]] (Day 236) | Handed to [[lord-baltimore\|Lord Baltimore]] at [[kidderminster\|Kidderminster]] | Complicated papers on the ranch's ownership, taken by [[asher\|Asher]] (Session 88). |
+| **Captured Ranch Arms & Armour** | [[the-ranch-near-hampton\|The ranch]] (Day 236) | BIAS CCR | Gauss rifles, ammunition and combat armor recovered in the post-battle search (Session 88). |
+| **Cash & Bearer Bond** | [[the-ranch-near-hampton\|The ranch]] (Day 236) | BIAS CCR | Cr 250,000 in cash and a bearer bond worth another Cr 250,000 (Session 88). |
 | **Psionic Clock Mechanism** | Mirassol Subterranean Pyramid | Left in situ / Destroyed | Ancient chronological gear mechanism connected to psionic frequencies. |
 
 ---

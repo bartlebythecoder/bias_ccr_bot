@@ -7,14 +7,15 @@ tags:
   - metropolis-station
   - ally
 date: 2026-07-28
-sessions: [73, 80, 82]
+sessions: [73, 80, 82, 88]
+last_updated: 2026-12-13
 ---
 
 # Kira
 
 **Summary**: Self-aware survivor android from the Disassembly Chamber of [[metropolis-station|Metropolis Station]] who allied with BIAS CCR.
 
-**Last updated**: 2026-10-27
+**Last updated**: 2026-12-13
 
 ---
 
@@ -52,7 +53,7 @@ In Session 75 (Session 75):
 
 ## Downtime Encampment, Sub-AI Architecture & Station Secrets (Session 76)
 
-During Days 201–206 aboard *The Raconteur* in the Loading Dock (Session 76):
+During Days 201â€“206 aboard *The Raconteur* in the Loading Dock (Session 76):
 - **Social Integration**: Fully integrated into shipboard life, mastering board games like chess and poker while conversing with the crew and the simians.
 - **Sub-AI Topology Intel**: Disclosed vital technical intelligence on station architecture, explaining that sub-AIs [[silas|Silas]] and [[the-minotaur|The Minotaur]] operate independently from Monarch's primary mainframe. Revealed that Monarch continuously consumes the majority of Metropolis's power and compute resources just to keep the Minotaur contained behind Level 2 bulkheads.
 - **Station Lead Guidance**: Provided navigational context for station blueprints, detailing the Silas control terminal, secret hangar, micro-hangar, and the locked compartment concealing a nuclear warhead.
@@ -74,9 +75,14 @@ In Session 79 (Session 79):
 
 ## Sentience & The Cove (Session 80)
 
+
 During the flight to [[the-cove|The Cove]], [[isambard|Isambard]] taught Kira and the simians blackjack, and Kira showed emotions and fears. Unlike the ordinary robots the crew knew, Kira was made sentient by [[monarch|Monarch]], though she is not a supercomputer (Session 80). Isambard proposed training her, [[isaiah|Isaiah]] and [[tomas|Tomas]] to help crew a larger ship (Session 80). Kira joined the crew at dinner with [[lord-baltimore|Lord Baltimore]], who questioned her (Session 80).
 
 Kira stayed aboard the [[raconteur|Raconteur]] when the team went down to [[tutin|Tutin]] on Day 230-1105 (Session 82).
+
+## The Voyage to Kidderminster (Session 88)
+
+Kira and [[isambard|Isambard]] remained on good terms during the voyage after the ranch (Session 88).
 
 ## Related pages
 

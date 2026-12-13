@@ -5,14 +5,14 @@ category: people
 tags:
   - people
   - protagonist
-sessions: [11, 80, 81, 82, 83, 84, 85, 86]
-last_updated: 2026-11-23
+sessions: [11, 80, 81, 82, 83, 84, 85, 86, 87, 88]
+last_updated: 2026-12-13
 ---
 # BIAS Corporate Conflict Resolution
 
 **Summary**: Legally registered corporate consulting and private security firm established on [[romentino|Romentino]] by [[beck|Beck]], [[asher|Asher]], [[isambard|Isambard]], and [[sarik|Sarik]] as an operational cover.
 
-**Last updated**: 2026-11-23
+**Last updated**: 2026-12-13
 
 ---
 
@@ -384,6 +384,24 @@ The hostage is [[dr-pearson|Dr. Pearson]], held at [[the-ranch-near-hampton|a de
 - **The attack:** The system shutdown failed and the cameras stayed active. The crew wounded **Aronis** and **Hedwig** with rifle fire, dropped **Brigitte** and wounded **Gertrude**, and blew a hole in the Den's wall. Aronis appeared dead; Sarik ordered Brigitte and Gertrude finished (Session 86).
 - **Dr. Pearson:** [[sarik|Sarik]] and Tomas found the unarmed [[dr-pearson|Dr. Pearson]] hiding in the guest suite and kept him restrained and alive (Session 86).
 - **Unresolved:** An unidentified man in full battle armor came down the stairs with a Gauss rifle (Session 86).
+
+## Taking the Ranch (Session 87)
+
+- **Alfred:** The man on the stairs was **Alfred**, second-in-command. [[asher|Asher]]'s opening bursts injured him and [[isambard|Isambard]] brought him down with one shot; his armour was too badly damaged to salvage (Session 87).
+- **Duquette and Genrich:** The other two gunmen came down behind him. Isambard hit [[duquette|Duquette]] twice and [[sky|Sky]] shot him down, firing twice more while he was prone; his [[nanite-belt|nanite belt]] had been healing him and he was dying. [[isaiah|Isaiah]] grappled **Genrich** twice, keeping him from escaping, and [[sarik|Sarik]] wounded him with rifle fire. Both were killed, and Duquette's belt was recovered and identified as a nanite belt (Session 87).
+- **Dr. Pearson:** [[tomas|Tomas]] held [[dr-pearson|Dr. Pearson]] through the whole fight (Session 87).
+- **Outcome:** Eighteen seconds after the fighting started, the ranch was taken. [[beck|Beck]] volunteered to sweep the second floor; the house had not yet been looted and the vehicles had not yet been found when the session ended (Session 87).
+
+## After the Ranch (Session 88)
+
+- **The wounded:** [[isaiah|Isaiah]] finished off a man who was barely alive, and the crew checked for wounds: [[beck|Beck]]'s foot was bleeding, [[isambard|Isambard]] had been injured, [[dr-pearson|Dr. Pearson]] was in shock, and [[rajiv|Rajiv]] was dead. The ranch had alerted law enforcement, and the subsector Navy's military police were expected to take it seriously (Session 88).
+- **The haul:** Searching the property with [[rene-desjardins|René Desjardins]]'s help, they found Gauss rifles, ammunition, combat armor, Cr 250,000 in cash, a bearer bond worth Cr 250,000, a highly illegal [[pocket-nuke|pocket nuke]] that [[asher|Asher]] confirmed was unarmed, and complicated ranch-ownership papers, which Asher took from a safe Beck found (Session 88).
+- **Leaving:** After about an hour the crew chose to leave rather than search further or burn the ranch (Session 88).
+- **Hampton:** They left René tied to a hotel bed, did not revisit Sybil, and met their contact, who had planted a false lead to send the Subsector Navy elsewhere. The contact said [[lord-baltimore|Lord Baltimore]] wanted the two [[nanite-belt|nanite belts]]; Isambard said they had retrieved only one. The crew made no decision on handing them over or negotiating payment (Session 88).
+- **Payment:** Sky said she had expected a share of the [[ancient-orb|Orb]] under her [[mirassol|Mirassol]] deal, and was paid Cr 250,000 in digital cash. Sky, [[isaiah|Isaiah]] and [[tomas|Tomas]] each received Cr 10,000 for their actions at the ranch; [[kira|Kira]] received nothing (Session 88).
+- **The jumps:** Training and routines continued on both legs and tensions eased, though [[sky|Sky]] called [[isambard|Isambard]] selfish and an embarrassment, and Sky and Tomas no longer enjoyed being in the same room. Asher became popular by making the others laugh; Isaiah and Tomas stayed on good terms, as did Isambard and Kira (Session 88).
+- **Dr. Pearson:** Beck drew Pearson's account of the three tribes of [[the-ancients|the Ancients]] — the Enochians, Canaanites and Amorites — and of how he came to the ranch (Session 88).
+- **Kidderminster:** The crew handed Pearson over without incident, received the agreed MCr 4, and gave Baltimore the ownership papers. Baltimore asked them to stay to meet [[duchess-margaret|the Duchess]] about future work, and they waited four weeks. The crew remains divided over the belts: Asher would give them to Baltimore for payment, while Beck and Sarik oppose it (Session 88).
 
 ## Related pages
 

@@ -5,27 +5,27 @@ category: people
 tags:
   - people
   - protagonist
-sessions: [1, 2, 3, 4, 5, 80, 81, 82, 83, 84, 85, 86]
-last_updated: 2026-11-23
+sessions: [1, 2, 3, 4, 5, 80, 81, 82, 83, 84, 85, 86, 87, 88]
+last_updated: 2026-12-13
 ---
 # Asher
 
 **Summary**: Brilliant chemist and elite hacker originating from the impoverished world of [[pharr|Pharr]] and educated on [[nesvorny|Nesvorny]], serving as scientific and cyber infiltration specialist for the crew.
 
-**Last updated**: 2026-11-23
+**Last updated**: 2026-12-13
 
 ---
 
 ## Background
 
-Asher was born on [[pharr|Pharr]] (0928), recognized as the poorest planet in the subsector (Sessions 1–5). Possessing exceptional intellectual acumen and drive, he escaped severe poverty by winning admittance to the prestigious university system on nearby [[nesvorny|Nesvorny]] (1028), completing advanced training in chemical sciences (Sessions 1–5).
+Asher was born on [[pharr|Pharr]] (0928), recognized as the poorest planet in the subsector (Sessions 1â€“5). Possessing exceptional intellectual acumen and drive, he escaped severe poverty by winning admittance to the prestigious university system on nearby [[nesvorny|Nesvorny]] (1028), completing advanced training in chemical sciences (Sessions 1â€“5).
 
-After losing his employment, he turned to high-risk covert intelligence operations with [[beck|Beck]], [[isambard|Isambard]], and [[sarik|Sarik]] (Sessions 1–5).
+After losing his employment, he turned to high-risk covert intelligence operations with [[beck|Beck]], [[isambard|Isambard]], and [[sarik|Sarik]] (Sessions 1â€“5).
 
 ## Technical & Infiltration Expertise
 
-- **Chemistry Specialist**: Highly skilled in laboratory analysis, chemical synthesis, and material diagnostics. Posed as a research chemist in the Science Building of [[kc-station|K.C. Station]] on [[mirassol|Mirassol]] (Sessions 1–5).
-- **Cyber Warfare**: Asher acts as the crew's cyber-intrusion expert. While his general routine administrative IT skills are standard, he possesses an extraordinary, intuitive talent as a hacker, capable of breaching secure databases, cracking protected firewalls, and bypassing corporate encryption protocols (Sessions 1–5).
+- **Chemistry Specialist**: Highly skilled in laboratory analysis, chemical synthesis, and material diagnostics. Posed as a research chemist in the Science Building of [[kc-station|K.C. Station]] on [[mirassol|Mirassol]] (Sessions 1â€“5).
+- **Cyber Warfare**: Asher acts as the crew's cyber-intrusion expert. While his general routine administrative IT skills are standard, he possesses an extraordinary, intuitive talent as a hacker, capable of breaching secure databases, cracking protected firewalls, and bypassing corporate encryption protocols (Sessions 1â€“5).
 
 - **Psionic Detection Invention**: On circa Day 32-1105, Asher modified a standard radiological Geiger counter into a functional psionic-wave field sensor, enabling the crew to quantify psionic shockwaves and navigate directly to the [[mirassol-pyramid|Mirassol Pyramid]] (Session 6). Guarded the rear rank during the subterranean breach (Session 6).
 
@@ -63,7 +63,7 @@ Upon touching down at Csabai on Day 56-1105 amid media fanfares, Asher received 
 
 ## Surveillance Forensics, Finding the Beaugard, and Clinic Augmentations
 
-On Day 57-1105, Asher collaborated with [[sky|Sky]] to analyze the camera on/off timestamps at [[csabai-palace|Csabai Palace]], exposing [[vivienne-lacroix|Vivienne LaCroix]]'s clandestine detour to visit [[lord-edgar|Lord Edgar]] (Sessions 22–23). Searching Vivienne's room on a tactical hunch from [[beck|Beck]], Asher discovered the hidden [[beaugard-painting|Beaugard Painting]] behind another canvas (Sessions 22–23). As a reward, Asher received formal ball attire and spent a month receiving physical augmentations in [[viscount-rittenhouse|Viscount Rittenhouse of Csabai]]'s clinic (Sessions 22–23).
+On Day 57-1105, Asher collaborated with [[sky|Sky]] to analyze the camera on/off timestamps at [[csabai-palace|Csabai Palace]], exposing [[vivienne-lacroix|Vivienne LaCroix]]'s clandestine detour to visit [[lord-edgar|Lord Edgar]] (Sessions 22â€“23). Searching Vivienne's room on a tactical hunch from [[beck|Beck]], Asher discovered the hidden [[beaugard-painting|Beaugard Painting]] behind another canvas (Sessions 22â€“23). As a reward, Asher received formal ball attire and spent a month receiving physical augmentations in [[viscount-rittenhouse|Viscount Rittenhouse of Csabai]]'s clinic (Sessions 22â€“23).
 
 ## The Precursor Vision and Irklan Counter-Ambush
 
@@ -71,7 +71,7 @@ On Day 89-1105, following discharge from the Rittenhouse Clinic, Asher investiga
 
 ## Archival Investigations Across Apex and Csabai Palace
 
-On Days 90–91-1105, Asher conducted research into the enigmatic target [[darnes|Darnes]] (Session 25). He traveled to the floating city of [[apex|Apex]] to scour public and municipal archives while attempting to breach [[ling-standard-products|Ling Standard Products]] networks, subsequently auditing the private library of [[csabai-palace|Csabai Palace]] with credentials arranged by [[margaux-evans|Margaux Evans]] (Session 25).
+On Days 90â€“91-1105, Asher conducted research into the enigmatic target [[darnes|Darnes]] (Session 25). He traveled to the floating city of [[apex|Apex]] to scour public and municipal archives while attempting to breach [[ling-standard-products|Ling Standard Products]] networks, subsequently auditing the private library of [[csabai-palace|Csabai Palace]] with credentials arranged by [[margaux-evans|Margaux Evans]] (Session 25).
 
 ## Escaping Mrs. Tuttle's Incinerator Ambush
 
@@ -88,11 +88,11 @@ On Day 93-1105 in their [[apex|Apex]] apartment, Asher touched the vibrating [[a
 ## Infiltration of Suliman & Hacking Project Chimera
 On Day 115-1105, Asher created a comprehensive digital cover story, credentials, and correspondence enabling the crew to infiltrate the [[wu-ketai|Wu-Ketai]] mining asteroid [[suliman|Suliman]] as a workers' rights lobby group capable of withstanding three days of scrutiny (Session 34). During checkpoint interrogations, Asher deflected corporate questioning about his background and mission objectives without disclosing sensitive information (Session 34).
 
-Later, operating within [[the-warrens|The Warrens]] with remote support from Joanne, Asher hacked into the Wu-Ketai corporate network (Session 34). His electronic intrusion revealed five classified initiatives—[[project-chimera|Project Chimera]], *Operation Nightingale*, *Gemini Initiative*, *Shadow Walker*, and *Echo Bloom*—leading the team to prioritize investigation into Chimera. His search also confirmed severe worker discontent driven by production pressure and the abrupt cancellation of a planned worker care center (Session 34).
+Later, operating within [[the-warrens|The Warrens]] with remote support from Joanne, Asher hacked into the Wu-Ketai corporate network (Session 34). His electronic intrusion revealed five classified initiativesâ€”[[project-chimera|Project Chimera]], *Operation Nightingale*, *Gemini Initiative*, *Shadow Walker*, and *Echo Bloom*â€”leading the team to prioritize investigation into Chimera. His search also confirmed severe worker discontent driven by production pressure and the abrupt cancellation of a planned worker care center (Session 34).
 
 During detention on the night of Day 115, Asher uncovered that Project Chimera aimed to genetically engineer uplifted simians requiring substantially reduced metabolic and caloric intake (Session 35). On Day 116, after parrying checkpoint officer [[anya-suliman|Anya]]'s inquiries regarding missing officer [[hector|Hector Nilasen]], Asher collaborated with [[beck|Beck]] and broker [[romero|Romero]] to hack the asteroid's surveillance network (Session 35). Their cyber penetration mapped the final movements of Hector, missing scientist [[richard-lundquist|Richard Lundquist]], and Chief of Security [[marcus-fortune|Marcus Fortune]] into the surveillance blind spot of the core laboratories, uncovering an unidentified patient in a medical bed being transported through Fortune's private suite (Session 35).
 
-Investigating the blind spot at [[the-blue-moose|The Blue Moose]] later on Day 116, Asher and [[sarik|Sarik]] discovered the secret utility passage hidden behind the restroom (Session 36). Asher analyzed the keycard security lock, finding it required high-level credentials. After Beck secured an executive scientist pass, Asher retrieved janitorial uniforms and lab coats from the utility closet to disguise the team. Striding through the active laboratory, Asher unlocked an interior security door—and came face to face with his former [[kc-station|K.C. Station]] colleague [[george-castle|Dr. George Castle]], who recognized him immediately (Session 36).
+Investigating the blind spot at [[the-blue-moose|The Blue Moose]] later on Day 116, Asher and [[sarik|Sarik]] discovered the secret utility passage hidden behind the restroom (Session 36). Asher analyzed the keycard security lock, finding it required high-level credentials. After Beck secured an executive scientist pass, Asher retrieved janitorial uniforms and lab coats from the utility closet to disguise the team. Striding through the active laboratory, Asher unlocked an interior security doorâ€”and came face to face with his former [[kc-station|K.C. Station]] colleague [[george-castle|Dr. George Castle]], who recognized him immediately (Session 36).
 
 Following Castle's lead on Day 117, Asher accompanied Beck to the Suliman Care Facility to locate patient [[shailok|Shailok]] (Session 37). After witnessing the aged Richard Lundquist suffer cardiac arrest while gasping "Echo Bloom", Asher and Beck hacked into the Wu-Ketai corporate network to pull the classified dossiers on [[project-echo-bloom|Project Echo Bloom]]. Asher's digital penetration deciphered the technology of [[chrono-energetic-siphoning|Chrono-Energetic Siphoning]], exposing Wu-Ketai's active program to harvest human lifespan (Session 37).
 
@@ -119,7 +119,7 @@ Later on Day 130-1105, Asher joined [[beck|Beck]] in monitoring the telemetry fr
 
 ## Vetting Risiano Tiler & Triangulating Sarik's Earbud
 
-On the evening of Day 130-1105, Asher vetted the press credentials of independent journalist [[risiano-tiler|Risiano Tiler]], confirming her standing and investigative background across Arico El Nuevo before the crew agreed to trade information (Session 47). When Sarik was abducted by the telepathic operative [[julie|Julie]] on Day 131, Asher initiated immediate cyber and digital tracing of Julie's route, helped coordinate the acquisition of psionic protection helmets, and focused intensely on LRT transit and station network systems until 5:00 PM (Sessions 47–48).
+On the evening of Day 130-1105, Asher vetted the press credentials of independent journalist [[risiano-tiler|Risiano Tiler]], confirming her standing and investigative background across Arico El Nuevo before the crew agreed to trade information (Session 47). When Sarik was abducted by the telepathic operative [[julie|Julie]] on Day 131, Asher initiated immediate cyber and digital tracing of Julie's route, helped coordinate the acquisition of psionic protection helmets, and focused intensely on LRT transit and station network systems until 5:00 PM (Sessions 47â€“48).
 
 Asher remotely enhanced [[sarik|Sarik's]] earpiece receiver to record and amplify ambient station soundscapes. Operating his communications hub alongside Beck, Asher listened in while [[sky|Sky]] set off an air horn at transit stops, successfully calculating the acoustic delay to triangulate Sarik to a specific LRT tram station facility (Session 48). Asher then prepped intrusions into municipal CCTV feeds to track Julie's transport arrangements. At 7:00 PM, Asher fielded an incoming secure call from corporate liaison [[ridpath|Mr. Ridpath]] and facilitated an encrypted three-way conference call with Julie, engaging her in negotiations while Beck conducted tactical searches of the building (Session 48).
 
@@ -143,7 +143,7 @@ When Beck and Sarik raided the [[zero-g-vipers|Zero-G Vipers]] clubhouse at [[ca
 
 ## Tracing Omni, Packing the Ancient Orb & Park 32 Overwatch
 
-Upon Beck's call from Jonestown, Asher packed essential expedition gear—including the [[ancient-orb|Ancient Orb]] and psionic defense helmets—and mobilized with simians [[isaiah|Isaiah]] and [[tomas|Tomas]] to rendezvous at Halfway Cafe (Session 52).
+Upon Beck's call from Jonestown, Asher packed essential expedition gearâ€”including the [[ancient-orb|Ancient Orb]] and psionic defense helmetsâ€”and mobilized with simians [[isaiah|Isaiah]] and [[tomas|Tomas]] to rendezvous at Halfway Cafe (Session 52).
 
 Analyzing the decrypted financial data from the Vipers' laptop, Asher ran corporate registry checks on shell entity [[omni|Omni]], identifying [[starka-pramerski|Starka Pramerski]] as its sole employee and tracking down his residential address. While en route to Pramerski's home, Asher received a direct priority alert from the anonymous Tipster: *"Save Starka Pramerski. Park 32. Hurry."* (Session 52). At Park 32, Asher maintained perimeter tactical surveillance alongside Sarik as Hunter's Heroes cordoned the area (Session 52).
 
@@ -170,13 +170,13 @@ On Day 133-1105, Asher remained at the team's operations base while Beck, Sarik,
 
 At the [[stardust-casino|Stardust Casino]] charity gala on the evening of Day 133-1105, Asher advised keeping Sky's identity concealed from [[the-man-with-the-gun|The Man With The Gun]] to maintain operational calm (Session 55). Inside the Grand Ballroom, Asher took up a stationary surveillance position near an emergency exit, monitoring ballroom crowd dynamics, police movements, and egress routes while Beck intercepted the assistant's comms regarding the midnight starship departure (Session 55).
 
-## Jollynn Estate Infiltration, Phone Cracking & Bounty Transmission (Session 56–57)
+## Jollynn Estate Infiltration, Phone Cracking & Bounty Transmission (Session 56â€“57)
 
-During the assault on Marie Orslo Jollynn's mansion on Day 133-1105, Asher provided technical reconnaissance and tactical fire support (Sessions 56–57):
+During the assault on Marie Orslo Jollynn's mansion on Day 133-1105, Asher provided technical reconnaissance and tactical fire support (Sessions 56â€“57):
 - **Perimeter Camera Sweep**: Confirmed the complete absence of exterior security cameras, enabling the team to inspect ground-floor windows and service doors unhindered.
 - **Combat Support & First Aid**: Rushed to assist Sky in the maid's quarters and sprinted to retrieve emergency trauma medikits, administering critical stabilization aid to Sarik following his brutal balcony firefight.
 - **Diversion against Richard**: When chief bodyguard Richard entered the residence, Asher created a noise distraction on the upper level, drawing Richard's focus away and allowing Tomas and Sky to incapacitate him silently.
-- **Phone Cracking & Evidence Relay**: Following Jollynn's execution, Asher seized her unlocked mobile phone and disabled its remote wipe and security features. Asher extracted call records and operational archives, transmitting them to attorney [[ridpath|Ridpath]] to prove Jollynn's control of [[the-stratemeyers|The Stratemeyers]] and secure the 800,000 credit bounty payment (Sessions 56–57).
+- **Phone Cracking & Evidence Relay**: Following Jollynn's execution, Asher seized her unlocked mobile phone and disabled its remote wipe and security features. Asher extracted call records and operational archives, transmitting them to attorney [[ridpath|Ridpath]] to prove Jollynn's control of [[the-stratemeyers|The Stratemeyers]] and secure the 800,000 credit bounty payment (Sessions 56â€“57).
 
 ## Eternity Station Sabbatical & Metropolis Preparation (Session 58)
 During the seven-week rest and preparation interval on [[eternity-station|Eternity Station]] (Session 58):
@@ -223,7 +223,7 @@ Navigating Level 2 on Day 189-1105 (Session 64):
 - **Scanner Repair Assessment**: Examined the bathroom handheld scanner, deducing it was a postmortem human-vs-synthetic biological detector and preparing to repair its circuitry.
 
 ## Strategic Drinking Council, Arkady Interview & Scanner Repair (Session 65)
-Across Days 189–190 on *The Bell* and shipboard (Session 65):
+Across Days 189â€“190 on *The Bell* and shipboard (Session 65):
 - **Late-Night Whiskeys**: Over aged whisky with Sarik and Isambard, Asher evaluated their station salvage (valued between MCr 1.0 and 2.0) and agreed to interrogate the inhabitants of *The Bell* to gather deeper operational intel, pondering if Ghost Eater could be hired as an expedition diver.
 - **Private Interview with Arkady**: Presented Arkady with a kitchen gift in his quarters. Arkady cautioned Asher that Magnus was crippled by "The Bends" and needed removal from the station, warned against ever revealing station artifacts in civilization, and revealed Ghost Eater had been stranded on *The Bell* for up to two years.
 - **Workshop Repairs**: Began hands-on workshop repairs on the broken postmortem synthetic scanner alongside Isambard.
@@ -295,7 +295,7 @@ On Day 192+ (Session 75):
 - **Black Beetle Sphere Analysis**: In the ship's laboratory during the week-long downtime, conducted initial physical and radiological analysis on a recovered Precursor black sphere fitted with articulated, beetle-like legs.
 
 ## Loading Dock Encampment, Schematics Analysis & George Castle Warning (Session 76)
-During Days 201–206 aboard *The Raconteur* in the Loading Dock (Session 76):
+During Days 201â€“206 aboard *The Raconteur* in the Loading Dock (Session 76):
 - **Station Technical Analysis**: Collaborated with Kira to map hidden Metropolis infrastructure, analyzing readouts revealing [[silas|Silas]], the contained status of [[the-minotaur|The Minotaur]] on Level 2, and the presence of a secret nuclear warhead.
 - **George Castle Transmission**: Received an urgent, fragmented comms transmission from [[george-castle|George Castle]], who warned Asher that Psalmist boarding parties were preparing an imminent raid to seize their Precursor relics before his signal abruptly cut out.
 - **Warhead Opposition**: Vigorously cautioned Isambard against any plan to detonate the station's hidden nuclear device, warning that an uncontrolled radiological explosion would destroy their own ship and trap them inside the hull.
@@ -303,7 +303,7 @@ During Days 201–206 aboard *The Raconteur* in the Loading Dock (Session 76):
 ## Lord Baltimore Appeal, Flight Computer Hack & Brain-Scan Purge (Session 77)
 On Day 208 during the incursion through Micro-Hangar C-118 toward the nuclear warhead (Session 77):
 - **Baltimore Comms Initiative**: Proposed reaching out to [[sky|Sky]] to send an urgent dispatch to [[lord-baltimore|Lord Baltimore]], seeking to leverage Baltimore's high-level influence to delay or redirect Duchess Margaret's inbound Redshirt Navy fleet.
-- **Flight Navigation Computer Hack**: In Micro-Hangar C-118, penetrated the main hangar control room systems, discovering multiple docked scout vessels programmed for autonomous flight to [[kidderminster|Kidderminster]] and [[lachat|T’Lachat]]. Configured his cyber-deck to trigger remote launches and dispatched one vessel to locate Metropolis's exterior secret hangar.
+- **Flight Navigation Computer Hack**: In Micro-Hangar C-118, penetrated the main hangar control room systems, discovering multiple docked scout vessels programmed for autonomous flight to [[kidderminster|Kidderminster]] and [[lachat|Tâ€™Lachat]]. Configured his cyber-deck to trigger remote launches and dispatched one vessel to locate Metropolis's exterior secret hangar.
 - **Brain-Scan Archive Exfiltration**: Discovered the docked vessels held digitized cognitive brain scans of hundreds of individuals, including complete recordings of the four BIAS CCR operatives. Copied the entire archive to his laptop and wiped the shipboard databanks to thwart Monarch's infiltration plots.
 - **Forensic Confirmation**: In the Inspection Booth, forensically examined the Psalmist casualty neutralized by Sarik, confirming the operative was biological and human.
 
@@ -347,14 +347,27 @@ Asher studied mechanics during the voyage. He told the crew he was unhappy that 
 
 - **Kill switch:** The team chose not to rely on the kill switch Asher carries, holding it back as a response to an alarm. It was still unused on Day 236 (Session 85).
 - **Day 236:** Asher covered the ambush west of [[the-ranch-near-hampton|the ranch]] and warned that [[rajiv|Rajiv]] could regenerate, prompting his decapitation (Session 85).
-- **René:** He argued for keeping [[rene-desjardins|René Desjardins]] alive to answer the radio check-ins (Session 85).
+- **RenÃ©:** He argued for keeping [[rene-desjardins|RenÃ© Desjardins]] alive to answer the radio check-ins (Session 85).
 
 ## The Assault (Session 86)
 
-- **René:** Asher argued they should not kill René yet, in case he knew something useful, and relayed René's claim that [[duquette|Duquette]] was the only other person at the ranch with a [[nanite-belt|nanite belt]] (Session 86).
+- **RenÃ©:** Asher argued they should not kill RenÃ© yet, in case he knew something useful, and relayed RenÃ©'s claim that [[duquette|Duquette]] was the only other person at the ranch with a [[nanite-belt|nanite belt]] (Session 86).
 - **The plan:** He, [[isambard|Isambard]] and [[isaiah|Isaiah]] would breach the Den from outside. Asher took charge of the explosives and planned to place the breaching charge (Session 86).
 - **The breach:** He set the remote charge, whose blast opened a hole in the wall of the Den (Session 86).
 - **Dr. Pearson:** He refused to approach the unarmed [[dr-pearson|Dr. Pearson]] in the open while the house was not yet cleared (Session 86).
+
+## The Fight Inside the House (Session 87)
+
+- **The first gunman:** He fired his Gauss rifle on full automatic at **Alfred**, the first of three armoured men coming down the stairs. His first two shots hit and injured Alfred, who was then brought down by [[isambard|Isambard]] (Session 87).
+- **Loadout:** He was close enough to reach the stun grenades on Isambard's belt. He could see neither of the two remaining gunmen and had no grenade of his own (Session 87).
+- **The basement:** While the fight went on above, Asher searched the basement for armour. He found a trapdoor in the utility room and descended through it, finding a furnace but no armour and nothing else of value (Session 87).
+
+## Aftermath & the Voyage (Session 88)
+
+- **The pocket nuke:** He confirmed that the highly illegal pocket nuke found on the ranch was unarmed (Session 88).
+- **The ownership papers:** He took the ranch-ownership papers from the safe [[beck|Beck]] found (Session 88).
+- **Popularity:** He became popular with the crew during the voyage after making them laugh (Session 88).
+- **The belts:** He was willing to give the [[nanite-belt|nanite belts]] to [[lord-baltimore|Lord Baltimore]] for payment (Session 88).
 
 ## Related pages
 
@@ -522,4 +535,4 @@ Asher studied mechanics during the voyage. He told the crew he was unhappy that 
 - [[admiral-grace-inn|Admiral Grace Inn]]
 - [[duquette|Duquette]]
 - [[rajiv|Rajiv]]
-- [[rene-desjardins|René Desjardins]]
+- [[rene-desjardins|RenÃ© Desjardins]]

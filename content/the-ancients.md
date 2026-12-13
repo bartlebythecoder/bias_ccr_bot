@@ -8,13 +8,14 @@ tags:
 sources:
   - "[[metropolis-station]]"
   - "[[battle-of-liberty]]"
-last_updated: 2026-09-20
+sessions: [88]
+last_updated: 2026-12-13
 ---
 # The Ancients
 
-**Summary**: Enigmatic precursor species inhabiting Sector Solo-6 over 300,000 years ago whose cataclysmic wars created the La Libertad asteroid belt; artifacts remain strictly regulated by the IIS.
+**Summary**: Enigmatic precursor species inhabiting Sector Solo-6 over 300,000 years ago, remembered as three tribes — Enochians, Canaanites and Amorites — whose cataclysmic wars created the La Libertad asteroid belt; artifacts remain strictly regulated by the IIS.
 
-**Last updated**: 2026-09-20
+**Last updated**: 2026-12-13
 
 ---
 
@@ -26,6 +27,20 @@ The term "Ancients" denotes an unknown number of non-human, hyper-advanced alien
 
 - **The Mirassol Pyramid**: A subterranean precursor pyramid situated beneath the permafrost of [[mirassol|Mirassol]] in the [[romentino|Romentino]] system, which became the target of black-market plundering by [[blue-lou-boyle|Blue Lou Boyle]] in 1105 (Sessions 1–5).
 
+## The Three Tribes (Session 88)
+
+[[dr-pearson|Dr. Pearson]] described the Ancients as three tribes, each associated with a different class of artifact (Session 88):
+
+| Tribe | Associated with |
+| :--- | :--- |
+| **Enochians** | Artifacts involving time |
+| **Canaanites** | Nanites |
+| **Amorites** | Pseudo-flesh and advanced AI |
+
+Scholars disagreed about whether the three were civilizations of a single species or three separate species (Session 88).
+
+Pearson specialised in Enochian artifacts. He believed many remained undiscovered across the Lower Circuit, and that Enochian pyramids lay buried there (Session 88).
+
 ## Prohibited Artifacts & Synthetic Risks
 
 Imperial law strictly mandates that any discovery of Ancient sites or artifacts must be reported immediately to the IIS:
@@ -35,7 +50,8 @@ Imperial law strictly mandates that any discovery of Ancient sites or artifacts 
 
 - [[battle-of-liberty|Battle of Liberty]]
 - [[metropolis-station|Metropolis Station]]
-- [[the-ancients|The Ancients]]
 - [[mirassol-pyramid|Mirassol Pyramid]]
 - [[mirassol|Mirassol]]
 - [[ancient-orb|Ancient Orb]]
+- [[dr-pearson|Dr. Pearson]]
+- [[nanite-belt|Nanite Belt]]
