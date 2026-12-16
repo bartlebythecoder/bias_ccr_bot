@@ -29,9 +29,9 @@ title: "People & Operatives"
 - [[sera-berry|Sera Berry]]: Baroness of the Berry family on Kidderminster, brittle with inferiors and flinching before counts.
 - [[ottokar-rancke-madsen|Ottokar Rancke-Madsen]]: Baron of the Rancke-Madsen family on Kidderminster, a fixer who arranges things quietly.
 - [[marle-mooney|Marle Mooney]]: Baroness of the Mooney family by marriage, who runs the Gemünden stills and never stops talking.
-- [[lord-julian|Lord Julian]]: Son of Viscount Rittenhouse, unwittingly drugged during his guard vigil in Csabai Palace.
-- [[lord-edgar|Lord Edgar]]: Curt younger brother of Viscount Rittenhouse implicated in the Beaugard theft plot.
-- [[lady-eleanor-finch|Lady Eleanor Finch]]: Daughter of Viscount Rittenhouse, protective of her brother Lord Julian.
+- [[julian_finch|Lord Julian]]: Son of Viscount Rittenhouse, unwittingly drugged during his guard vigil in Csabai Palace.
+- [[edgar_finch|Lord Edgar]]: Curt younger brother of Viscount Rittenhouse implicated in the Beaugard theft plot.
+- [[eleanor-finch|Lady Eleanor Finch]]: Daughter of Viscount Rittenhouse, protective of her brother Lord Julian.
 - [[jean-luc-cartier|Jean Luc Cartier]]: Nobleman nephew of Viscount Rittenhouse, eloping to Marcolandia.
 - [[lord-baltimore|Lord Baltimore]]: Noble and Redshirt naval intelligence officer for the Duchess; Cooper's contact and BIAS CCR's patron.
 - [[elsa-fisher|Elsa Fisher]]: Beck's contact in Duchess Margaret's inner circle on Kidderminster.

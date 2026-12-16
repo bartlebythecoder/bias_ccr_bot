@@ -27,7 +27,7 @@ The palace maintains a specialized internal security architecture:
 
 ## The Beaugard Theft
 
-On Day 57-1105, the historic [[beaugard-painting|Beaugard Painting]] on loan from [[kidderminster|Kidderminster]] was stolen from the gallery during a vigil kept by [[lord-julian|Lord Julian]] (Sessions 22–23). [[bias-ccr|BIAS Corporate Conflict Resolution]] conducted a discrete forensic audit of the palace system, uncovering that [[vivienne-lacroix|Vivienne LaCroix]] and [[lord-edgar|Lord Edgar]] exploited the privacy shut-off protocol to drug Julian and conceal the artwork within the palace suites (Sessions 22–23).
+On Day 57-1105, the historic [[beaugard-painting|Beaugard Painting]] on loan from [[kidderminster|Kidderminster]] was stolen from the gallery during a vigil kept by [[julian_finch|Lord Julian]] (Sessions 22–23). [[bias-ccr|BIAS Corporate Conflict Resolution]] conducted a discrete forensic audit of the palace system, uncovering that [[vivienne-lacroix|Vivienne LaCroix]] and [[edgar_finch|Lord Edgar]] exploited the privacy shut-off protocol to drug Julian and conceal the artwork within the palace suites (Sessions 22–23).
 
 ---
 
@@ -40,10 +40,10 @@ On Day 91-1105, the palace library became an assassination ambush site when lead
 - [[csabai|Csabai]]
 - [[viscount-rittenhouse|Viscount Rittenhouse of Csabai]]
 - [[beaugard-painting|Beaugard Painting]]
-- [[lord-julian|Lord Julian]]
+- [[julian_finch|Lord Julian]]
 - [[vivienne-lacroix|Vivienne LaCroix]]
-- [[lord-edgar|Lord Edgar]]
-- [[lady-eleanor-finch|Lady Eleanor Finch]]
+- [[edgar_finch|Lord Edgar]]
+- [[eleanor-finch|Lady Eleanor Finch]]
 - [[sterling|Sterling]]
 - [[morgan|Morgan]]
 - [[bias-ccr|BIAS Corporate Conflict Resolution]]

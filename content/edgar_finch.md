@@ -22,7 +22,7 @@ Lord Edgar is the younger brother of [[viscount-rittenhouse|Viscount Rittenhouse
 
 ## Implication in the Beaugard Theft
 
-On Day 57-1105, during the internal investigation into the theft of the [[beaugard-painting|Beaugard Painting]], electronic surveillance timestamp analysis conducted by [[asher|Asher]] and [[sky|Sky]] uncovered an unrecorded meeting: [[vivienne-lacroix|Vivienne LaCroix]] had spent ten minutes inside Lord Edgar's private apartments immediately before entering the gallery to drug [[lord-julian|Lord Julian]] with sedated coffee (Sessions 22–23). 
+On Day 57-1105, during the internal investigation into the theft of the [[beaugard-painting|Beaugard Painting]], electronic surveillance timestamp analysis conducted by [[asher|Asher]] and [[sky|Sky]] uncovered an unrecorded meeting: [[vivienne-lacroix|Vivienne LaCroix]] had spent ten minutes inside Lord Edgar's private apartments immediately before entering the gallery to drug [[julian_finch|Lord Julian]] with sedated coffee (Sessions 22–23). 
 
 While the operatives successfully recovered the stolen artwork from Vivienne's suite, the exact punitive measures or disciplinary actions handed down by Viscount Rittenhouse against Lord Edgar for his complicity were handled confidentially within the royal family (Sessions 22–23).
 
@@ -31,7 +31,7 @@ While the operatives successfully recovered the stolen artwork from Vivienne's s
 ## Related pages
 
 - [[viscount-rittenhouse|Viscount Rittenhouse of Csabai]]
-- [[lord-julian|Lord Julian]]
+- [[julian_finch|Lord Julian]]
 - [[vivienne-lacroix|Vivienne LaCroix]]
 - [[csabai-palace|Csabai Palace]]
 - [[beaugard-painting|Beaugard Painting]]

@@ -60,7 +60,7 @@ Upon touching down at Csabai starport on Day 56-1105, Sky helped introduce a pat
 
 ## Forensic Log Analysis at Csabai Palace
 
-On Day 57-1105, Sky assisted [[asher|Asher]] in auditing the sensor logs of [[csabai-palace|Csabai Palace]], identifying the key timestamp anomaly where [[vivienne-lacroix|Vivienne LaCroix]] spent ten unmonitored minutes with [[lord-edgar|Lord Edgar]] before drugging [[lord-julian|Lord Julian]] (Sessions 22–23).
+On Day 57-1105, Sky assisted [[asher|Asher]] in auditing the sensor logs of [[csabai-palace|Csabai Palace]], identifying the key timestamp anomaly where [[vivienne-lacroix|Vivienne LaCroix]] spent ten unmonitored minutes with [[edgar_finch|Lord Edgar]] before drugging [[julian_finch|Lord Julian]] (Sessions 22–23).
 
 ## Starport Errands and Interrogation
 
@@ -262,7 +262,7 @@ Later she cleared the living room and entered the kitchen (Session 86).
 - [[isidora|Isidora]]
 - [[csabai-palace|Csabai Palace]]
 - [[beaugard-painting|Beaugard Painting]]
-- [[lord-edgar|Lord Edgar]]
+- [[edgar_finch|Lord Edgar]]
 - [[the-doves|The Doves]]
 - [[csabai-starport-alpha|Csabai Starport Alpha]]
 - [[the-cove|The Cove]]

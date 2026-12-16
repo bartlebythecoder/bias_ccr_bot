@@ -18,7 +18,7 @@ last_updated: 2026-09-20
 
 ## Lineage & Role
 
-Lord Julian is the son of [[viscount-rittenhouse|Viscount Rittenhouse of Csabai]], the planetary ruler of [[csabai|Csabai]], and the brother of [[lady-eleanor-finch|Lady Eleanor Finch]] (Sessions 22–23). Julian struggles under deep feelings of personal inadequacy, acutely aware of his father's chronic disappointment in his capabilities and character (Sessions 22–23).
+Lord Julian is the son of [[viscount-rittenhouse|Viscount Rittenhouse of Csabai]], the planetary ruler of [[csabai|Csabai]], and the brother of [[eleanor-finch|Lady Eleanor Finch]] (Sessions 22–23). Julian struggles under deep feelings of personal inadequacy, acutely aware of his father's chronic disappointment in his capabilities and character (Sessions 22–23).
 
 ## The Painting Theft
 
@@ -34,6 +34,6 @@ During his watch, Julian's girlfriend, [[vivienne-lacroix|Vivienne LaCroix]], br
 - [[csabai-palace|Csabai Palace]]
 - [[beaugard-painting|Beaugard Painting]]
 - [[vivienne-lacroix|Vivienne LaCroix]]
-- [[lady-eleanor-finch|Lady Eleanor Finch]]
-- [[lord-edgar|Lord Edgar]]
+- [[eleanor-finch|Lady Eleanor Finch]]
+- [[edgar_finch|Lord Edgar]]
 - [[bias-ccr|BIAS Corporate Conflict Resolution]]

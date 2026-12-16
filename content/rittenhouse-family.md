@@ -70,15 +70,15 @@ RM      --    Relationship with the Rancke-Madsen family
 
 ## Members
 
-- [[lady-eleanor-finch|Lady Eleanor Finch]] — daughter of the Viscount of Csabai, a cadet of the family with a courtesy title and no land of her own.
+- [[eleanor-finch|Lady Eleanor Finch]] — daughter of the Viscount of Csabai, a cadet of the family with a courtesy title and no land of her own.
 
 ## Related pages
 
 - [[house-yetrina|House Yetrina]]
 - [[noble-houses|Noble Houses]]
 - [[viscount-rittenhouse|Viscount Rittenhouse of Csabai]]
-- [[lady-eleanor-finch|Lady Eleanor Finch]]
-- [[lord-julian|Lord Julian]]
-- [[lord-edgar|Lord Edgar]]
+- [[eleanor-finch|Lady Eleanor Finch]]
+- [[julian_finch|Lord Julian]]
+- [[edgar_finch|Lord Edgar]]
 - [[csabai|Csabai]]
 - [[kidderminster|Kidderminster]]

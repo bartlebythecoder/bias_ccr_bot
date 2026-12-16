@@ -63,7 +63,7 @@ Upon touching down at Csabai on Day 56-1105 amid media fanfares, Asher received 
 
 ## Surveillance Forensics, Finding the Beaugard, and Clinic Augmentations
 
-On Day 57-1105, Asher collaborated with [[sky|Sky]] to analyze the camera on/off timestamps at [[csabai-palace|Csabai Palace]], exposing [[vivienne-lacroix|Vivienne LaCroix]]'s clandestine detour to visit [[lord-edgar|Lord Edgar]] (Sessions 22–23). Searching Vivienne's room on a tactical hunch from [[beck|Beck]], Asher discovered the hidden [[beaugard-painting|Beaugard Painting]] behind another canvas (Sessions 22–23). As a reward, Asher received formal ball attire and spent a month receiving physical augmentations in [[viscount-rittenhouse|Viscount Rittenhouse of Csabai]]'s clinic (Sessions 22–23).
+On Day 57-1105, Asher collaborated with [[sky|Sky]] to analyze the camera on/off timestamps at [[csabai-palace|Csabai Palace]], exposing [[vivienne-lacroix|Vivienne LaCroix]]'s clandestine detour to visit [[edgar_finch|Lord Edgar]] (Sessions 22–23). Searching Vivienne's room on a tactical hunch from [[beck|Beck]], Asher discovered the hidden [[beaugard-painting|Beaugard Painting]] behind another canvas (Sessions 22–23). As a reward, Asher received formal ball attire and spent a month receiving physical augmentations in [[viscount-rittenhouse|Viscount Rittenhouse of Csabai]]'s clinic (Sessions 22–23).
 
 ## The Precursor Vision and Irklan Counter-Ambush
 
@@ -516,7 +516,7 @@ Asher studied mechanics during the voyage. He told the crew he was unhappy that 
 - [[csabai-palace|Csabai Palace]]
 - [[beaugard-painting|Beaugard Painting]]
 - [[vivienne-lacroix|Vivienne LaCroix]]
-- [[lord-edgar|Lord Edgar]]
+- [[edgar_finch|Lord Edgar]]
 - [[the-doves|The Doves]]
 - [[calmer-singh|Calmer Singh]]
 - [[henrys-tavern|Henry's Tavern]]

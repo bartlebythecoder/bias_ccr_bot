@@ -1,19 +1,23 @@
 ---
-title: "Lady Eleanor Finch"
+title: Lady Eleanor Finch
 type: person
 category: people
 tags:
   - people
   - npc
   - nobility
-sessions: [22, 23]
+sessions:
+  - 22
+  - 23
 sources:
   - "[[rittenhouse-family]]"
 last_updated: 2026-12-16
+aliases:
+  - Lady Eleanor FInch
 ---
-# Lady Eleanor Finch
+# Eleanor Finch
 
-**Summary**: Lady of the [[rittenhouse-family|Rittenhouse family]], a [[noble-houses|noble family]] of [[house-yetrina|House Yetrina]]; daughter of [[viscount-rittenhouse|Viscount Rittenhouse of Csabai]] and sister to [[lord-julian|Lord Julian]], known on [[kidderminster|Kidderminster]] as a cadet of the House with a great name and no land of her own.
+**Summary**: Lady of the [[rittenhouse-family|Rittenhouse family]], a [[noble-houses|noble family]] of [[house-yetrina|House Yetrina]]; daughter of [[viscount-rittenhouse|Viscount Rittenhouse of Csabai]] and sister to [[julian_finch|Lord Julian]], known on [[kidderminster|Kidderminster]] as a cadet of the House with a great name and no land of her own.
 
 **Last updated**: 2026-12-16
 
@@ -34,7 +38,7 @@ Twenty-six, rich, and bored to the point of recklessness — and bored in a way 
 - [[rittenhouse-family|Rittenhouse Family]]
 - [[house-yetrina|House Yetrina]]
 - [[viscount-rittenhouse|Viscount Rittenhouse of Csabai]]
-- [[lord-julian|Lord Julian]]
+- [[julian_finch|Lord Julian]]
 - [[csabai|Csabai]]
 - [[csabai-palace|Csabai Palace]]
 - [[beaugard-painting|Beaugard Painting]]

@@ -38,7 +38,7 @@ On Day 56-1105, BIAS CCR arrived on Csabai to a media spectacle orchestrated by 
 
 ## The Beaugard Recovery and Augmentation Sabbatical
 
-On Day 57-1105, BIAS CCR was retained by [[viscount-rittenhouse|Viscount Rittenhouse of Csabai]] through [[lord-baltimore|Lord Baltimore]] to investigate the theft of the [[beaugard-painting|Beaugard Painting]] within [[csabai-palace|Csabai Palace]] (Sessions 22–23). Unmasking the inside conspiracy orchestrated by [[vivienne-lacroix|Vivienne LaCroix]] and [[lord-edgar|Lord Edgar]], the operatives recovered the artwork in time for the grand gala (Sessions 22–23). In addition to gala tickets and wardrobe, the firm was granted one month in the Viscount's elite augmentation clinic, where all four principals completed physical characteristic enhancements (Sessions 22–23).
+On Day 57-1105, BIAS CCR was retained by [[viscount-rittenhouse|Viscount Rittenhouse of Csabai]] through [[lord-baltimore|Lord Baltimore]] to investigate the theft of the [[beaugard-painting|Beaugard Painting]] within [[csabai-palace|Csabai Palace]] (Sessions 22–23). Unmasking the inside conspiracy orchestrated by [[vivienne-lacroix|Vivienne LaCroix]] and [[edgar_finch|Lord Edgar]], the operatives recovered the artwork in time for the grand gala (Sessions 22–23). In addition to gala tickets and wardrobe, the firm was granted one month in the Viscount's elite augmentation clinic, where all four principals completed physical characteristic enhancements (Sessions 22–23).
 
 ## Target of The Doves and Irklan Ambush
 

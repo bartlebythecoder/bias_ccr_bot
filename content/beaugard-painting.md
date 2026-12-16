@@ -22,7 +22,7 @@ The **Beaugard painting** (also referenced as the *Beaugart*) is a priceless, ce
 
 ## The Theft & Recovery
 
-On Day 57-1105, while being guarded in the palace gallery under the personal vigil of [[lord-julian|Lord Julian]], the painting was stolen in an inside operation (Sessions 22–23). Julian's socialite companion, [[vivienne-lacroix|Vivienne LaCroix]], drugged his coffee to induce momentary unconsciousness, detached the painting, and carried it away (Sessions 22–23).
+On Day 57-1105, while being guarded in the palace gallery under the personal vigil of [[julian_finch|Lord Julian]], the painting was stolen in an inside operation (Sessions 22–23). Julian's socialite companion, [[vivienne-lacroix|Vivienne LaCroix]], drugged his coffee to induce momentary unconsciousness, detached the painting, and carried it away (Sessions 22–23).
 
 Retained by Viscount Rittenhouse, operatives from [[bias-ccr|BIAS Corporate Conflict Resolution]] tracked Vivienne's unrecorded movements, distracted her via a social sting led by [[sarik|Sarik]], and searched her private chambers (Sessions 22–23). Operative [[asher|Asher]], acting on a tactical tip from [[beck|Beck]], found the masterpiece stashed behind another painting hung on the wall of Vivienne's room (Sessions 22–23). The recovered painting was returned to the Viscount in time for the 4:00 PM gala (Sessions 22–23).
 
@@ -34,9 +34,9 @@ Retained by Viscount Rittenhouse, operatives from [[bias-ccr|BIAS Corporate Conf
 - [[viscount-rittenhouse|Viscount Rittenhouse of Csabai]]
 - [[kidderminster|Kidderminster]]
 - [[chandler|Chandler]]
-- [[lord-julian|Lord Julian]]
+- [[julian_finch|Lord Julian]]
 - [[vivienne-lacroix|Vivienne LaCroix]]
-- [[lord-edgar|Lord Edgar]]
+- [[edgar_finch|Lord Edgar]]
 - [[bias-ccr|BIAS Corporate Conflict Resolution]]
 - [[asher|Asher]]
 - [[beck|Beck]]
