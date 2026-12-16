@@ -18,15 +18,15 @@ last_updated: 2026-12-13
 
 ## Background & Career
 
-Isambard possesses a diverse and checkered past across space, having served variously as an Imperial Scout, an armed merchant mariner, and a corsair/pirate (Sessions 1â€“5). 
+Isambard possesses a diverse and checkered past across space, having served variously as an Imperial Scout, an armed merchant mariner, and a corsair/pirate (Sessions 1–5). 
 
-Through his service in the Imperial Interstellar Scout Service (IISS), he earned official entitlement to the use of an older surplus Type-S Scout ship (Sessions 1â€“5). Securing operational possession of this starship serves as a core long-term objective for his crew (Sessions 1â€“5).
+Through his service in the Imperial Interstellar Scout Service (IISS), he earned official entitlement to the use of an older surplus Type-S Scout ship (Sessions 1–5). Securing operational possession of this starship serves as a core long-term objective for his crew (Sessions 1–5).
 
 ## Capabilities & Infiltration
 
-- **Engineering & Maintenance**: Highly proficient with technical machinery, mechanical systems, electronic repair, and structural toolsets (Sessions 1â€“5).
-- **Combat**: Accomplished close-quarters grappler and brawler (Sessions 1â€“5).
-- **Mirassol Operation**: Undercover as a maintenance mechanic in the Workshop facility of [[kc-station|K.C. Station]] on [[mirassol|Mirassol]]. Befriended station mechanic [[liam|Liam]] and worked with [[sarik|Sarik]] in discovering the buried apex of the [[mirassol-pyramid|Mirassol Pyramid]] (Sessions 1â€“5).
+- **Engineering & Maintenance**: Highly proficient with technical machinery, mechanical systems, electronic repair, and structural toolsets (Sessions 1–5).
+- **Combat**: Accomplished close-quarters grappler and brawler (Sessions 1–5).
+- **Mirassol Operation**: Undercover as a maintenance mechanic in the Workshop facility of [[kc-station|K.C. Station]] on [[mirassol|Mirassol]]. Befriended station mechanic [[liam|Liam]] and worked with [[sarik|Sarik]] in discovering the buried apex of the [[mirassol-pyramid|Mirassol Pyramid]] (Sessions 1–5).
 
 - **Pyramid Infiltration**: Participated in the Day 32-1105 breach of the [[mirassol-pyramid|Mirassol Pyramid]], holding the middle rank alongside [[beck|Beck]] while confronting suspended floating floors, subterranean rodent-reptiles, and a 60-minute psionic insanity countdown (Session 6).
 
@@ -40,7 +40,7 @@ Through his service in the Imperial Interstellar Scout Service (IISS), he earned
 
 - **BIAS CCR & Contraband Stockpiling**: Co-founded [[bias-ccr|BIAS Corporate Conflict Resolution]] on Day 39-1105, and arranged an illicit purchase of combat grenades through black marketeer [[pil|Pil]] in Startown Liberty (Session 11). Attended Lord Baltimore's soiree (Session 11).
 
-- **Casino Investigation & Psionic Cure Leads**: On Days 42â€“43-1105, visited the [[blue-parrot|Blue Parrot]] and [[rickeys-casino|Rickeys Casino]], tracking [[elin-butler|Elin Butler]]'s associate [[marcus|Marcus]] (Session 12). Medical research by [[beck|Beck]] identified two potential treatments for their latent psionic degradation: a specialized clinic on [[arico-el-nuevo|Arico El Nuevo]] or querying [[alexandria-ai|Alexandria AI]] on [[lachat|Lachat]] (Session 12).
+- **Casino Investigation & Psionic Cure Leads**: On Days 42–43-1105, visited the [[blue-parrot|Blue Parrot]] and [[rickeys-casino|Rickeys Casino]], tracking [[elin-butler|Elin Butler]]'s associate [[marcus|Marcus]] (Session 12). Medical research by [[beck|Beck]] identified two potential treatments for their latent psionic degradation: a specialized clinic on [[arico-el-nuevo|Arico El Nuevo]] or querying [[alexandria-ai|Alexandria AI]] on [[lachat|Lachat]] (Session 12).
 
 - **Marcus Interrogation & Poker Winnings**: On Day 43-1105, intimidated [[marcus|Marcus]] at Rickeys casino alongside [[sarik|Sarik]] to uncover Elin's Cr 500,000 debt to [[eminshi-moth|Eminshi Moth]], later winning Cr 5,000 at poker (Session 13).
 
@@ -64,7 +64,7 @@ Upon arriving at Csabai on Day 56-1105, Isambard and BIAS CCR were presented wit
 
 ## The Starport Interrogation and Augmentation Clinic
 
-Investigating the Beaugard theft on Day 57-1105, Isambard tracked discharged security head [[morgan|Morgan]] to [[csabai-starport-alpha|Csabai Starport Alpha]], obtaining the crucial lead on noble privacy camera logs (Sessions 22â€“23). He then searched [[vivienne-lacroix|Vivienne LaCroix]]'s suite while [[sarik|Sarik]] provided a diversion, subsequently spending a month in [[viscount-rittenhouse|Viscount Rittenhouse of Csabai]]'s private clinic undergoing physical augmentation treatments (Sessions 22â€“23).
+Investigating the Beaugard theft on Day 57-1105, Isambard tracked discharged security head [[morgan|Morgan]] to [[csabai-starport-alpha|Csabai Starport Alpha]], obtaining the crucial lead on noble privacy camera logs (Sessions 22–23). He then searched [[vivienne-lacroix|Vivienne LaCroix]]'s suite while [[sarik|Sarik]] provided a diversion, subsequently spending a month in [[viscount-rittenhouse|Viscount Rittenhouse of Csabai]]'s private clinic undergoing physical augmentation treatments (Sessions 22–23).
 
 ## Recall to Active Scout Service
 
@@ -101,13 +101,13 @@ On Day 119-1105, Isambard, Asher, and Sarik investigated Sargon's winning streak
 Following discharge from the healing slickbays on Day 127-1105 and transit to [[freeport|Freeport]] on Day 130-1105, Isambard partnered with [[sarik|Sarik]] to investigate the murder scene of [[louise-soto|Louise Soto]] in The Lux entertainment district (Session 45). Casing [[club-strata|Club Strata]], Isambard mapped out blind spots in the local public surveillance grid. Inside and around the venue, he gathered intelligence on the local gambling scene from bouncer [[andre|Andre]] and confirmed domestic violence warnings regarding ex-boyfriend [[david-parker|David Parker]] from bartender [[cadre|Cadre]] (Session 45).
 
 ## Purchasing the Parker Kidnapping Video at Stardust Casino
-On the evening of Day 130-1105, Isambard partnered with [[sky|Sky]] to rendezvous with broker [[stadler|Stadler]] at the [[stardust-casino|Stardust Casino]] coffee shop in North Lux (Session 46). Negotiating with Stadler, Isambard purchased a confidential video file that recorded the sudden abduction of suspect [[david-parker|David Parker]] by a covert assault squadâ€”later revealed to be rival mercenary outfit [[hunters-heroes|Hunter's Heroes]] (Session 46).
+On the evening of Day 130-1105, Isambard partnered with [[sky|Sky]] to rendezvous with broker [[stadler|Stadler]] at the [[stardust-casino|Stardust Casino]] coffee shop in North Lux (Session 46). Negotiating with Stadler, Isambard purchased a confidential video file that recorded the sudden abduction of suspect [[david-parker|David Parker]] by a covert assault squad—later revealed to be rival mercenary outfit [[hunters-heroes|Hunter's Heroes]] (Session 46).
 
 ## Dealing with Risiano Tiler & Hunting the Belladonna
 
 Later on the evening of Day 130-1105, Isambard proposed an intel trade with visiting investigative journalist [[risiano-tiler|Risiano Tiler]], exchanging vetted insights on [[suliman|Suliman]] and [[morella-station|Morella Station]] cloning in exchange for Syndicate contacts and investigative leads on illegal personality backups (Session 47).
 
-Following [[sarik|Sarik's]] psionic abduction by [[julie|Julie]] on Day 131, Isambard met again with broker [[stadler|Stadler]], negotiating a pay-on-delivery deal to push Julie's photograph across his network to monitor starport exits (Sessions 47â€“48). Equipping himself with nonlethal weaponry and a psionic defense helmet, Isambard received confirmation from Risiano Tiler that the starship ***[[belladonna|Belladonna]]***â€”linked to target [[conde-borbon|Conde Borbon]]â€”was currently berthed at Freeport's Class A starport. Isambard and team members immediately deployed to the massive starport complex to track down the vessel (Session 48).
+Following [[sarik|Sarik's]] psionic abduction by [[julie|Julie]] on Day 131, Isambard met again with broker [[stadler|Stadler]], negotiating a pay-on-delivery deal to push Julie's photograph across his network to monitor starport exits (Sessions 47–48). Equipping himself with nonlethal weaponry and a psionic defense helmet, Isambard received confirmation from Risiano Tiler that the starship ***[[belladonna|Belladonna]]***—linked to target [[conde-borbon|Conde Borbon]]—was currently berthed at Freeport's Class A starport. Isambard and team members immediately deployed to the massive starport complex to track down the vessel (Session 48).
 
 ## Starport Surveillance & Julie's Boarding
 
@@ -160,7 +160,7 @@ Deep incursion across Level 2 on Day 189-1105 (Session 64):
 - **Cutting Down the Hanged Corpse**: In the Welcome/Reception hallway, safely cut down the suspended young woman's corpse with Beck catching the body, carrying her remains to the Broken Checkpoint for subsequent recovery.
 
 ## Port Wine Strategy, Magnus Interview & Scanner Repairs (Session 65)
-Across Days 189â€“190 on *The Bell* and shipboard (Session 65):
+Across Days 189–190 on *The Bell* and shipboard (Session 65):
 - **Late-Night Port**: Joined Sarik and Asher over drinks to analyze their station salvage and strategize, agreeing that Ghost Eater held deeper secrets and that Arkady required cautious vetting.
 - **Interviewing Magnus**: Accompanied Sarik to Magnus's quarters, observing the diver's severe mental trauma ("The Bends") and inspecting the faded photograph of a child Magnus found in a vent.
 - **Workshop Repairs**: Assisted Asher in the ship's workshop in disassembling and repairing the recovered postmortem synthetic scanner.
@@ -189,7 +189,7 @@ On Day 192+ (Session 69):
 - **Downtime Training**: Spent the week practicing reconnaissance field craft while playing poker with the ship's uplifted simians.
 - **EMP Ghost Banishment**: In the Tactical Simulation Suite, threw an EMP grenade to banish the screaming scientist ghost clutching Asher, triggering station klaxons.
 - **Engaging Child Androids**: In the Financial Simulation Suite, gently introduced the crew to coax two terrified [[child-androids|child androids]] from beneath an overturned server rack.
-- **Discovery of His Synthetic Duplicate**: Using his anti-grav belt to investigate pedestals in the Tactical Simulation Suite, flipped over a dead body with his rifle to discover the **[[isambard-replica|Isambard Replica]]**â€”an identical physiological duplicate of himself aged 5â€“10 years older, confirmed by Asher's scan to be an artificial synthetic construct.
+- **Discovery of His Synthetic Duplicate**: Using his anti-grav belt to investigate pedestals in the Tactical Simulation Suite, flipped over a dead body with his rifle to discover the **[[isambard-replica|Isambard Replica]]**—an identical physiological duplicate of himself aged 5–10 years older, confirmed by Asher's scan to be an artificial synthetic construct.
 
 ## Stunner Defense, Gauss Rifle Retaliation & The Royal Audience (Session 70)
 On Day 192+ (Session 70):
@@ -231,8 +231,8 @@ On Day 192+ (Session 75):
 - **Kilroy Loading Dock Summit**: Answered Commander Kilroy's encrypted ultimatum and invited her onto the Loading Dock for a neutral parley. Met Kilroy and four armed naval marines, exchanging critical intelligence on [[damien|Damien]]'s location on Level 3 and Kira's memory immunity in exchange for keeping their clamshell analyzer and securing fresh tactical supplies.
 
 ## Loading Dock Downtime, Psalmist Taunting & Nuclear Warhead Gambit (Session 76)
-During Days 201â€“206 aboard *The Raconteur* in the Loading Dock (Session 76):
-- **Rebuffing Psalmist Demands**: Flatly rejected Psalmist comms demands to surrender the [[ancient-orb|Ancient Orb]] and the Precursor tablet. To sow chaos and protect the team's assets, Isambard brazenly fed the Psalmist negotiator false intelligenceâ€”claiming the Orb was held by the [[child-king|Child King]] on Level 2 or had been dispatched to Mirassol.
+During Days 201–206 aboard *The Raconteur* in the Loading Dock (Session 76):
+- **Rebuffing Psalmist Demands**: Flatly rejected Psalmist comms demands to surrender the [[ancient-orb|Ancient Orb]] and the Precursor tablet. To sow chaos and protect the team's assets, Isambard brazenly fed the Psalmist negotiator false intelligence—claiming the Orb was held by the [[child-king|Child King]] on Level 2 or had been dispatched to Mirassol.
 - **Nuclear Warhead Proposal**: Upon discovering a functional **nuclear warhead** located in a sealed compartment on station blueprints, proposed rigging it to detonate inside Metropolis to annihilate [[monarch|Monarch]] once and for all, though Beck and Asher strongly urged caution.
 - **Officer Conway Defiance**: Following Kilroy's sudden disappearance, received threatening demands from naval officer [[conway|Officer Conway]] demanding an immediate in-person summit under threat of liquidation; Isambard cancelled further face-to-face meetings, preparing for an imminent breach.
 
@@ -263,7 +263,7 @@ On Day 208 during the final extraction and escape from Metropolis (Session 79):
 
 Isambard said he hoped [[conway|Officer Conway]] had suffered in the nuclear blast and regretted letting him take half the artifacts. He described Metropolis's rooms turning into nightmares, with flesh tentacles grabbing at people (Session 80). He argued that the [[raconteur|Raconteur]] left the crew too exposed to Conway, the Psalmists and [[wu-ketai|Wu-Ketai]], and that they need a larger, faster, better-armed ship a small crew can run, with [[kira|Kira]], [[isaiah|Isaiah]] and [[tomas|Tomas]] trained to help crew it (Session 80). On the flight he taught the simians and Kira blackjack. At [[the-cove|The Cove]] he joined [[asher|Asher]] and [[sarik|Sarik]] in choosing the [[tutin|Tutin]] hostage rescue, and recalled hiring [[elliotts-eagles|Elliott's Eagles]] in the past (Session 80).
 
-## Voyage to Tutin & Hampton (Sessions 81â€“82)
+## Voyage to Tutin & Hampton (Sessions 81–82)
 
 Isambard takes the northern route to [[the-ranch-near-hampton|the ranch]] (Session 81). Down to fewer than Cr 1,500, he received Cr 10,000 from [[beck|Beck]], and studied reconnaissance during the voyage (Session 82). Isaiah confided his hope of finding other intelligent uplifted simians (Session 82). On the elevator to [[hampton|Hampton]], Isambard told the artists Archie and [[penelope|Penelope]] that the simians were shy "monkey butlers". In town, the boy [[necktie|Necktie]] told him that a woman named [[deborah|Deborah]] works at the ranch (Session 82).
 

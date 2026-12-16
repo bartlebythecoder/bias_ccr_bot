@@ -34,6 +34,7 @@ For targeted browsing and AI navigation, the knowledge base is organized into sp
 - **Primary Antagonists / Threats:** [[monarch|Monarch]], [[demon-princes|Demon Princes]], [[the-doves|The Doves]], [[the-stratemeyers|The Stratemeyers]]
 
 ### Primary Star Systems
+- **[[kidderminster|Kidderminster]]** (1226) — Subsector capital, seat of [[house-yetrina|House Yetrina]] and [[duchess-margaret|Duchess Margaret]], hydrocarbon seas, eleven sealed cities, [[port-yetrina|Port Yetrina]].
 - **[[arico-el-nuevo|Arico El Nuevo]]** (1324) — High-tech asteroid belt, [[freeport|Freeport]] Torus, Wu-Ketai operations.
 - **[[csabai|Csabai]]** (1626) — Stratified world, [[apex|Apex]] sky-city, [[basin-city|Basin City]], Viscount Rittenhouse.
 - **[[romentino|Romentino]]** (1428) — Corrosive mining world, [[startown-liberty|Startown Liberty]], [[morella-station|Morella Station]], Noavarite.

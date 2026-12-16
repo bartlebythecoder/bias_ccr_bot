@@ -9,8 +9,9 @@ sources:
   - "[[news-1105-vol-5]]"
   - "[[news-1105-vol-9]]"
   - "[[news-1105-vol-10]]"
+  - "[[news-1105-vol-11]]"
   - "[[megacorporations]]"
-last_updated: 2026-10-13
+last_updated: 2026-12-15
 ---
 # Ling Standard Products
 
@@ -40,6 +41,7 @@ LSP represents the single largest corporate power along the Rimward (Lower) Circ
 - **Anti-Psalmist Lobbying**: Connected to covert anti-Psalmist lobby groups; systematically curbs [[psalm-134|Psalm 134]] expansion and bars adherents from corporate management on worlds like [[marcolandia|Marcolandia]] ([[news-1105-vol-9|News Dispatch — Volume 9]]).
 - **Tech & Refining Battles**: Lost its 12-year Csabai government contract to [[hortalez-et-cie|Hortalez et Cie]], but repelled Hortalez's takeover attempt of the [[youst-refining|Foust Refinery]] on Marcolandia ([[news-1105-vol-9|News Dispatch — Volume 9]]).
 - **Marcolandia Control (212-1105)**: In a surprise move, LSP bought a controlling interest in mining and refinery operations in the [[marcolandia|Marcolandia]] system, finally winning control of a number of its refineries. LSP stock rose 3.5 to 145 ([[news-1105-vol-10|News Dispatch — Volume 10]]).
+- **Maseru Expansion (247-1105)**: LSP took [[matsapha-consolidated|Matsapha Consolidated]] on [[maseru|Maseru]] from [[hortalez-et-cie|Hortalez et Cie]], acquiring a 22 per cent stake in the company's fourth fabrication ring and supplying the yard's power plants and heavy vehicles. Frontier Lines took over Matsapha's outbound freight, displacing Hortalez-chartered carriers on the Maseru run ([[news-1105-vol-11|News Dispatch — Volume 11]]).
 
 ## Operations on Mirassol & Security Interdiction
 

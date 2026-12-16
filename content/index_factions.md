@@ -34,6 +34,7 @@ title: "Factions, Houses & Megacorporations"
 - [[hexham-mining|Hexham Mining]]: Mining enterprise on Marcolandia outsourcing refining to Youst.
 - [[hortalez-et-cie|Hortalez et Cie]]: Ancient banking and insurance megacorp (founded 730), subsector HQ on Arico, mercenary bonding house.
 - [[jollynn-trust|Jollynn Trust]]: Major independent bank based on Freeport, official bank of the Starport Workers Union.
+- [[matsapha-consolidated|Matsapha Consolidated]]: Largest private industrial customer on Maseru, running the orbital fabrication yards above the prison moons.
 - [[ling-standard-products|Ling Standard Products]]: Dominant megacorp in Lower Circuit (HQ Nesvorny), mining, weapons, Frontier Lines, anti-Psalmist lobbying.
 - [[megacorporations|Megacorporations]]: Overview of the colossal commercial entities operating at Imperial scale across Charted Space.
 - [[oberlindes-lines|Oberlindes Lines]]: Major subsector shipping line founded post-Hessian Revolt, majority-owned by SuSAG.

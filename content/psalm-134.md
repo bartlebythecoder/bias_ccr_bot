@@ -11,15 +11,16 @@ sources:
   - "[[news-1105-vol-6]]"
   - "[[news-1105-vol-9]]"
   - "[[news-1105-vol-10]]"
+  - "[[news-1105-vol-11]]"
   - "[[tutin-pacification]]"
   - "[[the-134-psalms]]"
-last_updated: 2026-10-28
+last_updated: 2026-12-16
 ---
 # Psalm 134
 
 **Summary**: A pervasive religious and socio-political movement centered on 134 sacred verses, characterized by decentralized study groups, ducal political backing, and sharp working-class resistance.
 
-**Last updated**: 2026-10-28
+**Last updated**: 2026-12-16
 
 ---
 
@@ -53,7 +54,17 @@ The movement has evolved into a deeply polarizing interstellar force:
 | [[kidderminster\|Kidderminster]] | An official Psalmist Center opened in the subsector capital after sustained lobbying and advertising. | 2/6 → 3/6 |
 | [[nesvorny\|Nesvorny]] and [[sanlucar-de-barram\|Sanlucar]] | Formal Psalmist organizations founded on both worlds. | 1/2 → 2/6 (as reported) |
 
-([[news-1105-vol-10|News Dispatch — Volume 10]])
+(212-1105)
+
+## Psalmist Watch (254-1105)
+
+| Region | Development | Est. Influence |
+| :--- | :--- | :--- |
+| [[kidderminster\|Kidderminster]] | A sizeable donation and public support from [[hortalez-et-cie\|Hortalez et Cie]] lifted the movement. Influence stays minimal in the upper tiers, but the lower tiers find Psalm 134 teachings relevant and inspirational. | 3/6 → 4/6 |
+| [[arico-el-nuevo\|Arico]] | Psalmists on [[freeport\|Freeport Station]] worked with the authorities and ran a PR campaign to mitigate the fallout from the former leader arrested for financial irregularities. | 4/6 → 5/6 |
+| [[csabai\|Csabai]] | A push to rebuild a new center on Csabai was denied by the Csabai government. | 1/6 (unchanged) |
+
+([[news-1105-vol-11|News Dispatch — Volume 11]])
 
 ## Related pages
 
@@ -77,4 +88,7 @@ The movement has evolved into a deeply polarizing interstellar force:
 - [[nesvorny|Nesvorny]]
 - [[freeport|Freeport]]
 - [[eternity-station|Eternity Station]]
+- [[hortalez-et-cie|Hortalez et Cie]]
+- [[csabai|Csabai]]
+- [[news-1105-vol-11|News Dispatch — Volume 11]]
 - [[news-1105-vol-10|News Dispatch — Volume 10]]

@@ -8,9 +8,10 @@ tags:
 sources:
   - "[[news-1105-vol-4]]"
   - "[[news-1105-vol-9]]"
+  - "[[news-1105-vol-11]]"
   - "[[house-yetrina]]"
   - "[[noble-houses]]"
-last_updated: 2026-11-09
+last_updated: 2026-12-15
 sessions: [80, 81, 84]
 ---
 # Duchess Margaret
@@ -36,6 +37,7 @@ On 049-1105, Duchess Margaret launched the Subsector Cultural Exchange Initiativ
 
 - **Anti-Psalmist Stance**: Firmly opposes the expansion of [[psalm-134|Psalm 134]], maintaining vigilance against theocratic incursions sponsored by [[house-ilethian|House Ilethian]] ([[house-yetrina|House Yetrina]]).
 - **Navy Contract Shock**: In 170-1105, despite Margaret's high-level family ties to Tukera Lines, the Kidderminster Navy unexpectedly awarded its flagship 'Senior Operations Initiative' defense contract to rival [[hortalez-et-cie|Hortalez et Cie]] ([[news-1105-vol-9|News Dispatch — Volume 9]]).
+- **Tukera's Chief Engineer Departs (254-1105)**: [[emmerich-voss|Emmerich Voss]], Tukera-Kidderminster's Chief Technical Officer, left for Hortalez et Cie. His nomination as Director of Technical Standards was said to be awaiting only a date, making the move an embarrassment to the Court at [[aschheim|Aschheim]]. The Duchess's household declined to comment beyond noting that her husband remains Subsector President of Tukera Lines ([[news-1105-vol-11|News Dispatch — Volume 11]]).
 
 ## Redshirt Navy Fleet Deployment & Monarch's Synthetic Duplicate (Sessions 77–79)
 

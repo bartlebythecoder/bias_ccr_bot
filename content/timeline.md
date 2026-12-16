@@ -142,6 +142,8 @@ sessions: [80, 81, 82, 83, 84, 85, 86, 87, 88]
 | In-Game Date | Location | Key Narrative Milestones |
 | :--- | :--- | :--- |
 | **Day 212** | Subsector J | Subsector and Imperial inquiries into [[wu-ketai\|Wu-Ketai]] over [[risiano-tiler\|Risiano Tiler]]'s [[suliman\|Suliman]] report; [[orslo-jollynn\|Jollynn]] murder unsolved; LSP takes control of Marcolandia refineries; Hortalez becomes Subsector Navy banker ([[news-1105-vol-10\|Vol 10]]). |
+| **Day 247** | [[maseru\|Maseru]] | [[matsapha-consolidated\|Matsapha Consolidated]] ends its forty-year relationship with [[hortalez-et-cie\|Hortalez et Cie]] and moves to [[ling-standard-products\|Ling Standard Products]], which takes 22% of its fourth fabrication ring ([[news-1105-vol-11\|Vol 11]]). |
+| **Day 254** | [[kidderminster\|Kidderminster]] | [[emmerich-voss\|Emmerich Voss]] resigns as Tukera's Chief Technical Officer for Hortalez; Hortalez's donation lifts [[psalm-134\|Psalmist]] influence on Kidderminster to 4/6; Arico recovers to 5/6; [[csabai\|Csabai]] refuses a new Psalmist center at 1/6 ([[news-1105-vol-11\|Vol 11]]). |
 
 ---
 

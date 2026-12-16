@@ -27,7 +27,7 @@ In early 1105, Pharr was designated as experiencing a critical humanitarian cris
 
 ## Demographics & Notable Natives
 
-Recognized as the poorest planet in the Sanlucar subsector, severe poverty has driven native talents to fight for educational escape, including chemist and elite hacker [[asher|Asher]] (Sessions 1–5).
+Recognized as the poorest planet in Subsector J, severe poverty has driven native talents to fight for educational escape, including chemist and elite hacker [[asher|Asher]] (Sessions 1–5).
 
 ## Related pages
 

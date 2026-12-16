@@ -53,7 +53,7 @@ In Session 75 (Session 75):
 
 ## Downtime Encampment, Sub-AI Architecture & Station Secrets (Session 76)
 
-During Days 201â€“206 aboard *The Raconteur* in the Loading Dock (Session 76):
+During Days 201–206 aboard *The Raconteur* in the Loading Dock (Session 76):
 - **Social Integration**: Fully integrated into shipboard life, mastering board games like chess and poker while conversing with the crew and the simians.
 - **Sub-AI Topology Intel**: Disclosed vital technical intelligence on station architecture, explaining that sub-AIs [[silas|Silas]] and [[the-minotaur|The Minotaur]] operate independently from Monarch's primary mainframe. Revealed that Monarch continuously consumes the majority of Metropolis's power and compute resources just to keep the Minotaur contained behind Level 2 bulkheads.
 - **Station Lead Guidance**: Provided navigational context for station blueprints, detailing the Silas control terminal, secret hangar, micro-hangar, and the locked compartment concealing a nuclear warhead.

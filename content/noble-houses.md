@@ -21,7 +21,7 @@ last_updated: 2026-09-20
 
 ## Feudal Governance of the Subsectors
 
-In the Third Imperium, a Noble House is an elite dynastic confederation of patrician families invested by Imperial charter with sovereign hereditary stewardship over an entire subsector. Established formally around year 1011, these houses govern planetary systems, command regional naval assets, and control massive equity portfolios in the thirteen Imperial megacorporations ([[imperial-timeline|Imperial History Timeline]]).
+In the Third Imperium, a Noble House is an elite dynastic confederation of patrician families invested by Imperial charter with sovereign hereditary stewardship over an entire subsector. Established formally in the year 1011, these houses govern planetary systems, command regional naval assets, and control massive equity portfolios in the thirteen Imperial megacorporations ([[imperial-timeline|Imperial History Timeline]]).
 
 ## The Royal Crown and the Three Great Houses
 

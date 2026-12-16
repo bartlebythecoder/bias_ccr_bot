@@ -22,6 +22,7 @@ title: "News Dispatches & Reference Dossiers"
 - [[news-1105-vol-8|News Dispatch — Volume 8]]: Dispatches covering day 129 to 131-1105 (Arico martial law, Eternity Station general strike, underworld hit leak).
 - [[news-1105-vol-9|News Dispatch — Volume 9]]: Dispatches covering day 134 to 170-1105 (Orslo Jollynn murder / Stratemeyers unmasking, Megacorp contract shifts, Psalmist watch).
 - [[news-1105-vol-10|News Dispatch — Volume 10]]: Dispatches from day 212-1105 (Wu-Ketai investigations over Suliman, Jollynn murder unsolved, LSP takes Marcolandia refineries, Hortalez wins Navy banking, Psalmist watch).
+- [[news-1105-vol-11|News Dispatch — Volume 11]]: Dispatches from days 247 to 254-1105 (Tukera's chief engineer defects to Hortalez, Matsapha Consolidated leaves Hortalez for LSP on Maseru, market summary as Tukera falls to 91.5, Psalmist watch as Hortalez money lifts the movement on Kidderminster).
 
 ---
 

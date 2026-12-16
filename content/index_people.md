@@ -45,6 +45,8 @@ title: "People & Operatives"
 ## Corporate Figures & Scientists
 
 - [[david-ives|David Ives]]: President and CEO of Wu-Ketai since 1099, ex-Hortalez et Cie executive, under Subsector and Imperial investigation.
+- [[emmerich-voss|Emmerich Voss]]: Kidderminster-born engineer and former Chief Technical Officer of Tukera-Kidderminster, who left for Hortalez et Cie in 254-1105.
+- [[adriana-matsapha|Adriana Matsapha]]: Chief Executive of Matsapha Consolidated on Maseru, who moved the company's business from Hortalez to Ling Standard Products.
 - [[byron-falcon-power|Sir Byron Falcon Power]]: Chairperson of Erebus Power and sponsor of the Alexandria project.
 - [[marion-rampagne|Marion Rampagne]]: President of the Romentino regional office of Ling Standard Products.
 - [[jin|Jin]]: Chief of Corporate Security for Ling Standard Products on Romentino.

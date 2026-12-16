@@ -14,7 +14,14 @@ title: "Systems, Geography & Stations"
 - [[arico-el-nuevo|Arico El Nuevo]]: Wealthy high-tech asteroid belt system (1324), home to Freeport, genetics hubs, and deep social divides.
 - [[beaumont|Beaumont]]: Authoritarian system (1422) ruled by Supreme Leader Volkov.
 - [[csabai|Csabai]]: High-population world (1626) ruled by Viscount Rittenhouse, home to the Irklan, IT contract battles, and Sabrina's tour.
-- [[kidderminster|Kidderminster]]: System (1226) financial center, naval anchor during Hessian Revolt, and administrative ruler of Tutin.
+- [[kidderminster|Kidderminster]]: System (1226) subsector capital, financial center, naval anchor during Hessian Revolt, and administrative ruler of Tutin.
+- [[aschheim|Aschheim]]: Capital city of Kidderminster, a twelve-tier dome holding the Ducal court and the Class A downport.
+- [[braunschweiger|Braunschweiger]]: Industrial forge city of Kidderminster, foundries in caverns cut a kilometre down.
+- [[herzberg|Herzberg]]: Financial city on Kidderminster's far hemisphere, home to the Kidderminster Exchange.
+- [[sternberg|Sternberg]]: Old aristocratic seat of Kidderminster, the most rigidly caste-bound of its cities.
+- [[gemunden|Gemünden]]: Chemical city of Kidderminster, built on stilts over a hydrocarbon sea.
+- [[muhlviertel|Mühlviertel]]: Frontier city of Kidderminster, the newest and least finished conurbation.
+- [[port-yetrina|Port Yetrina]]: Principal off-world terminal of Kidderminster, at the edge of the northern ice.
 - [[lachat|Lachat]]: Low-population world (1030), base for Erebus Power's Alexandria project.
 - [[marcolandia|Marcolandia]]: Icy moon of Vilnohirsk (1425, pop 700,000) balkanized into Ouro and Paraty, refining super-metals.
 - [[maseru|Maseru]]: System (1224) known for prison moons and penal colonies facing severe overcrowding.

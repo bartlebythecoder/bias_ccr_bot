@@ -10,14 +10,15 @@ sources:
   - "[[news-1105-vol-5]]"
   - "[[news-1105-vol-6]]"
   - "[[news-1105-vol-9]]"
+  - "[[news-1105-vol-11]]"
   - "[[viscount-rittenhouse]]"
-last_updated: 2026-09-20
+last_updated: 2026-12-16
 ---
 # Csabai
 
 **Summary**: Populous world 1626 in Solo Sector Subsector J, ruled by Viscount Rittenhouse, marked by extreme stratification, corporate IT contract battles, and the arrest of Psalmist leader [[darlene-suitor|Darlene Suitor]].
 
-**Last updated**: 2026-09-20
+**Last updated**: 2026-12-16
 
 ---
 
@@ -38,6 +39,7 @@ Csabai is divided into distinct, rigidly segregated urban environments:
 ## Crime and Religious Scandals (1105)
 
 - **Psalmist Discreditation**: In 098-1105, security forces smashed a major criminal syndicate, arresting [[darlene-suitor|Darlene Suitor]], head of the Csabai Psalmist Center ([[psalm-134|Psalm 134]]), on charges of narcotics trafficking, racketeering, and murder, forcing the local church into hiding ([[news-1105-vol-6|News Dispatch — Volume 6]]; [[news-1105-vol-9|News Dispatch — Volume 9]]).
+- **Refused Rebuild (254-1105)**: A Psalmist push to rebuild a new center on Csabai was denied by the Csabai government. Estimated Psalmist influence remains at 1/6 ([[news-1105-vol-11|News Dispatch — Volume 11]]).
 - **Cultural Tour**: Pop icon [[sabrina|Sabrina]] performed across the planet under Duchess Margaret's Grand Tour initiative ([[news-1105-vol-5|News Dispatch — Volume 5]]).
 
 - **BIAS CCR Evacuation Destination**: In early 1105, [[lord-baltimore|Lord Baltimore]] offered his private luxury star yacht to transport [[bias-ccr|BIAS Corporate Conflict Resolution]] from Romentino directly to Csabai to escape corporate and syndicate pursuit (Session 18).
@@ -102,3 +104,4 @@ On Days 92–93-1105, operations expanded into the terrestrial metropolis of [[b
 - [[csabai-psalmist-center|Csabai Psalmist Center]]
 - [[reshka|Reshka]]
 - [[erebus-power|Erebus Power]]
+- [[news-1105-vol-11|News Dispatch — Volume 11]]

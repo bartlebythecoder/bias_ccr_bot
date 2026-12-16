@@ -76,6 +76,8 @@ title: "Lore, Technology, Science & Relics"
 - [[psalm-134|Psalm 134]]: Theological and political movement originating from the 1083 Tutin Pacification, now active subsector-wide.
 - [[the-134-psalms|The 134 Psalms]]: Sacred 134-verse poetic and moral canon forming the doctrinal foundation of the Psalmist faith.
 - [[beaugard-painting|Beaugard Painting]]: Historic masterpiece on loan from Kidderminster to Viscount Rittenhouse, stolen from Csabai Palace and recovered by BIAS CCR.
+- [[kidderminster-caste-system|Kidderminster Caste System]]: The legally enforced seven-tier social hierarchy of Kidderminster, expressed through dress.
+- [[grav-ball|Grav Ball]]: Dominant spectator sport of Kidderminster, one top-league team per conurbation, permitted cross-tier rivalry.
 
 ---
 

@@ -8,15 +8,16 @@ tags:
 sources:
   - "[[news-1105-vol-9]]"
   - "[[news-1105-vol-10]]"
+  - "[[news-1105-vol-11]]"
   - "[[megacorporations]]"
   - "[[arico-banks]]"
-last_updated: 2026-10-13
+last_updated: 2026-12-15
 ---
 # Hortalez et Cie
 
 **Summary**: Ancient Imperial Megacorporation founded in 730, dominating interstellar banking, planetary government lending, mercenary unit bonding, and insurance across Solo-6.
 
-**Last updated**: 2026-10-13
+**Last updated**: 2026-12-16
 
 ---
 
@@ -44,6 +45,9 @@ The Kidderminster Subsector headquarters are located on [[arico-el-nuevo|Arico E
 - **Marcolandia**: Attempted a buyout of the Foust Refinery and gas giant mining rights, but faced a defensive block by LSP ([[news-1105-vol-9|News Dispatch — Volume 9]]).
 - **Regional Dominance Assessed by BIAS CCR (Session 58)**: During operational planning on [[eternity-station|Eternity Station]], [[bias-ccr|BIAS CCR]] identified Hortalez et Cie as the dominant corporate and financial hegemon in the subsector, factoring their ubiquitous influence into corporate risk assessments for the upcoming Project Metropolis infiltration (Session 58).
 - **Kidderminster Navy Banking (212-1105)**: Following its earlier naval contract, Hortalez's banking line became the official financial provider for the Subsector Navy, replacing [[tukera-lines|Tukera Lines]] ([[news-1105-vol-10|News Dispatch — Volume 10]]).
+- **Maseru Setback (247-1105)**: [[matsapha-consolidated|Matsapha Consolidated]], the largest private industrial customer on [[maseru|Maseru]], ended its forty-year relationship with Hortalez and moved wholesale to [[ling-standard-products|Ling Standard Products]], which took a 22 per cent stake in the company's fourth fabrication ring ([[news-1105-vol-11|News Dispatch — Volume 11]]).
+- **Kidderminster Technical Coup (254-1105)**: Hortalez hired [[emmerich-voss|Emmerich Voss]], Chief Technical Officer of [[tukera-lines|Tukera-Kidderminster]], giving him a seat on its subsector technical board and direct reporting rights to Arico headquarters ([[news-1105-vol-11|News Dispatch — Volume 11]]).
+- **Psalmist Patronage (254-1105)**: A sizeable donation and public support from Hortalez raised [[psalm-134|Psalmist]] influence on [[kidderminster|Kidderminster]] from 3/6 to 4/6, though it remains minimal in the upper tiers ([[news-1105-vol-11|News Dispatch — Volume 11]]).
 - **Marcolandia Setback (212-1105)**: [[ling-standard-products|Ling Standard Products]] took a controlling interest in Marcolandia's mining and refinery operations ([[news-1105-vol-10|News Dispatch — Volume 10]]).
 
 ## Wu-Ketai Scandal (212-1105)
@@ -63,4 +67,6 @@ As Wu-Ketai's largest shareholder, Hortalez et Cie saw its share price fall afte
 - [[csabai|Csabai]]
 - [[kidderminster|Kidderminster]]
 - [[marcolandia|Marcolandia]]
+- [[psalm-134|Psalm 134]]
+- [[news-1105-vol-11|News Dispatch — Volume 11]]
 - [[news-1105-vol-10|News Dispatch — Volume 10]]
