@@ -17,6 +17,10 @@ title: "Factions, Houses & Megacorporations"
 - [[house-yetrina|House Yetrina]]: Ruling house of Kidderminster subsector (Duchess Margaret), allied with Tukera Lines, anti-Psalmist.
 - [[house-alkalikoi|House Alkalikoi]]: The Imperial Royal House, holder of the Third Imperium's throne, with equity across the major megacorporations.
 - [[noble-houses|Noble Houses]]: Overview of the sixteen Imperial subsector dynasties, House Alkalikoi crown, and feudal authority.
+- [[rittenhouse-family|Rittenhouse Family]]: Noble family of House Yetrina at Csabai, loyal to the Court, hostile to Psalmists and the Rancke-Madsens.
+- [[mooney-family|Mooney Family]]: Noble family of House Yetrina at Gemünden, holders of the ceramic stilts, receptive to psionics.
+- [[berry-family|Berry Family]]: Noble family of House Yetrina at Herzberg, weak off-world but very strongly loyal to the Duchess.
+- [[rancke-madsen-family|Rancke-Madsen Family]]: Noble family of House Yetrina at Sternberg, strong locally, cool toward the Court, anti-psionic.
 - [[commonwealth-states-of-sanlucar|Commonwealth States of Sanlucar]]: Sovereign government on Sanlucar formed by the Aridush coalition.
 - [[the-banks|The Banks]]: Ruling financial oligopoly of Romentino exercising executive governance, policing, and arrest authority.
 - [[valentian-republic|Valentian Republic]]: Former governing power on Sanlucar overthrown in 1105.

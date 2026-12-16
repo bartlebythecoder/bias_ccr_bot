@@ -33,6 +33,15 @@ House Yetrina is the sovereign noble house of the **Kidderminster subsector** (S
 - **Anti-Psalmist Doctrine**: House Yetrina is a vocal opponent of the [[psalm-134|Psalm 134]] movement, standing in opposition to the religious transformations sponsored by House Ilethian on Pleasant Hill.
 - **Dynastic Branches**: Counts [[viscount-rittenhouse|Viscount Rittenhouse of Csabai]] of [[csabai|Csabai]] among its prominent cadet branches ([[viscount-rittenhouse|Viscount Rittenhouse of Csabai]]).
 
+## Families of the House
+
+Noble families serving House Yetrina on [[kidderminster|Kidderminster]] and its holdings. They are families, not Houses.
+
+- [[rittenhouse-family|Rittenhouse Family]] 
+- [[mooney-family|Mooney Family]] 
+- [[berry-family|Berry Family]] 
+- [[rancke-madsen-family|Rancke-Madsen Family]] 
+
 ## Related pages
 
 - [[noble-houses|Noble Houses]]

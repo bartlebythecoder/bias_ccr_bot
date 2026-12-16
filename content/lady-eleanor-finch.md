@@ -5,31 +5,40 @@ category: people
 tags:
   - people
   - npc
+  - nobility
 sessions: [22, 23]
-last_updated: 2026-09-20
+sources:
+  - "[[rittenhouse-family]]"
+last_updated: 2026-12-16
 ---
 # Lady Eleanor Finch
 
-**Summary**: Daughter of Viscount Rittenhouse, who expressed grave concern for her brother [[lord-julian|Lord Julian]] during the Beaugard painting theft investigation.
+**Summary**: Lady of the [[rittenhouse-family|Rittenhouse family]], a [[noble-houses|noble family]] of [[house-yetrina|House Yetrina]]; daughter of [[viscount-rittenhouse|Viscount Rittenhouse of Csabai]] and sister to [[lord-julian|Lord Julian]], known on [[kidderminster|Kidderminster]] as a cadet of the House with a great name and no land of her own.
 
-**Last updated**: 2026-09-20
-
----
-
-## Lineage & Role
-
-Lady Eleanor Finch is the daughter of [[viscount-rittenhouse|Viscount Rittenhouse of Csabai]] and sister to [[lord-julian|Lord Julian]] within the ruling dynasty of [[csabai|Csabai]] (Sessions 22–23).
-
-## The Beaugard Incident
-
-During the crisis surrounding the theft of the [[beaugard-painting|Beaugard Painting]] from [[csabai-palace|Csabai Palace]] on Day 57-1105, Lady Finch was deeply distressed regarding her brother Julian's plight (Sessions 22–23). Aware of the harsh standards of their father, she feared that the apparent failure of Julian's guard vigil would permanently rupture his standing with the Viscount (Sessions 22–23). She was among the inner household figures questioned by [[bias-ccr|BIAS Corporate Conflict Resolution]] before the true culprit, [[vivienne-lacroix|Vivienne LaCroix]], was unmasked (Sessions 22–23).
+**Last updated**: 2026-12-16
 
 ---
+![[lady_eleanor_finch.png]]
+
+
+## The Title
+
+*Lady* Eleanor Finch, of the [[rittenhouse-family|Rittenhouse family]]: a noble family of [[house-yetrina|House Yetrina]], and her father the Viscount of [[csabai|Csabai]]. On Csabai that makes her a princess of the ruling line; on Kidderminster it makes her something more awkward — a cadet of the ruling House with a courtesy title, a great name, and no land of her own. Her father's court reads her as a guest; the Kidderminster families read her as a cousin of the House who has come to ask for something, and both readings are correct.
+
+## Who She Is
+
+Twenty-six, rich, and bored to the point of recklessness — and bored in a way that Kidderminster has never seen before. She grew up in [[csabai-palace|Csabai Palace]] with more ceremony and less consequence than any family on this world, and she has decided that the caste system is the funniest thing she has ever been asked to take seriously. She has taken a public vow of silence, a fashion she brought back from somewhere and which the Aschheim drawing rooms have not yet decided how to respond to, and she breaks it whenever a joke occurs to her, which is often.  She knows [[bias-ccr|the crew]] from the Beaugard business — she was one of the household questioned before [[vivienne-lacroix|Vivienne LaCroix]] was unmasked — and she remembers them as the only people at that palace who did anything interesting.
 
 ## Related pages
 
+- [[rittenhouse-family|Rittenhouse Family]]
+- [[house-yetrina|House Yetrina]]
 - [[viscount-rittenhouse|Viscount Rittenhouse of Csabai]]
 - [[lord-julian|Lord Julian]]
+- [[csabai|Csabai]]
 - [[csabai-palace|Csabai Palace]]
 - [[beaugard-painting|Beaugard Painting]]
+- [[vivienne-lacroix|Vivienne LaCroix]]
 - [[bias-ccr|BIAS Corporate Conflict Resolution]]
+- [[kidderminster|Kidderminster]]
+- [[kidderminster-caste-system|Kidderminster Caste System]]

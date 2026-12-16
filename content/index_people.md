@@ -26,6 +26,9 @@ title: "People & Operatives"
 - [[duchess-margaret|Duchess Margaret]]: Noblewoman of Kidderminster and head of House Yetrina, founder of the Grand Tour.
 - [[duke-dulinor|Duke Dulinor]]: Head of Great House Ilethian and Duke of Ilelish, patron of Psalm 134, anti-psionic leader.
 - [[viscount-rittenhouse|Viscount Rittenhouse of Csabai]]: Ruler of Csabai, cousin to Duchess Margaret, navigating alliance with Hortalez et Cie.
+- [[sera-berry|Sera Berry]]: Baroness of the Berry family on Kidderminster, brittle with inferiors and flinching before counts.
+- [[ottokar-rancke-madsen|Ottokar Rancke-Madsen]]: Baron of the Rancke-Madsen family on Kidderminster, a fixer who arranges things quietly.
+- [[marle-mooney|Marle Mooney]]: Baroness of the Mooney family by marriage, who runs the Gemünden stills and never stops talking.
 - [[lord-julian|Lord Julian]]: Son of Viscount Rittenhouse, unwittingly drugged during his guard vigil in Csabai Palace.
 - [[lord-edgar|Lord Edgar]]: Curt younger brother of Viscount Rittenhouse implicated in the Beaugard theft plot.
 - [[lady-eleanor-finch|Lady Eleanor Finch]]: Daughter of Viscount Rittenhouse, protective of her brother Lord Julian.
