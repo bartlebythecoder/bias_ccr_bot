@@ -5,8 +5,6 @@ category: systems
 tags:
   - systems
   - starport
-aliases:
-  - Port Yetrina
 last_updated: 2026-12-15
 ---
 

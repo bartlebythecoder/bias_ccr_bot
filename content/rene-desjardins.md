@@ -7,7 +7,6 @@ tags:
   - npc
 aliases:
   - René
-  - Rene Desjardins
 sessions: [85, 86, 88]
 last_updated: 2026-12-13
 ---

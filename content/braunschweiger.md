@@ -5,8 +5,6 @@ category: systems
 tags:
   - systems
   - city
-aliases:
-  - Braunschweiger
 last_updated: 2026-12-15
 ---
 

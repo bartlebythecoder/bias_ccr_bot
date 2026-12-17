@@ -5,9 +5,6 @@ category: systems
 tags:
   - systems
   - city
-aliases:
-  - Mühlviertel
-  - Muhlviertel
 last_updated: 2026-12-15
 ---
 

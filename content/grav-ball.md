@@ -6,9 +6,6 @@ tags:
   - lore_tech
   - culture
   - sport
-aliases:
-  - Grav Ball
-  - Gravball
 last_updated: 2026-12-15
 ---
 

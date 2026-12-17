@@ -4,8 +4,6 @@ tags:
   - faction
   - mercenary
   - rival
-aliases:
-  - Hunter's Heroes
 category: factions
 sessions: [80]
 ---

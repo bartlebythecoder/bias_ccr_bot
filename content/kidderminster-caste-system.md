@@ -6,7 +6,6 @@ tags:
   - lore_tech
   - culture
 aliases:
-  - Kidderminster Caste System
   - The Ladder
 last_updated: 2026-12-15
 ---
