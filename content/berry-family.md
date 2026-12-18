@@ -8,13 +8,14 @@ tags:
 sources:
   - "[[house-yetrina]]"
   - "[[noble-houses]]"
-last_updated: 2026-12-16
+last_updated: 2026-12-17
+sessions: [89]
 ---
 # Berry Family
 
 **Summary**: A [[noble-houses|noble family]] of [[house-yetrina|House Yetrina]] seated at [[herzberg|Herzberg]] on [[kidderminster|Kidderminster]], distinguished mainly by its unwavering loyalty to [[duchess-margaret|Duchess Margaret]] and the Court.
 
-**Last updated**: 2026-12-16
+**Last updated**: 2026-12-17
 
 ---
 
@@ -72,8 +73,16 @@ RM      0     Relationship with the Rancke-Madsen family
 
 - [[sera-berry|Sera Berry]] — Baroness of the family, who inherited her father's seat, his vote, and his debts.
 
+## The Treasure Map Offer (Session 89)
+
+At [[duchess-margaret|the Duchess]]'s Palace soirée on Day 281-1105, Baroness Berry offered a map to a site in the [[la-libertad|La Libertad]] system and a fifty-fifty split of any proceeds, claiming the treasure could be worth hundreds of millions (Session 89).
+
+The crew discussed the risks of her claims and chose her treasure hunt over the other offers, though they had not settled what terms to request from her (Session 89).
+
 ## Related pages
 
+- [[sera-berry|Sera Berry]]
+- [[la-libertad|La Libertad]]
 - [[house-yetrina|House Yetrina]]
 - [[noble-houses|Noble Houses]]
 - [[sera-berry|Sera Berry]]

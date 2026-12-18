@@ -5,14 +5,14 @@ category: people
 tags:
   - people
   - protagonist
-sessions: [1, 2, 3, 4, 5, 80, 81, 82, 83, 84, 85, 86, 87, 88]
-last_updated: 2026-12-13
+sessions: [1, 2, 3, 4, 5, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89]
+last_updated: 2026-12-17
 ---
 # Beck
 
 **Summary**: High-society psychological profiler from [[kidderminster|Kidderminster]] who serves as medical specialist, interrogator, and social engineer for the crew.
 
-**Last updated**: 2026-12-13
+**Last updated**: 2026-12-17
 
 ---
 
@@ -351,6 +351,17 @@ As keeper of the shared funds, Beck paid Cr 10,000 each to [[isambard|Isambard]]
 - **Dr. Pearson:** She continued speaking with [[dr-pearson|Dr. Pearson]] through the jump to [[kidderminster|Kidderminster]], learning his account of the three tribes of [[the-ancients|the Ancients]] and how he came to be at the ranch (Session 88).
 - **The belts:** She opposed handing the [[nanite-belt|nanite belts]] over to [[lord-baltimore|Lord Baltimore]] (Session 88).
 
+## Kidderminster and the Audience (Session 89)
+
+- **Access:** She had Tier 2 access on [[kidderminster|Kidderminster]], while the rest of the crew shared their suite with Tier 5 priority (Session 89).
+- **Contacts:** She built contacts through [[elsa-fisher|Elsa Fisher]] and met [[bojana-cristiano|Bojana Cristiano]], retired Rear Admiral Stasa Gonggon and [[sabrina|Sabrina]] (Session 89).
+- **The Black Shirt officer:** Bojana, an Imperial Black Shirt Intelligence officer, asked Beck to keep their conversation confidential. She said intelligence believed [[wu-ketai|Wu-Ketai]] had concealed the extent of simian uplift, including hyperintelligent simians, and had failed to contain them all; a simian named [[augustus|Augustus]] had rallied simians on an asteroid, broken them out, and stolen an experimental ship. Beck did not reveal the group's own hyperintelligent simians (Session 89).
+- **The Psalmists:** Her contacts relayed that [[duchess-margaret|the Duchess]]'s court was concerned about Psalmist activity. Beck began learning the movement's 134 lines and considered using her psychology and psionicology experience to investigate (Session 89).
+- **The SuSAG claim:** A former [[susag|SuSAG]] worker told her that SuSAG made illegal anti-aging drugs for the Emperor, using hormones from squid-like creatures embedded in rocks on [[tutin|Tutin]] (likely [[rock-squid|rock squids]]), and that smugglers allegedly carried the organs to a facility beyond the subsector. Beck connected the claim to her work on the anagathic drug [[deleon|DeLeon]] (Session 89).
+- **Finances:** She profiled [[yasmin-aksharan|Yasmin Aksharan]] as honest and angry (Session 89).
+- **The offers:** Back at their suite she proposed seeking the Duchess's help investigating the Psalmists (Session 89).
+- **The audience:** At the audience she suggested someone close to the Duchess might have been an agent (Session 89).
+
 ## Related pages
 
 - [[renzo|Renzo]]
@@ -517,3 +528,7 @@ As keeper of the shared funds, Beck paid Cr 10,000 each to [[isambard|Isambard]]
 - [[tutin-pacification|Tutin Pacification]]
 - [[deborah|Deborah]]
 - [[sundance|Sundance]]
+- [[bojana-cristiano|Bojana Cristiano]]
+- [[augustus|Augustus]]
+- [[yasmin-aksharan|Yasmin Aksharan]]
+- [[duchess-margaret|Duchess Margaret]]

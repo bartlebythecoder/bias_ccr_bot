@@ -7,15 +7,15 @@ tags:
   - metropolis-station
   - ally
 date: 2026-07-28
-sessions: [73, 80, 82, 88]
-last_updated: 2026-12-13
+sessions: [73, 80, 82, 88, 89]
+last_updated: 2026-12-17
 ---
 
 # Kira
 
 **Summary**: Self-aware survivor android from the Disassembly Chamber of [[metropolis-station|Metropolis Station]] who allied with BIAS CCR.
 
-**Last updated**: 2026-12-13
+**Last updated**: 2026-12-17
 
 ---
 
@@ -84,6 +84,10 @@ Kira stayed aboard the [[raconteur|Raconteur]] when the team went down to [[tuti
 
 Kira and [[isambard|Isambard]] remained on good terms during the voyage after the ranch (Session 88).
 
+## Kidderminster (Session 89)
+
+On [[kidderminster|Kidderminster]] Kira mostly remained aboard the old ship while the group awaited its handover and their new ship (Session 89).
+
 ## Related pages
 
 - [[metropolis-station|Metropolis Station]]
@@ -101,3 +105,4 @@ Kira and [[isambard|Isambard]] remained on good terms during the voyage after th
 - [[lord-baltimore|Lord Baltimore]]
 - [[tomas|Tomas]]
 - [[isaiah|Isaiah]]
+- [[kidderminster|Kidderminster]]

@@ -8,13 +8,14 @@ tags:
 sources:
   - "[[noble-houses]]"
   - "[[ling-standard-products]]"
-last_updated: 2026-09-20
+last_updated: 2026-12-17
+sessions: [89]
 ---
 # House Aledon
 
 **Summary**: One of the Three Great Houses of the Imperium, ruling the Pilar subsector under Duke Norris, holding 18% of [[ling-standard-products|Ling Standard Products]], and fiercely opposing [[psalm-134|Psalm 134]].
 
-**Last updated**: 2026-09-20
+**Last updated**: 2026-12-17
 
 ---
 
@@ -33,8 +34,14 @@ Aledon exercises direct industrial control through deep equity stakes:
 - **Rivalry with House Ilethian**: Engaged in a bitter, multi-generational cold war against [[house-ilethian|House Ilethian]], competing for interstellar prestige, naval contracts, and megacorporate influence.
 - **Anti-Psalmist Stance**: Outspoken opponent of the [[psalm-134|Psalm 134]] movement, coordinating with LSP lobbies to restrict Psalmist spread across industrial worlds ([[ling-standard-products|Ling Standard Products]]).
 
+## Rumour of an Imprisoned Noble (Session 89)
+
+On [[kidderminster|Kidderminster]], [[isambard|Isambard]] heard that a noble from House Aledon might be imprisoned on [[maseru|Maseru]], straining relations with [[duchess-margaret|the Duchess]] (Session 89).
+
 ## Related pages
 
+- [[maseru|Maseru]]
+- [[duchess-margaret|Duchess Margaret]]
 - [[noble-houses|Noble Houses]]
 - [[house-ilethian|House Ilethian]]
 - [[ling-standard-products|Ling Standard Products]]

@@ -1,6 +1,6 @@
 ---
 title: "BIAS CCR Campaign Ledger & Asset Tracker"
-sessions: [80, 81, 82, 83, 84, 85, 86, 87, 88]
+sessions: [80, 81, 82, 83, 84, 85, 86, 87, 88, 89]
 ---
 # Solo Subsector J — BIAS CCR Campaign Ledger & Asset Tracker
 
@@ -52,7 +52,9 @@ sessions: [80, 81, 82, 83, 84, 85, 86, 87, 88]
 | **Day 236-1105** | Ranch Search | Bearer bond, Cr 250,000 | A second Cr 250,000 in a bearer bond, found with the cash (Session 88). |
 | **Day 236-1105** | Sky's Orb Share | `-Cr 250,000` | Paid in digital cash during the trip to the jump point, against her expected share of the [[ancient-orb\|Orb]] from the [[mirassol\|Mirassol]] deal; she did not bargain over an amount (Session 88). |
 | **Day 236-1105** | Ranch Bonuses | `-Cr 30,000` | Cr 10,000 each to [[sky\|Sky]], [[isaiah\|Isaiah]] and [[tomas\|Tomas]] for their actions at the ranch. [[kira\|Kira]] received no bonus (Session 88). |
-| **Post-236-1105** | Dr. Pearson Handover | `+MCr 4.0` (Cr 4,000,000) | Balance of the Redshirt fee, collected at [[kidderminster\|Kidderminster]] when [[dr-pearson\|Dr. Pearson]] was handed over without incident (Sessions 80–81, 88). |
+| **Post-236-1105** | Dr. Pearson Handover | `+MCr 4.0` (Cr 4,000,000) | Balance of the Redshirt fee, collected at [[kidderminster\|Kidderminster]] when [[dr-pearson\|Dr. Pearson]] was handed over without incident (Sessions 80-81, 88). |
+| **Day 254-1105** | Return to Kidderminster and Two Jumps | `-Cr 34,000` | Travel costs on the return to [[kidderminster\|Kidderminster]] and the two jumps, with a further Cr 1,000 spent on [[tutin\|Tutin]]; total costs through the audience were Cr 47,000, against four million available (Session 89). |
+| **Day 268-275-1105** | Wealth Management and Mortgage | Agreement signed | Wealth-management and mortgage papers signed with [[yasmin-aksharan\|Yasmin Aksharan]] of [[tukera-lines\|Tukera Lines]], chosen over [[ling-standard-products\|Ling Standard Products]] and [[hortalez-et-cie\|Hortalez et Cie]]. She offered to manage their investments and mortgage, use bridge loans if warned of payment trouble, and arrange Cash Push deposits at served worlds (Session 89). |
 
 ---
 
@@ -133,6 +135,8 @@ During the Month Sabbatical on Csabai (Days 57–88-1105), all four principals u
 | **[[demon-princes\|Demon Princes]] (Yandee / Meinhoff)** | **Neutral / Transactional** | Successful audience on Eternity Station; bounty splits respected; Sargon affair settled. |
 | **[[viscount-rittenhouse\|Viscount Rittenhouse of Csabai]] (Csabai)** | **Allied / Grateful** | Beaugard painting returned; firm enjoys aristocratic favor and clean Csabai records. |
 | **[[lord-baltimore\|Lord Baltimore]]** | **Patron / Employer** | Redshirt naval intelligence officer for the Duchess; bought the crew's artifacts and hired them for the Tutin rescue (Session 80). |
+| **[[duchess-margaret\|Duchess Margaret]]** | **Favor Owed / Audience** | Received the crew on Day 282-1105 and asked how the court could show its appreciation (Session 89). |
+| **[[la-libertad\|La Libertad]] Offers** | **Pending** | Four offers at the Palace soirée: [[eleanor-finch\|Lady Eleanor Finch]]'s colony delivery, Baroness [[berry-family\|Berry]]'s treasure map (chosen), Baroness [[mooney-family\|Mooney]]'s lost mining colony, and [[ottokar-rancke-madsen\|Baron Rancke-Madsen]]'s derelict. Terms not yet settled (Session 89). |
 | **[[the-red-hand\|The Red Hand]] / [[real-red-hand\|Real Red Hand]]** | **Truce / Friendly** | Brokered peace; exposed Morella clone atrocities alongside Tres Capulet. |
 | **[[hunters-heroes\|Hunter's Heroes]]** | **Rivalry** | Beaten to the Orslo Jollynn MCr 2.0 bounty on Freeport; lingering animosity. |
 

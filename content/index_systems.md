@@ -32,6 +32,7 @@ title: "Systems, Geography & Stations"
 - [[sanlucar-de-barram|Sanlucar de Barram]]: Arid gas-mining moon system (1022) site of the Commonwealth government, pressure crystal trade, and equipment shortages.
 - [[mirassol|Mirassol]]: Frigid, low-oxygen moon in Romentino system hosting K.C. Station, Mursa ecology, and Ancient pyramid.
 - [[tutin|Tutin]]: One of two breathable worlds in the subsector (1624), a Kidderminster-run nature reserve with a small permanent population.
+- [[la-libertad|La Libertad]]: Interdicted system (0926) and 300,000-year-old war-debris belt, site of the Battle of Liberty and a graveyard of shipwrecks.
 
 ---
 

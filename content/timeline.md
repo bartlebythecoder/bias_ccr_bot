@@ -1,6 +1,6 @@
 ---
 title: "Campaign Master Timeline"
-sessions: [80, 81, 82, 83, 84, 85, 86, 87, 88]
+sessions: [80, 81, 82, 83, 84, 85, 86, 87, 88, 89]
 ---
 # Solo Subsector J — Campaign Master Timeline
 
@@ -14,7 +14,8 @@ sessions: [80, 81, 82, 83, 84, 85, 86, 87, 88]
 
 | In-Game Date | Location | Document / Reference | Key Events & Historical Context |
 | :--- | :--- | :--- | :--- |
-| **1064** | La Libertad (0926) | [[battle-of-liberty\|Battle of Liberty]] | Fleet clash crushing House Gaval's Hessian Revolt; system interdicted. |
+| **1069-1070** | Hess subsector / Kidderminster | [[hessian-revolt\|Hessian Revolt]] | House Gaval's secession and invasion of the subsector; defeated at the [[battle-of-liberty\|Battle of Liberty]] (1069). |
+| **1069** | La Libertad (0926) | [[battle-of-liberty\|Battle of Liberty]] | Fleet clash crushing House Gaval's Hessian Revolt; system interdicted. |
 | **1077–1083** | Tutin (1624) | [[tutin-pacification\|Tutin Pacification]] | Imperial pacification of militant Psalmist order; [[sarik\|Sarik]] serves as colonist/marine. |
 | **1089–1090** | Sanlucar (1022) | [[sanlucar-civil-war\|Sanlucar Civil War]] | Aridush rebellion overthrows the Khanate; establishment of Valentian Republic. |
 | **1104 (mid)** | Marcolandia (1425) | [[ruby-refinery-heist\|Ruby Refinery Heist]] | Armed mercenary heist of rare Vilnohirsk super-metals from Ruby Refinery. |
@@ -176,3 +177,10 @@ sessions: [80, 81, 82, 83, 84, 85, 86, 87, 88]
 | **After Day 236** | Deep space | Two-day run to the jump point: [[sky\|Sky]] paid Cr 250,000 against her expected Orb share; Sky, [[isaiah\|Isaiah]] and [[tomas\|Tomas]] each given Cr 10,000; the [[raconteur\|Raconteur]] enters jumpspace (Session 88). |
 | **After Day 236** | Jumpspace | Jump to [[marcolandia\|Marcolandia]], then on to [[kidderminster\|Kidderminster]]. Training and routines continued and tensions eased; [[beck\|Beck]] drew [[dr-pearson\|Dr. Pearson]]'s account of the three tribes of [[the-ancients\|the Ancients]] (Session 88). |
 | **After Day 236** | [[kidderminster\|Kidderminster]] | Dr. Pearson handed over without incident; MCr 4 collected; ranch-ownership papers given to Lord Baltimore, who asked the crew to stay and meet [[duchess-margaret\|the Duchess]] about future work. The crew waited four weeks, still divided over the belts (Session 88). |
+| **Day 254** | [[kidderminster\|Kidderminster]] | Return and two jumps cost Cr 34,000 (Cr 1,000 on [[tutin\|Tutin]]); Beck and the others had Tier 2 access, the rest of the crew shared the suite at Tier 5 priority, and [[kira\|Kira]] mostly stayed aboard the old ship awaiting the handover (Session 89). |
+| **Day 254-281** | [[aschheim\|Aschheim]] | Beck built contacts through [[elsa-fisher\|Elsa Fisher]] and met [[bojana-cristiano\|Bojana Cristiano]] of Imperial Black Shirt Intelligence, who spoke of hidden simian uplift at [[wu-ketai\|Wu-Ketai]] and of [[augustus\|Augustus]]. [[asher\|Asher]] passed his mechanics course; [[sarik\|Sarik]] heard of the Psalmists gaining ground and of a living-ship-sized vessel hushed up by the Red Shirts (Session 89). |
+| **Day 261-268** | [[aschheim\|Aschheim]] | Beck's contacts relayed the court's concern over Psalmist activity; Beck began learning the 134 lines. A former [[susag\|SuSAG]] worker claimed SuSAG makes illegal anti-aging drugs for the Emperor from [[rock-squid\|rock squids]] on Tutin, which Beck linked to [[deleon\|DeLeon]] (Session 89). |
+| **Day 268-275** | [[aschheim\|Aschheim]] | The group signed wealth-management and mortgage papers with [[yasmin-aksharan\|Yasmin Aksharan]] of [[tukera-lines\|Tukera Lines]], over Ling Standard Products and Hortalez et Cie; Beck profiled her as honest and angry (Session 89). |
+| **Day 275-281** | [[aschheim\|Aschheim]] | [[isambard\|Isambard]] met merchant prince Philippe Kalpanan; Sarik befriended the smuggler Nikita Theobald over a night in the Tier 5 bar "The Last Call" (Session 89). |
+| **Day 281** | [[aschheim\|Aschheim]] | Palace soirée: Brunswick announced the meeting with the Duchess. Four offers: [[eleanor-finch\|Lady Eleanor Finch]]'s colony delivery, Baroness [[berry-family\|Berry]]'s treasure map, Baroness [[mooney-family\|Mooney]]'s lost colony and [[ottokar-rancke-madsen\|Baron Rancke-Madsen]]'s derelict; the crew chose Berry's treasure hunt and planned to seek a pass to [[la-libertad\|La Libertad]] (Session 89). |
+| **Day 282** | [[aschheim\|Aschheim]] | Audience with [[duchess-margaret\|Duchess Margaret]], who thanked the team and asked how the court could show its appreciation. Sarik, Asher and Beck doubted whether she was the real Duchess or a copy (Session 89). |

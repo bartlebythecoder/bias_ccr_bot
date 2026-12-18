@@ -8,13 +8,14 @@ tags:
 sources:
   - "[[house-yetrina]]"
   - "[[noble-houses]]"
-last_updated: 2026-12-16
+last_updated: 2026-12-17
+sessions: [89]
 ---
 # Mooney Family
 
 **Summary**: A [[noble-houses|noble family]] of [[house-yetrina|House Yetrina]] seated at [[gemunden|Gemünden]] on [[kidderminster|Kidderminster]], holders of the ceramic stilts over the hydrocarbon sea and quietly receptive to psionics.
 
-**Last updated**: 2026-12-16
+**Last updated**: 2026-12-17
 
 ---
 
@@ -72,8 +73,14 @@ RM      -     Relationship with the Rancke-Madsen family
 
 - [[marle-mooney|Marle Mooney]] — Baroness of the family by marriage, who has run the Mooney stills since her husband's death.
 
+## The Lost Colony Offer (Session 89)
+
+At [[duchess-margaret|the Duchess]]'s Palace soirée on Day 281-1105, Baroness Mooney sought a team to assess her family's lost mining colony on [[la-libertad|La Libertad]] and bring back evidence for a larger expedition (Session 89).
+
 ## Related pages
 
+- [[marle-mooney|Marle Mooney]]
+- [[la-libertad|La Libertad]]
 - [[house-yetrina|House Yetrina]]
 - [[noble-houses|Noble Houses]]
 - [[marle-mooney|Marle Mooney]]

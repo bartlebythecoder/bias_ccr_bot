@@ -31,9 +31,9 @@ The Kinunir class represents a specialized 1,200-ton (16,800 cubic meters) armor
 
 While intended as the backbone of subsector naval defense, construction by [[general-products|General Products]] was rushed, leading to mechanical flaws and severe losses ([[general-products|General Products]]):
 - **Kinunir (BC-9514)**: Class ship; disappeared without a trace while on routine patrol in mid-1088.
-- **Allamu (BC-9516)**: Held the fleet vanguard for four hours at the [[battle-of-liberty|Battle of Liberty]] in 1084 under relentless fire before screen failure destroyed the ship with all hands; name memorialized for future Imperial dreadnoughts.
+- **Allamu (BC-9516)**: Held the fleet vanguard for four hours at the [[battle-of-liberty|Battle of Liberty]] in 1069 under relentless fire before screen failure destroyed the ship with all hands; name memorialized for future Imperial dreadnoughts.
 - **Regal Splendor (BC-9518)**: Presented by Empress Iolanthe in 1092 to the Pleasant Hill subsector navy as a diplomatic gift; reconfigured for insurrection suppression.
-- **Ninkur Sagga (BC-9521)**: Destroyed with all hands at the [[battle-of-liberty|Battle of Liberty]] (1084) following a catastrophic screen failure or missile detonation.
+- **Ninkur Sagga (BC-9521)**: Destroyed with all hands at the [[battle-of-liberty|Battle of Liberty]] (1069) following a catastrophic screen failure or missile detonation.
 - **Gaesh (BC-9528)**: Failed jump trials; converted in 1098 into an uncrewed orbital prison hulk at Hutchison (1028).
 - **Adda Dubsar (BC-9532)**: Cancelled and scrapped in 1089; hull components covertly acquired by [[ling-standard-products|Ling Standard Products]].
 

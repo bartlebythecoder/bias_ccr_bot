@@ -5,14 +5,14 @@ category: people
 tags:
   - people
   - protagonist
-sessions: [1, 2, 3, 4, 5, 80, 81, 82, 83, 84, 85, 86, 87, 88]
-last_updated: 2026-12-13
+sessions: [1, 2, 3, 4, 5, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89]
+last_updated: 2026-12-17
 ---
 # Asher
 
 **Summary**: Brilliant chemist and elite hacker originating from the impoverished world of [[pharr|Pharr]] and educated on [[nesvorny|Nesvorny]], serving as scientific and cyber infiltration specialist for the crew.
 
-**Last updated**: 2026-12-13
+**Last updated**: 2026-12-17
 
 ---
 
@@ -369,6 +369,12 @@ Asher studied mechanics during the voyage. He told the crew he was unhappy that 
 - **Popularity:** He became popular with the crew during the voyage after making them laugh (Session 88).
 - **The belts:** He was willing to give the [[nanite-belt|nanite belts]] to [[lord-baltimore|Lord Baltimore]] for payment (Session 88).
 
+## Kidderminster and the Audience (Session 89)
+
+- **Training:** He passed his mechanics course and began strength training (Session 89).
+- **The soirée:** [[eleanor-finch|Lady Eleanor Finch]] approached him, recalled his help recovering a painting on [[csabai|Sabai]], and offered the delivery job to her family's colony on [[la-libertad|La Libertad]] (Session 89).
+- **The audience:** At the audience with the Duchess he wondered how anyone had obtained her material (Session 89).
+
 ## Related pages
 
 - [[renzo|Renzo]]
@@ -536,3 +542,5 @@ Asher studied mechanics during the voyage. He told the crew he was unhappy that 
 - [[duquette|Duquette]]
 - [[rajiv|Rajiv]]
 - [[rene-desjardins|RenÃ© Desjardins]]
+- [[la-libertad|La Libertad]]
+- [[duchess-margaret|Duchess Margaret]]

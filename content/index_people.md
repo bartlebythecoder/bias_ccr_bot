@@ -35,6 +35,8 @@ title: "People & Operatives"
 - [[jean-luc-cartier|Jean Luc Cartier]]: Nobleman nephew of Viscount Rittenhouse, eloping to Marcolandia.
 - [[lord-baltimore|Lord Baltimore]]: Noble and Redshirt naval intelligence officer for the Duchess; Cooper's contact and BIAS CCR's patron.
 - [[elsa-fisher|Elsa Fisher]]: Beck's contact in Duchess Margaret's inner circle on Kidderminster.
+- [[bojana-cristiano|Bojana Cristiano]]: Imperial Black Shirt Intelligence officer on Kidderminster who told Beck of hidden simian uplift and Augustus.
+- [[yasmin-aksharan|Yasmin Aksharan]]: Tukera Lines wealth manager who took on BIAS CCR's investments and mortgage; profiled as honest and angry.
 - [[major-samson|Major Samson]]: Aristocratic ex-military noble on Romentino pleased by LSP's embarrassment.
 - [[giuliana-weber|Giuliana Weber]]: President of the Commonwealth States of Sanlucar and veteran commander of the Aridush Freedom Fighters.
 - [[supreme-leader-volkov|Supreme Leader Volkov]]: Authoritarian Leader for Life of Beaumont.
@@ -137,6 +139,7 @@ title: "People & Operatives"
 - [[rene-desjardins|René Desjardins]]: Ranch guard captured in the Day 236 ambush; kept alive to answer the radio and gave details of the ranch defenses.
 - [[rajiv|Rajiv]]: Ranch guard killed by Sarik in the Day 236 ambush; his nanite belt was taken and worn by Sarik.
 - [[aronis|Aronis]]: Armoured ranch defender wounded by Beck and Sky in the Day 236 assault; reported down and appeared dead.
+- [[augustus|Augustus]]: Hyperintelligent uplifted simian reported to have rallied simians on an asteroid, broken them out and stolen an experimental ship.
 
 ---
 

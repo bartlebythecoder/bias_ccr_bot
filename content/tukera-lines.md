@@ -9,13 +9,14 @@ sources:
   - "[[news-1105-vol-9]]"
   - "[[news-1105-vol-10]]"
   - "[[news-1105-vol-11]]"
-last_updated: 2026-12-15
+last_updated: 2026-12-17
+sessions: [89]
 ---
 # Tukera Lines
 
 **Summary**: An Imperial Megacorporation dominating interstellar passenger shipping, freight transport, and subsector commerce.
 
-**Last updated**: 2026-10-13
+**Last updated**: 2026-12-17
 
 ---
 
@@ -41,8 +42,13 @@ Tukera called the resignation "regrettable," withdrew his security clearances im
 
 By 215-1105 Tukera had lost a naval contract, a naval banking line and its most senior engineer in a single year. Its stock fell 5.5 points to 91.5, its largest single move of the year and below the 97.5 it touched after losing the naval contract in 170-1105 ([[news-1105-vol-11|News Dispatch — Volume 11]]).
 
+## Wealth Management for BIAS CCR (Session 89)
+
+On [[kidderminster|Kidderminster]], [[bias-ccr|BIAS CCR]] signed wealth-management and mortgage papers with [[yasmin-aksharan|Yasmin Aksharan]], choosing her and Tukera over [[ling-standard-products|Ling Standard Products]] and [[hortalez-et-cie|Hortalez et Cie]]. She offered to manage their investments and mortgage, use bridge loans if warned of payment trouble, and arrange Cash Push deposits at served worlds (Session 89).
+
 ## Related pages
 
+- [[yasmin-aksharan|Yasmin Aksharan]]
 - [[duchess-margaret|Duchess Margaret]]
 - [[kidderminster|Kidderminster]]
 - [[hortalez-et-cie|Hortalez et Cie]]

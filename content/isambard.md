@@ -5,14 +5,14 @@ category: people
 tags:
   - people
   - protagonist
-sessions: [1, 2, 3, 4, 5, 80, 81, 82, 83, 84, 85, 86, 87, 88]
-last_updated: 2026-12-13
+sessions: [1, 2, 3, 4, 5, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89]
+last_updated: 2026-12-17
 ---
 # Isambard
 
 **Summary**: Former pirate, Imperial scout, and merchant marine who operates as the crew's mechanic, close-quarters combatant, and pilot-in-waiting for a surplus Type-S Scout ship.
 
-**Last updated**: 2026-12-13
+**Last updated**: 2026-12-17
 
 ---
 
@@ -308,6 +308,13 @@ Isambard takes the northern route to [[the-ranch-near-hampton|the ranch]] (Sessi
 - **Sky:** [[sky|Sky]] called him selfish and an embarrassment and told him to return to his stateroom (Session 88).
 - **Recovery:** He had fully recovered by the time the crew boarded the [[raconteur|Raconteur]] (Session 88).
 
+## Kidderminster and the Audience (Session 89)
+
+- **Rumours:** He heard that a noble from [[house-aledon|House Aledon]] might be imprisoned on [[maseru|Maseru]], straining relations with [[duchess-margaret|the Duchess]], and that a noble family sought investors to excavate a pre-Imperial human settlement on [[romentino|Romentino]] (Session 89).
+- **The merchant prince:** He met the wealthy merchant prince Philippe Kalpanan, who advised buying goods for their own account, keeping them aboard until a profitable market, and avoiding other people's contraband (Session 89).
+- **La Libertad:** He found a reference to a 1069 fleet clash in a 300,000-year-old war-debris belt, describing [[la-libertad|La Libertad]] as an interdicted graveyard (Session 89).
+- **The audience:** At the audience with the Duchess he questioned whether the woman before them might herself be a copy (Session 89).
+
 ## Related pages
 
 - [[renzo|Renzo]]
@@ -443,3 +450,5 @@ Isambard takes the northern route to [[the-ranch-near-hampton|the ranch]] (Sessi
 - [[deborah|Deborah]]
 - [[duquette|Duquette]]
 - [[rene-desjardins|RenÃ© Desjardins]]
+- [[la-libertad|La Libertad]]
+- [[duchess-margaret|Duchess Margaret]]

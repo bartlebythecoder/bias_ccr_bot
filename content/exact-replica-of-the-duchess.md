@@ -8,14 +8,15 @@ tags:
   - duchess-margaret
   - monarch
 date: 2026-09-01
-sessions: [77, 80, 81]
+sessions: [77, 80, 81, 89]
+last_updated: 2026-12-17
 ---
 
 # Exact Replica of the Duchess
 
 **Summary**: Inert android duplicate of [[duchess-margaret|Duchess Margaret]] made by [[monarch|Monarch]] inside [[metropolis-station|Metropolis Station]] and recovered by BIAS CCR.
 
-**Last updated**: 2026-10-27
+**Last updated**: 2026-12-17
 
 ---
 
@@ -43,7 +44,11 @@ During their withdrawal from the warhead sector on Day 208 (Session 79):
 
 ## Returned to the Duchess (Sessions 80–81)
 
-BIAS CCR handed the replica over to [[lord-baltimore|Lord Baltimore]] at [[the-cove|The Cove]], and it has been returned to [[duchess-margaret|Duchess Margaret]]. Baltimore said the Duchess owes the crew a favor for returning her body (Sessions 80–81).
+BIAS CCR handed the replica over to [[lord-baltimore|Lord Baltimore]] at [[the-cove|The Cove]], and it has been returned to [[duchess-margaret|Duchess Margaret]]. Baltimore said the Duchess owes the crew a favor for returning her body (Sessions 80-81).
+
+## Doubts at the Audience (Session 89)
+
+At the Day 282-1105 audience, [[sarik|Sarik]] recalled that [[duchess-margaret|Duchess Margaret]] looked just like the copy he had seen. [[asher|Asher]] wondered how anyone had obtained her material. [[beck|Beck]] suggested someone close to the Duchess might have been an agent, while Sarik and [[isambard|Isambard]] questioned whether the woman before them might herself be a copy (Session 89).
 
 ## Related pages
 

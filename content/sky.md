@@ -5,14 +5,14 @@ category: people
 tags:
   - people
   - protagonist
-sessions: [6, 80, 82, 83, 84, 85, 86, 87, 88]
-last_updated: 2026-12-13
+sessions: [6, 80, 82, 83, 84, 85, 86, 87, 88, 89]
+last_updated: 2026-12-17
 ---
 # Sky
 
 **Summary**: Commercial flyer pilot at [[kc-station|K.C. Station]], former Imperial Marine, and [[cooper|Cooper]]'s local contact who joined the crew's raid on the [[mirassol-pyramid|Mirassol Pyramid]] for an equal share of artifacts.
 
-**Last updated**: 2026-12-13
+**Last updated**: 2026-12-17
 
 ---
 
@@ -194,6 +194,10 @@ Later she cleared the living room and entered the kitchen (Session 86).
 - **Isambard:** She called [[isambard|Isambard]] selfish and an embarrassment and told him to return to his stateroom (Session 88).
 - **Tomas:** She and [[tomas|Tomas]] no longer enjoyed being in the same room (Session 88).
 
+## Kidderminster (Session 89)
+
+On [[kidderminster|Kidderminster]], [[beck|Beck]] and the others had Tier 2 access, while the rest of the crew shared their suite with Tier 5 priority. Sky objected to tier-based deference (Session 89).
+
 ## Related pages
 
 - [[one-handed-man|One-Handed Man]]
@@ -270,3 +274,4 @@ Later she cleared the living room and entered the kitchen (Session 86).
 - [[deborah|Deborah]]
 - [[hampton|Hampton]]
 - [[the-ranch-near-hampton|The Ranch near Hampton]]
+- [[kidderminster|Kidderminster]]

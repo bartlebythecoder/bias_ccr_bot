@@ -38,7 +38,7 @@ title: "News Dispatches & Reference Dossiers"
 - [[arico-el-nuevo|Arico El Nuevo]]: Planetary dossier on Arico El Nuevo (1324), Tech Level C infrastructure, and major asteroid habitats.
 - [[primero-cartel|Primero Cartel]]: Intelligence dossier on Jonestown criminal cartels (Primero Cartel and Zero-G Vipers) on Freeport.
 - [[kinunir-battle-cruiser|Kinunir-Class Battle Cruiser]]: Technical specification dossier on the 1,200-ton Kinunir-class battle cruiser.
-- [[battle-of-liberty|Battle of Liberty]]: Tactical dossier on the 1064 fleet battle at La Libertad during the Hessian Revolt.
+- [[battle-of-liberty|Battle of Liberty]]: Tactical dossier on the 1069 fleet battle at La Libertad during the Hessian Revolt.
 - [[black-globe-generator|Black Globe Generator]]: Tactical file on the operational physics and overload hazards of black globe force screens.
 - [[blue-lou-boyle|Blue Lou Boyle]]: Intelligence file on Lower Circuit crime kingpin Blue Lou Boyle and the Lazlo Kovacs connection.
 - [[chrono-energetic-siphoning|Chrono-Energetic Siphoning]]: Theoretical physics dossier on biological lifespan transfer technology.

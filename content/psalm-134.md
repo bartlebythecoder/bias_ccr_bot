@@ -14,13 +14,14 @@ sources:
   - "[[news-1105-vol-11]]"
   - "[[tutin-pacification]]"
   - "[[the-134-psalms]]"
-last_updated: 2026-12-16
+last_updated: 2026-12-17
+sessions: [89]
 ---
 # Psalm 134
 
 **Summary**: A pervasive religious and socio-political movement centered on 134 sacred verses, characterized by decentralized study groups, ducal political backing, and sharp working-class resistance.
 
-**Last updated**: 2026-12-16
+**Last updated**: 2026-12-17
 
 ---
 
@@ -64,7 +65,13 @@ The movement has evolved into a deeply polarizing interstellar force:
 | [[arico-el-nuevo\|Arico]] | Psalmists on [[freeport\|Freeport Station]] worked with the authorities and ran a PR campaign to mitigate the fallout from the former leader arrested for financial irregularities. | 4/6 → 5/6 |
 | [[csabai\|Csabai]] | A push to rebuild a new center on Csabai was denied by the Csabai government. | 1/6 (unchanged) |
 
-([[news-1105-vol-11|News Dispatch — Volume 11]])
+([[news-1105-vol-11|News Dispatch - Volume 11]])
+
+## Kidderminster and the Crew (Session 89)
+
+On [[kidderminster|Kidderminster]], [[beck|Beck]]'s contacts relayed that [[duchess-margaret|the Duchess]]'s court was concerned about Psalmist activity. Beck began learning the movement's 134 lines and considered using her psychology and psionicology experience to investigate (Session 89).
+
+Earlier, [[sarik|Sarik]] had heard talk of the Psalmists gaining ground, and later proposed seeking the Duchess's help investigating them (Session 89).
 
 ## Related pages
 

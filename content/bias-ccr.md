@@ -5,14 +5,14 @@ category: people
 tags:
   - people
   - protagonist
-sessions: [11, 80, 81, 82, 83, 84, 85, 86, 87, 88]
-last_updated: 2026-12-13
+sessions: [11, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89]
+last_updated: 2026-12-17
 ---
 # BIAS Corporate Conflict Resolution
 
 **Summary**: Legally registered corporate consulting and private security firm established on [[romentino|Romentino]] by [[beck|Beck]], [[asher|Asher]], [[isambard|Isambard]], and [[sarik|Sarik]] as an operational cover.
 
-**Last updated**: 2026-12-13
+**Last updated**: 2026-12-17
 
 ---
 
@@ -403,6 +403,15 @@ The hostage is [[dr-pearson|Dr. Pearson]], held at [[the-ranch-near-hampton|a de
 - **Dr. Pearson:** Beck drew Pearson's account of the three tribes of [[the-ancients|the Ancients]] — the Enochians, Canaanites and Amorites — and of how he came to the ranch (Session 88).
 - **Kidderminster:** The crew handed Pearson over without incident, received the agreed MCr 4, and gave Baltimore the ownership papers. Baltimore asked them to stay to meet [[duchess-margaret|the Duchess]] about future work, and they waited four weeks. The crew remains divided over the belts: Asher would give them to Baltimore for payment, while Beck and Sarik oppose it (Session 88).
 
+## Kidderminster (Session 89)
+
+- **Access:** [[beck|Beck]] and the others had Tier 2 access, while the rest of the crew shared their suite with Tier 5 priority; [[sky|Sky]] objected to tier-based deference (Session 89).
+- **Ships:** [[kira|Kira]] mostly remained aboard the old ship while the group awaited its handover and their new ship (Session 89).
+- **Networking:** Beck built contacts through [[elsa-fisher|Elsa Fisher]], meeting [[bojana-cristiano|Bojana Cristiano]] of Imperial Black Shirt Intelligence, retired Rear Admiral Stasa Gonggon, and [[sabrina|Sabrina]]. Bojana spoke of hidden simian uplift at [[wu-ketai|Wu-Ketai]] and of [[augustus|Augustus]] (Session 89).
+- **Finances:** The group signed wealth-management and mortgage papers with [[yasmin-aksharan|Yasmin Aksharan]] of [[tukera-lines|Tukera Lines]], choosing Tukera over [[ling-standard-products|Ling Standard Products]] and [[hortalez-et-cie|Hortalez et Cie]] (Session 89).
+- **The offers:** At the Palace soirée on Day 281-1105, four patrons made offers: [[eleanor-finch|Lady Eleanor Finch]] (delivery to her family's colony on [[la-libertad|La Libertad]]), Baroness [[berry-family|Berry]] (a treasure map and a fifty-fifty split), Baroness [[mooney-family|Mooney]] (assessing a lost mining colony on La Libertad), and [[ottokar-rancke-madsen|Baron Ottokar Rancke-Madsen]] (boarding a derelict one jump from Kidderminster). The crew chose Berry's treasure hunt and planned to seek a pass to La Libertad (Session 89).
+- **The audience:** On Day 282-1105 [[duchess-margaret|Duchess Margaret]] received the team and asked how the court could show its appreciation. The team looked at one another (Session 89).
+
 ## Related pages
 
 - [[renzo|Renzo]]
@@ -579,3 +588,5 @@ The hostage is [[dr-pearson|Dr. Pearson]], held at [[the-ranch-near-hampton|a de
 - [[rene-desjardins|René Desjardins]]
 - [[rajiv|Rajiv]]
 - [[nanite-belt|Nanite Belt]]
+- [[la-libertad|La Libertad]]
+- [[yasmin-aksharan|Yasmin Aksharan]]

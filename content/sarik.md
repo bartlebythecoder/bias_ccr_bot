@@ -5,14 +5,14 @@ category: people
 tags:
   - people
   - protagonist
-sessions: [1, 2, 3, 4, 5, 80, 81, 82, 83, 84, 85, 86, 87, 88]
-last_updated: 2026-12-13
+sessions: [1, 2, 3, 4, 5, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89]
+last_updated: 2026-12-17
 ---
 # Sarik
 
 **Summary**: Former Imperial marine veteran of the [[sanlucar-civil-war|Sanlucar Civil War]] and Tutin colonist, operating as the heavy combatant and field operative for the crew.
 
-**Last updated**: 2026-12-13
+**Last updated**: 2026-12-17
 
 ---
 
@@ -376,6 +376,12 @@ Sarik rested after suffering the bends during the flight to [[the-cove|The Cove]
 - **The belts:** He opposed handing the [[nanite-belt|nanite belts]] over to [[lord-baltimore|Lord Baltimore]], against [[asher|Asher]]'s willingness to give them up for payment (Session 88).
 - **Training:** Through both jumps he kept to the crew's training and routines (Session 88).
 
+## Kidderminster and the Audience (Session 89)
+
+- **Psalmists:** He heard talk of the [[psalm-134|Psalmists]] gaining ground, then learned from two crewmen of a reported living-ship-sized vessel with biological readings, allegedly tracked across a subsector and hushed up by the Red Shirts (Session 89).
+- **The smuggler:** He befriended a smuggler contact, Nikita Theobald. The two ended up drinking buddies all night in a Tier 5 bar called "The Last Call" (Session 89).
+- **The audience:** At the audience with [[duchess-margaret|the Duchess]] he recalled that she looked just like the copy he had seen, and he questioned whether the woman before them might herself be a copy (Session 89).
+
 ## Related pages
 
 - [[renzo|Renzo]]
@@ -548,3 +554,5 @@ Sarik rested after suffering the bends during the flight to [[the-cove|The Cove]
 - [[hill-monkey|Hill Monkey]]
 - [[rajiv|Rajiv]]
 - [[rene-desjardins|RenÃ© Desjardins]]
+- [[la-libertad|La Libertad]]
+- [[duchess-margaret|Duchess Margaret]]

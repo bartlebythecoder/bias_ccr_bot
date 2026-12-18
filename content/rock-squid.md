@@ -5,8 +5,8 @@ category: lore_tech
 tags:
   - lore_tech
   - fauna
-last_updated: 2026-11-09
-sessions: [82, 83, 84]
+last_updated: 2026-12-17
+sessions: [82, 83, 84, 89]
 ---
 # Rock Squid
 
@@ -14,7 +14,7 @@ sessions: [82, 83, 84]
 
 **Summary**: Colossal carnivorous ambush predator native to [[tutin|Tutin]], 20 to 40 metres long with specimens reported at up to 100 metres, which mimics a boulder while motionless and strikes at prey that comes close.
 
-**Last updated**: 2026-11-09
+**Last updated**: 2026-12-17
 
 ---
 
@@ -47,10 +47,16 @@ In [[hampton|Hampton]], [[necktie|Necktie]] described rock squids as dangerous m
 
 On the march to [[the-ranch-near-hampton|the ranch near Hampton]], [[sarik|Sarik]] tracked a rock squid that had recently crossed the team's route and guided the party around it (Session 84).
 
+## SuSAG Claim (Session 89)
+
+A former [[susag|SuSAG]] worker told [[beck|Beck]] on [[kidderminster|Kidderminster]] that SuSAG made illegal anti-aging drugs for the Emperor using hormones from squid-like creatures embedded in rocks on [[tutin|Tutin]] (likely rock squids), and that smugglers allegedly carried the organs to a facility beyond the subsector (Session 89). Beck connected the claim to her work on [[deleon|DeLeon]] (Session 89).
+
 ## Related pages
 
 - [[tutin|Tutin]]
 - [[kidderminster|Kidderminster]]
+- [[susag|SuSAG]]
+- [[deleon|DeLeon]]
 - [[tutin-pacification|Tutin Pacification]]
 - [[wigoy|Wigoy]]
 - [[necktie|Necktie]]

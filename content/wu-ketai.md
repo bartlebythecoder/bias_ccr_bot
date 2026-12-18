@@ -14,13 +14,15 @@ links:
 sources:
   - "[[news-1105-vol-10]]"
 category: factions
+sessions: [89]
+last_updated: 2026-12-17
 ---
 
 # Wu-Ketai
 
 **Summary**: Bio-engineering, mining and research megacorporation headquartered on [[freeport|Freeport]], known for its uplifted simian labor.
 
-**Last updated**: 2026-10-13
+**Last updated**: 2026-12-17
 
 ---
 
@@ -45,8 +47,14 @@ By 212-1105, the Subsector and Imperial authorities had each opened an investiga
 - **LSP Corporate Espionage**: Internal station rumors indicate that rival megacorporation [[ling-standard-products|Ling Standard Products (LSP)]] has covertly infiltrated Wu-Ketai operations on Suliman to pilfer genetic data or undermine facilities (Session 36).
 - **Core Laboratories Penetration**: Wu-Ketai operates sterile central research laboratories accessed through a concealed security door in [[the-blue-moose|The Blue Moose]] tavern's utility closet, where outside scientists such as [[george-castle|Dr. George Castle]] have been deployed (Session 36).
 
+## Intelligence Report on Hidden Uplift (Session 89)
+
+On [[kidderminster|Kidderminster]], [[bojana-cristiano|Bojana Cristiano]], an Imperial Black Shirt Intelligence officer, told [[beck|Beck]] that intelligence believed Wu-Ketai had concealed the extent of simian uplift, including hyperintelligent simians, and had failed to contain them all. She reported that a simian named [[augustus|Augustus]] had rallied simians on an asteroid, broken them out, and stolen an experimental ship (Session 89). Beck did not reveal the group's own hyperintelligent simians (Session 89).
+
 ## Related pages
 
+- [[augustus|Augustus]]
+- [[bojana-cristiano|Bojana Cristiano]]
 - [[david-ives|David Ives]]
 - [[suliman|Suliman]]
 - [[freeport|Freeport]]

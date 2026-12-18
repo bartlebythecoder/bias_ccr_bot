@@ -9,14 +9,14 @@ sources:
   - "[[news-1105-vol-2]]"
   - "[[news-1105-vol-10]]"
   - "[[news-1105-vol-11]]"
-last_updated: 2026-12-15
-sessions: [81, 88]
+last_updated: 2026-12-17
+sessions: [81, 88, 89]
 ---
 # Kidderminster
 
 **Summary**: Major system 1226 in Solo Sector Subsector J, historical naval anchor during the [[hessian-revolt|Hessian Revolt]], and administrator of Tutin following the 1077–1083 Pacification.
 
-**Last updated**: 2026-12-16
+**Last updated**: 2026-12-17
 
 ---
 
@@ -62,7 +62,7 @@ Five smaller satellite cities — Klerk, Weller, Pracht, Zeller and Banken — e
 
 ## Military and Strategic History
 
-- **The Battle of Liberty (1064)**: During the [[hessian-revolt|Hessian Revolt]], the Kidderminster subsector navy formed the core of the Imperial fleet that checked House Gaval at La Libertad, preventing the strategic collapse of the subsector ([[battle-of-liberty|Battle of Liberty]]).
+- **The Battle of Liberty (1069)**: During the [[hessian-revolt|Hessian Revolt]] (1069-1070), the Kidderminster subsector navy formed the core of the Imperial fleet that checked House Gaval at La Libertad, preventing the strategic collapse of the subsector ([[battle-of-liberty|Battle of Liberty]]).
 - **The Tutin Pacification (1077–1083)**: Kidderminster launched a decisive expeditionary campaign to crush the theocratic Order of the Psalms on [[tutin|Tutin]] ([[tutin-pacification|Tutin Pacification]]). Since 1083, Tutin has remained under strict Kidderminster administration with heavy residency restrictions ([[tutin-pacification|Tutin Pacification]]).
 
 ## Diplomatic Role in the Sanlucar Crisis
@@ -96,6 +96,19 @@ Pearson had been unable to contact anyone in Kidderminster or [[nesvorny|Nesvorn
 
 Baltimore asked the crew to remain in the city to meet [[duchess-margaret|the Duchess]] and discuss future work, and they waited four weeks (Session 88).
 
+## The Wait in Aschheim (Session 89)
+
+The return to Kidderminster and two jumps had cost Cr 34,000, with another Cr 1,000 spent on [[tutin|Tutin]]; total costs through the audience were Cr 47,000, against four million available (Session 89).
+
+- **Tiers:** [[beck|Beck]] and the others had Tier 2 access, while the rest of the crew shared their suite with Tier 5 priority. [[sky|Sky]] objected to tier-based deference (Session 89).
+- **Ships:** [[kira|Kira]] mostly remained aboard the old ship while the group awaited its handover and their new ship (Session 89).
+- **Networking (Days 254 to 281):** Beck built contacts through [[elsa-fisher|Elsa Fisher]]. He met [[bojana-cristiano|Bojana Cristiano]], retired Rear Admiral Stasa Gonggon, and [[sabrina|Sabrina]]. Bojana, an Imperial Black Shirt Intelligence officer, spoke of hidden simian uplift at [[wu-ketai|Wu-Ketai]] and of [[augustus|Augustus]] (Session 89).
+- **Rumours:** [[sarik|Sarik]] heard talk of the [[psalm-134|Psalmists]] gaining ground, and from two crewmen of a living-ship-sized vessel with biological readings, allegedly hushed up by the Red Shirts. [[isambard|Isambard]] heard that a noble from [[house-aledon|House Aledon]] might be imprisoned on [[maseru|Maseru]], straining relations with the Duchess, and that a noble family sought investors to excavate a pre-Imperial human settlement on [[romentino|Romentino]] (Session 89).
+- **Psalmists:** Beck's contacts relayed that the Duchess's court was concerned about Psalmist activity. Beck began learning the movement's 134 lines (Session 89).
+- **Finances:** The group signed wealth-management and mortgage papers with [[yasmin-aksharan|Yasmin Aksharan]] of [[tukera-lines|Tukera Lines]], choosing her over [[ling-standard-products|Ling Standard Products]] and [[hortalez-et-cie|Hortalez et Cie]] (Session 89).
+- **Soirée (Day 281):** At the Duchess's Palace soirée the group mingled in the main gathering but had no access to the private back room. Brunswick called them guests of honour and announced their meeting with the Duchess the next day. Four patrons made offers (Session 89).
+- **Audience (Day 282):** Duchess Margaret received the team, thanked them for their service and bravery, and asked how the court could show its appreciation (Session 89).
+
 ## Related pages
 
 - [[battle-of-liberty|Battle of Liberty]]
@@ -122,3 +135,7 @@ Baltimore asked the crew to remain in the city to meet [[duchess-margaret|the Du
 - [[david-ives|David Ives]]
 - [[elsa-fisher|Elsa Fisher]]
 - [[dr-pearson|Dr. Pearson]]
+- [[yasmin-aksharan|Yasmin Aksharan]]
+- [[bojana-cristiano|Bojana Cristiano]]
+- [[augustus|Augustus]]
+- [[la-libertad|La Libertad]]

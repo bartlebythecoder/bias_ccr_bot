@@ -5,8 +5,8 @@ category: people
 tags:
   - people
   - npc
-sessions: [11, 80, 81, 88]
-last_updated: 2026-12-13
+sessions: [11, 80, 81, 88, 89]
+last_updated: 2026-12-17
 ---
 # Lord Baltimore
 
@@ -14,7 +14,7 @@ last_updated: 2026-12-13
 
 **Summary**: Imperial noble and Redshirt naval intelligence officer for [[duchess-margaret|Duchess Margaret]] who bought BIAS CCR's artifacts at [[the-cove|The Cove]] and hired them to rescue [[dr-pearson|Dr. Pearson]]; confidant of [[cooper|Cooper]].
 
-**Last updated**: 2026-12-13
+**Last updated**: 2026-12-17
 
 ---
 
@@ -81,6 +81,10 @@ Through the crew's [[hampton|Hampton]] contact, Baltimore let it be known that h
 At [[kidderminster|Kidderminster]] the crew handed [[dr-pearson|Dr. Pearson]] over without incident, collected the agreed MCr 4, and gave Baltimore the ranch-ownership papers taken from the safe (Session 88).
 
 Baltimore then asked the crew to remain in the city to meet [[duchess-margaret|the Duchess]] and discuss future work. They waited four weeks (Session 88).
+
+## The Audience with the Duchess (Session 89)
+
+On Day 282-1105 the team waited in a hallway with Lord Baltimore, where they had been told [[duchess-margaret|Duchess Margaret]] might offer them one request. When her entourage arrived, Baltimore briefly told her what the group had done, then stepped aside (Session 89).
 
 ## Related pages
 

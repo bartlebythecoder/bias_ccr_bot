@@ -17,7 +17,7 @@ last_updated: 2026-09-20
 
 ## Outbreak & Rebellion
 
-The Duke of Hess of House Gaval renounced Imperial allegiance and launched a surprise invasion into the [[kidderminster|Kidderminster]] subsector (dated 1069–1070) ([[battle-of-liberty|Battle of Liberty]]). The insurrection sought to capitalize on regional isolation before the Emperor could intervene.
+The Duke of Hess of House Gaval renounced Imperial allegiance and launched a surprise invasion into the [[kidderminster|Kidderminster]] subsector (1069-1070) ([[battle-of-liberty|Battle of Liberty]]). The insurrection sought to capitalize on regional isolation before the Emperor could intervene.
 
 ## Miscalculations and Noble Realignment
 
@@ -28,7 +28,7 @@ House Gaval relied on several flawed strategic assumptions regarding rival house
 
 ## Climax and Legacy
 
-The campaign culminated in the titanic [[battle-of-liberty|Battle of Liberty]], which broke House Gaval's invasion fleet and permanently altered regional balance of power ([[battle-of-liberty|Battle of Liberty]]).
+The campaign culminated in the titanic [[battle-of-liberty|Battle of Liberty]] in 1069, which broke House Gaval's invasion fleet and permanently altered regional balance of power ([[battle-of-liberty|Battle of Liberty]]).
 
 ## Related pages
 

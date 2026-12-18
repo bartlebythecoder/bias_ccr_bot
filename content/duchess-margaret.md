@@ -11,14 +11,14 @@ sources:
   - "[[news-1105-vol-11]]"
   - "[[house-yetrina]]"
   - "[[noble-houses]]"
-last_updated: 2026-12-15
-sessions: [80, 81, 84]
+last_updated: 2026-12-17
+sessions: [80, 81, 84, 89]
 ---
 # Duchess Margaret
 
 **Summary**: Ruling noblewoman of [[kidderminster|Kidderminster]] and head of [[house-yetrina|House Yetrina]], allied with [[tukera-lines|Tukera Lines]], and patron of the subsector-wide Grand Tour cultural initiative.
 
-**Last updated**: 2026-11-09
+**Last updated**: 2026-12-17
 
 ---
 
@@ -57,6 +57,14 @@ In Session 79 (Session 79):
 
 On [[tutin|Tutin]], pictures of the Duchess hang in the home of Sybil, mother of [[deborah|Deborah]]. [[isambard|Isambard]] implied BIAS CCR's employer was connected to the Duchess and told Sybil that the Duchess remembered her. Why Sybil keeps the pictures was not established (Session 84).
 
+## The Soirée and the Audience (Sessions 89)
+
+- **The court and the Psalmists:** The Duchess's court was concerned about [[psalm-134|Psalmist]] activity (Session 89).
+- **The soirée (Day 281-1105):** At the soirée at her Palace, Brunswick called the crew guests of honour and announced their meeting with her the next day (Session 89). Four patrons made offers tied to [[la-libertad|La Libertad]] and nearby: [[eleanor-finch|Lady Eleanor Finch]], Baroness [[berry-family|Berry]], Baroness [[mooney-family|Mooney]] and [[ottokar-rancke-madsen|Baron Ottokar Rancke-Madsen]] (Session 89).
+- **The audience (Day 282-1105):** The team waited in a hallway with [[lord-baltimore|Lord Baltimore]], where they had been told she might offer them one request. A commotion announced her entourage, nearly a hundred people filling the narrow corridor. Baltimore briefly told her what the group had done, then stepped aside. She thanked [[beck|Beck]], [[asher|Asher]], [[sarik|Sarik]] and [[isambard|Isambard]] for their service and bravery before continuing with them and Baltimore (Session 89).
+- **The question:** She thanked the team, then stopped and asked them a simple question: how could the court show its appreciation? The team looked at one another (Session 89).
+- **The crew's doubts:** Sarik recalled that she looked just like the copy he had seen. Asher wondered how anyone had obtained her material. Beck suggested someone close to the Duchess might have been an agent, while Sarik and Isambard questioned whether the woman before them might herself be a copy (Session 89).
+
 ## Related pages
 
 - [[exact-replica-of-the-duchess|Exact Replica of the Duchess]]
@@ -74,3 +82,8 @@ On [[tutin|Tutin]], pictures of the Duchess hang in the home of Sybil, mother of
 - [[lord-baltimore|Lord Baltimore]]
 - [[elsa-fisher|Elsa Fisher]]
 - [[deborah|Deborah]]
+- [[la-libertad|La Libertad]]
+- [[eleanor-finch|Lady Eleanor Finch]]
+- [[berry-family|Berry Family]]
+- [[mooney-family|Mooney Family]]
+- [[ottokar-rancke-madsen|Ottokar Rancke-Madsen]]

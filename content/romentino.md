@@ -10,13 +10,14 @@ sources:
   - "[[news-1105-vol-3]]"
   - "[[news-1105-vol-5]]"
   - "[[csabaipede]]"
-last_updated: 2026-09-20
+last_updated: 2026-12-17
+sessions: [89]
 ---
 # Romentino
 
 **Summary**: Hostile world 1428 with corrosive atmosphere, sub-zero cold, and 0.9G gravity, ruled by an oligopoly known as "[[the-banks|The Banks]]," centered on [[noavarite|Noavarite]] mining.
 
-**Last updated**: 2026-09-20
+**Last updated**: 2026-12-17
 
 ---
 
@@ -41,6 +42,10 @@ The world is ruled by an oligarchic financial syndicate known as **"The Banks,"*
 - **Ecological Hazards**: Suffered an invasive infestation of venomous [[csabaipede|csabaipedes]] from Csabai cargo in 1104 ([[csabaipede|Csabaipede]]). The frozen moon [[mirassol|Mirassol]] in this system harbors predatory [[mursa|Mursa]] behemoths, the corporate outpost [[kc-station|K.C. Station]], and the precursor [[mirassol-pyramid|Mirassol Pyramid]] (Sessions 1–5; [[mursa|Mursa]]).
 
 - **LSP Corporate Security Interdiction**: In early 1105, [[ling-standard-products|LSP]] security units interdicted the shuttle landing pad following unauthorized incidents at [[kc-station|K.C. Station]], subjecting arriving personnel to electronic comms jamming and isolated interrogations (Session 9).
+
+## A Pre-Imperial Settlement (Session 89)
+
+On [[kidderminster|Kidderminster]], [[isambard|Isambard]] heard that a noble family sought investors to excavate a pre-Imperial human settlement on Romentino (Session 89).
 
 ## Related pages
 

@@ -8,13 +8,14 @@ tags:
 sources:
   - "[[house-yetrina]]"
   - "[[noble-houses]]"
-last_updated: 2026-12-16
+last_updated: 2026-12-17
+sessions: [89]
 ---
 # Rancke-Madsen Family
 
 **Summary**: An old [[noble-houses|noble family]] of [[house-yetrina|House Yetrina]] seated at [[sternberg|Sternberg]] on [[kidderminster|Kidderminster]], strong locally but cool toward the Court and hostile to psionics and to the Rittenhouse family.
 
-**Last updated**: 2026-12-16
+**Last updated**: 2026-12-17
 
 ---
 
@@ -72,8 +73,16 @@ Be      0     Relationship with the Berry family
 
 - [[ottokar-rancke-madsen|Ottokar Rancke-Madsen]] — Baron of the family, a fixer who arranges things for people who cannot be seen arranging them.
 
+## The Derelict Offer (Session 89)
+
+At [[duchess-margaret|the Duchess]]'s Palace soirée on Day 281-1105, [[ottokar-rancke-madsen|Baron Ottokar Rancke-Madsen]] offered transport and support to board an immense derelict elsewhere, one jump from [[kidderminster|Kidderminster]]; he said all finds would go to [[duchess-margaret|the Duchess]] (Session 89).
+
+He also warned that unauthorized entrants to [[la-libertad|La Libertad]] faced fire from his ships, though those cleared by the Duchess did not (Session 89).
+
 ## Related pages
 
+- [[ottokar-rancke-madsen|Ottokar Rancke-Madsen]]
+- [[la-libertad|La Libertad]]
 - [[house-yetrina|House Yetrina]]
 - [[noble-houses|Noble Houses]]
 - [[ottokar-rancke-madsen|Ottokar Rancke-Madsen]]
