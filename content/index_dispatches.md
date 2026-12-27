@@ -26,6 +26,10 @@ title: "News Dispatches & Reference Dossiers"
 
 ---
 
+## In-World Documents
+
+- [[kidderminster-visitors-compendium|Kidderminster — Visitor's Compendium]]: Travellers Aid Society pamphlet for visitors to the subsector capital — the world in plain terms, the eleven cities, the rank ladder, trade and the capital.
+
 ## Reference Dossiers
 
 - [[jollynn-trust|Jollynn Trust]]: Dossier on Jollynn Trust, its leadership under Marie Jollynn, and Freeport financial bailouts.

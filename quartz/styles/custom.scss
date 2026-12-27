@@ -1,3 +1,233 @@
 @use "./variables.scss" as *;
 
 // put your custom CSS here!
+
+// ============================================================================
+// PAMPHLET STYLE
+// In-world documents (visitor's compendia etc.) wear a different look from the
+// wiki's data pages: dark console chrome, teal accent, monospace labels.
+// Keyed on the page slug so it survives the wiki's own theming.
+// ============================================================================
+
+// The body's data-slug is the full vault-relative path, not the bare name.
+$pamphlet-slug: "pamphlets/kidderminster-visitors-compendium";
+
+// The dark console palette, lifted from the original HTML pamphlet.
+$pam-black: #0b0f14;
+$pam-panel: #0b1622;
+$pam-teal: #39d0d8;
+$pam-teal-deep: #1f6f8b;
+$pam-ink: #22303a;
+$pam-paper: #f4f1ea;
+$pam-paper-pale: #eae6dc;
+$pam-amber: #c9a227;
+$pam-crimson: #a8322d;
+
+body[data-slug="#{$pamphlet-slug}"] {
+  // ---- page shell -------------------------------------------------------
+  & {
+    background: $pam-black;
+  }
+
+  #quartz-root.page {
+    background: $pam-black;
+  }
+
+  // The reading column becomes a paper sheet floating on the dark ground.
+  .center {
+    background: $pam-paper;
+    border-top: 3px solid $pam-teal;
+    box-shadow: 0 0 60px rgba(57, 208, 216, 0.12);
+  }
+
+  // Hide the wiki furniture that isn't part of a pamphlet.
+  .breadcrumb-container,
+  .note-properties,
+  .content-meta {
+    display: none;
+  }
+
+  // ---- type -------------------------------------------------------------
+  article {
+    color: $pam-ink;
+
+    h1 {
+      font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      font-size: clamp(2.4rem, 6vw, 3.6rem);
+      line-height: 0.95;
+      margin: 0.4rem 0 0.6rem;
+      color: $pam-panel;
+    }
+
+    h2 {
+      font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+      font-weight: 800;
+      font-size: 1.6rem;
+      letter-spacing: -0.01em;
+      color: $pam-panel;
+      border-bottom: 2px solid $pam-panel;
+      padding-bottom: 0.35rem;
+      margin-top: 2.6rem;
+    }
+
+    h3 {
+      font-family: Consolas, monospace;
+      font-size: 0.78rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: $pam-teal-deep;
+      margin-top: 1.8rem;
+    }
+
+    p {
+      font-size: 1rem;
+      line-height: 1.62;
+      color: $pam-ink;
+    }
+
+    strong {
+      color: $pam-panel;
+    }
+
+    hr {
+      border: none;
+      height: 1px;
+      background: linear-gradient(90deg, $pam-teal, rgba(57, 208, 216, 0));
+      margin: 2rem 0;
+    }
+
+    // The Summary line reads as an eyebrow, not body copy.
+    & > p:first-of-type strong {
+      font-family: Consolas, monospace;
+      font-size: 0.72rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: $pam-teal-deep;
+    }
+
+    // ---- tables: dark fact panels ---------------------------------------
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.9rem;
+      margin: 1.1rem 0;
+      background: $pam-panel;
+      color: #e8f4f6;
+      border-top: 3px solid $pam-teal;
+    }
+
+    th {
+      font-family: Consolas, monospace;
+      font-size: 0.68rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: #7fa8b8;
+      text-align: left;
+      padding: 0.6rem 0.7rem;
+      border-bottom: 1px solid $pam-teal-deep;
+    }
+
+    td {
+      padding: 0.55rem 0.7rem;
+      border-bottom: 1px solid #1b2a36;
+      color: #cfdfe6;
+    }
+
+    tr:nth-child(even) td {
+      background: rgba(57, 208, 216, 0.05);
+    }
+
+    // Inline code in a table cell is the UWP-style code column.
+    td code {
+      font-family: Consolas, monospace;
+      font-weight: 700;
+      color: $pam-teal;
+      background: transparent;
+      padding: 0;
+    }
+
+    // ---- callouts: the coloured boxes -----------------------------------
+    .callout {
+      border-radius: 2px;
+      border-left-width: 4px;
+      margin: 1.4rem 0;
+      background: #e8e3d6;
+      border-color: $pam-amber;
+
+      .callout-title {
+        font-family: Consolas, monospace;
+        font-size: 0.68rem;
+        letter-spacing: 0.22em;
+        text-transform: uppercase;
+      }
+    }
+
+    .callout[data-callout="danger"],
+    .callout[data-callout="warning"] {
+      background: $pam-panel;
+      border-color: $pam-crimson;
+
+      .callout-title {
+        color: #e0867f;
+      }
+
+      p {
+        color: #cfdfe6;
+      }
+
+      strong {
+        color: #fff;
+      }
+    }
+
+    .callout[data-callout="tip"] {
+      background: #e8e3d6;
+      border-color: $pam-amber;
+
+      .callout-title {
+        color: #8a6f14;
+      }
+    }
+
+    .callout[data-callout="info"] {
+      background: #e3eef0;
+      border-color: $pam-teal;
+
+      .callout-title {
+        color: $pam-teal-deep;
+      }
+    }
+
+    // ---- figures ---------------------------------------------------------
+    img {
+      max-width: 100%;
+      display: block;
+      margin: 1.4rem auto;
+      border: 1px solid $pam-teal-deep;
+      background: $pam-black;
+    }
+
+    // ---- lists -----------------------------------------------------------
+    ul li {
+      color: $pam-ink;
+      line-height: 1.55;
+      margin-bottom: 0.5rem;
+    }
+
+    // ---- links -----------------------------------------------------------
+    a.internal {
+      background: transparent;
+      color: $pam-teal-deep;
+      text-decoration: underline;
+      text-decoration-color: rgba(57, 208, 216, 0.5);
+    }
+  }
+
+  // ---- slim the sidebars for the pamphlet -------------------------------
+  .left.sidebar,
+  .right.sidebar {
+    opacity: 0.85;
+  }
+}

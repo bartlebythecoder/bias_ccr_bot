@@ -109,6 +109,10 @@ The return to Kidderminster and two jumps had cost Cr 34,000, with another Cr 1,
 - **Soirée (Day 281):** At the Duchess's Palace soirée the group mingled in the main gathering but had no access to the private back room. Brunswick called them guests of honour and announced their meeting with the Duchess the next day. Four patrons made offers (Session 89).
 - **Audience (Day 282):** Duchess Margaret received the team, thanked them for their service and bravery, and asked how the court could show its appreciation (Session 89).
 
+## In-world documents
+
+- **[[kidderminster-visitors-compendium|Kidderminster — Visitor's Compendium]]**: Travellers Aid Society pamphlet for visitors — the world in plain terms, the eleven cities, the rank ladder, trade and the capital.
+
 ## Related pages
 
 - [[battle-of-liberty|Battle of Liberty]]
