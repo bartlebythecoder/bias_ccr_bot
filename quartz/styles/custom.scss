@@ -38,12 +38,19 @@ body[data-slug="#{$pamphlet-slug}"] {
     background: $pam-paper;
     border-top: 3px solid $pam-teal;
     box-shadow: 0 0 60px rgba(57, 208, 216, 0.12);
+    box-sizing: border-box;
+    padding: 2.5rem 2.75rem 3rem;
+
+    @media all and ($mobile) {
+      padding: 1.5rem 1.25rem 2rem;
+    }
   }
 
   // Hide the wiki furniture that isn't part of a pamphlet.
   .breadcrumb-container,
   .note-properties,
-  .content-meta {
+  .content-meta,
+  .page-header {
     display: none;
   }
 
@@ -133,6 +140,12 @@ body[data-slug="#{$pamphlet-slug}"] {
       padding: 0.55rem 0.7rem;
       border-bottom: 1px solid #1b2a36;
       color: #cfdfe6;
+    }
+
+    // Bold text inside a dark table panel must stay light, or it vanishes.
+    td strong,
+    th strong {
+      color: #e8f4f6;
     }
 
     tr:nth-child(even) td {
