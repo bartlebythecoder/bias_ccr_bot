@@ -70,9 +70,10 @@ sessions: [80, 81, 82, 83, 84, 85, 86, 87, 88, 89]
   - Dedicated storage locker for precursor artifact containment.
 - **Flight Crew:** [[sky|Sky]] (Chief Pilot), [[isambard|Isambard]] (Chief Engineer).
 
-### Light Reconnaissance Ship (Pending)
-- **Source:** One of five navy-seized vessels offered by [[lord-baltimore\|Lord Baltimore]] as part of the artifact sale. The crew first favored an Ambush Frigate (63 payments of about MCr 1.36 per month) but chose the Light Reconnaissance Ship (Session 80).
-- **Status:** Awaiting collection on [[kidderminster\|Kidderminster]]; carries a mortgage. The MCr 1.0 artifact payment is due with the ship.
+### Light Reconnaissance Ship (Pending — not yet collected)
+- **Source:** One of five navy-seized vessels offered by [[lord-baltimore\|Lord Baltimore]] as part of the artifact sale. The crew first favored an Ambush Frigate (63 payments of about MCr 1.36 per month) but chose the [[light-reconnaissance-ship\|Light Reconnaissance Ship]] class (Session 80).
+- **Status:** Chosen but not yet held; awaiting collection on [[kidderminster\|Kidderminster]]; carries a mortgage. The MCr 1.0 artifact payment is due with the ship.
+- **Class details:** See [[light-reconnaissance-ship\|Light Reconnaissance Ship]] — 200 tons, TL13, enhanced stealth, Jump-4, Thrust 5, and a full sensor and electronic warfare suite. The individual vessel's name is not yet known.
 
 ### Auxiliary Craft & Support Shuttles
 - **Metropolis Microhangar Shuttle Bus:** Acquired during Metropolis exfiltration; used to haul the Duchess replica.

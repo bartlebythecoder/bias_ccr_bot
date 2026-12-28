@@ -113,3 +113,4 @@ title: "Systems, Geography & Stations"
 - [[sharpshooter|Sharpshooter]]: 300-ton Wu-Ketai naval patrol gunboat conducting interdiction sweeps around Project Metropolis.
 - [[the-bell|The Bell]]: Detached thruster habitat and dive craft outside Project Metropolis operated by Arkady.
 - [[saltpeter|Saltpeter]]: Scavenger starship whose crew operated at Project Metropolis and abandoned Lars.
+- [[light-reconnaissance-ship|Light Reconnaissance Ship]]: 200-ton TL13 stealth reconnaissance vessel class; BIAS CCR chose one of the navy-seized ships of this class, to be collected on Kidderminster under mortgage.
