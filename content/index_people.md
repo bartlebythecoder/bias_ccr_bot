@@ -24,6 +24,7 @@ title: "People & Operatives"
 ## Nobility & Government Officials
 
 - [[duchess-margaret|Duchess Margaret]]: Noblewoman of Kidderminster and head of House Yetrina, founder of the Grand Tour.
+- [[lady-carrington|Lady Carrington]]: Imperial noble representative of Arico El Nuevo, of the Madriel family of House Yetrina.
 - [[duke-dulinor|Duke Dulinor]]: Head of Great House Ilethian and Duke of Ilelish, patron of Psalm 134, anti-psionic leader.
 - [[viscount-rittenhouse|Viscount Rittenhouse of Csabai]]: Ruler of Csabai, cousin to Duchess Margaret, navigating alliance with Hortalez et Cie.
 - [[sera-berry|Sera Berry]]: Baroness of the Berry family on Kidderminster, brittle with inferiors and flinching before counts.

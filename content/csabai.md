@@ -12,13 +12,13 @@ sources:
   - "[[news-1105-vol-9]]"
   - "[[news-1105-vol-11]]"
   - "[[viscount-rittenhouse]]"
-last_updated: 2026-12-16
+last_updated: 2026-12-28
 ---
 # Csabai
 
 **Summary**: Populous world 1626 in Solo Sector Subsector J, ruled by Viscount Rittenhouse, marked by extreme stratification, corporate IT contract battles, and the arrest of Psalmist leader [[darlene-suitor|Darlene Suitor]].
 
-**Last updated**: 2026-12-16
+**Last updated**: 2026-12-28
 
 ---
 
@@ -74,6 +74,7 @@ On Days 92–93-1105, operations expanded into the terrestrial metropolis of [[b
 
 ## Related pages
 
+- [[csabai-visitors-compendium|Csabai — Visitor's Compendium]]
 - [[viscount-rittenhouse|Viscount Rittenhouse of Csabai]]
 - [[house-yetrina|House Yetrina]]
 - [[hortalez-et-cie|Hortalez et Cie]]

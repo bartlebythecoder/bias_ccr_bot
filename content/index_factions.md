@@ -21,6 +21,7 @@ title: "Factions, Houses & Megacorporations"
 - [[mooney-family|Mooney Family]]: Noble family of House Yetrina at Gemünden, holders of the ceramic stilts, receptive to psionics.
 - [[berry-family|Berry Family]]: Noble family of House Yetrina at Herzberg, weak off-world but very strongly loyal to the Duchess.
 - [[rancke-madsen-family|Rancke-Madsen Family]]: Noble family of House Yetrina at Sternberg, strong locally, cool toward the Court, anti-psionic.
+- [[madriel-family|Madriel Family]]: Noble family of House Yetrina holding the Imperial representation of Arico El Nuevo.
 - [[commonwealth-states-of-sanlucar|Commonwealth States of Sanlucar]]: Sovereign government on Sanlucar formed by the Aridush coalition.
 - [[the-banks|The Banks]]: Ruling financial oligopoly of Romentino exercising executive governance, policing, and arrest authority.
 - [[valentian-republic|Valentian Republic]]: Former governing power on Sanlucar overthrown in 1105.

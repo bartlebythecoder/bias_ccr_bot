@@ -9,13 +9,13 @@ sources:
   - "[[news-1105-vol-5.1]]"
   - "[[ruby-refinery-heist]]"
   - "[[news-1105-vol-10]]"
-last_updated: 2026-10-13
+last_updated: 2026-12-28
 ---
 # Marcolandia
 
 **Summary**: Small airless icy rock moon 1425 orbiting gas giant Vilnohirsk, housing 700,000 residents in subterranean cities, balkanized into Ouro and Paraty states, extracting super-metals.
 
-**Last updated**: 2026-10-13
+**Last updated**: 2026-12-28
 
 ---
 
@@ -43,6 +43,7 @@ Marcolandia (1425) carries the UWP designation C2000577-A ([[news-1105-vol-5.1|N
 
 ## Related pages
 
+- [[marcolandia-visitors-compendium|Marcolandia — Visitor's Compendium]]
 - [[ruby-refinery-heist|Ruby Refinery Heist]]
 - [[youst-refining|Youst Refining]]
 - [[hexham-mining|Hexham Mining]]

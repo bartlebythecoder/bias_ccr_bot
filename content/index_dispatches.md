@@ -29,6 +29,9 @@ title: "News Dispatches & Reference Dossiers"
 ## In-World Documents
 
 - [[kidderminster-visitors-compendium|Kidderminster — Visitor's Compendium]]: Travellers Aid Society pamphlet for visitors to the subsector capital — the world in plain terms, the eleven cities, the rank ladder, trade and the capital.
+- [[arico-visitors-compendium|Arico — Visitor's Compendium]]: Travellers Aid Society pamphlet for visitors to the Arico belt — the system in plain terms, Freeport and its districts, the belt settlements, the law, the corporations, and notes added by Isaiah and the BIAS CCR computer.
+- [[csabai-visitors-compendium|Csabai — Visitor's Compendium]]: Travellers Aid Society pamphlet for visitors to Csabai — a breathable, wealthy world of orbital and grav cities, its seven great cities, the Administrative Directorate, the Irklan, and notes added by Isaiah.
+- [[marcolandia-visitors-compendium|Marcolandia — Visitor's Compendium]]: Travellers Aid Society pamphlet for visitors to Marcolandia — an airless ice moon of Vilnohirsk, its lava-tube cities, the states of Ouro and Paraty, the super-metal trade, and notes added by Isaiah.
 
 ## Reference Dossiers
 

@@ -36,6 +36,9 @@ Arico El Nuevo (commonly referred to as **Arico**) is an inhabited world located
 - [[incubu|Incubu Asteroid Colony]]: House Ilethian-sponsored research asteroid.
 - [[dark-crescent|Dark Crescent]]: Lawless outer fringe of the belt, home to [[eternity-station|Eternity Station]].
 
+## Visitor's Compendium
+- **[[arico-visitors-compendium|Arico — Visitor's Compendium]]**: Travellers Aid Society pamphlet for visitors to the Arico belt — the system in plain terms, Freeport and its districts, the belt settlements, the law, the corporations, and notes added by [[isaiah|Isaiah]] and the BIAS CCR computer.
+
 ## Destination for Psionic Healing
 Following their victory at the [[foust-refinery|Foust Refinery]] on [[marcolandia|Marcolandia]], the crew of [[bias-ccr|BIAS CCR]] set course aboard the [[raconteur|Raconteur]] for Arico El Nuevo in the hope of finding medical and psychiatric treatment for the lingering psionic madness affecting both [[sarik|Sarik]] and [[isambard|Isambard]] (Sessions 31–32).
 
