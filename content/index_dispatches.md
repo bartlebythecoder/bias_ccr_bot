@@ -32,6 +32,7 @@ title: "News Dispatches & Reference Dossiers"
 - [[arico-visitors-compendium|Arico — Visitor's Compendium]]: Travellers Aid Society pamphlet for visitors to the Arico belt — the system in plain terms, Freeport and its districts, the belt settlements, the law, the corporations, and notes added by Isaiah and the BIAS CCR computer.
 - [[csabai-visitors-compendium|Csabai — Visitor's Compendium]]: Travellers Aid Society pamphlet for visitors to Csabai — a breathable, wealthy world of orbital and grav cities, its seven great cities, the Administrative Directorate, the Irklan, and notes added by Isaiah.
 - [[marcolandia-visitors-compendium|Marcolandia — Visitor's Compendium]]: Travellers Aid Society pamphlet for visitors to Marcolandia — an airless ice moon of Vilnohirsk, its lava-tube cities, the states of Ouro and Paraty, the super-metal trade, and notes added by Isaiah.
+- [[la-libertad-visitors-compendium|La Libertad — Visitor's Compendium]]: Restricted Travellers Aid Society compendium for the interdicted system of La Libertad (0926) — the public X000000-0 record, the classified D000316-9 survey, the binary system, its belts, Theta and the beambats, and a restricted section on Vargholm, Spiderweb and the patrols.
 
 ## Reference Dossiers
 

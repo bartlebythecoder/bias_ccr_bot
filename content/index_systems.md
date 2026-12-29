@@ -32,7 +32,9 @@ title: "Systems, Geography & Stations"
 - [[sanlucar-de-barram|Sanlucar de Barram]]: Arid gas-mining moon system (1022) site of the Commonwealth government, pressure crystal trade, and equipment shortages.
 - [[mirassol|Mirassol]]: Frigid, low-oxygen moon in Romentino system hosting K.C. Station, Mursa ecology, and Ancient pyramid.
 - [[tutin|Tutin]]: One of two breathable worlds in the subsector (1624), a Kidderminster-run nature reserve with a small permanent population.
-- [[la-libertad|La Libertad]]: Interdicted system (0926) and 300,000-year-old war-debris belt, site of the Battle of Liberty and a graveyard of shipwrecks.
+- [[la-libertad|La Libertad]]: Interdicted system (0926), public record `X000000-0` — a 300,000-year-old war-debris belt, site of the Battle of Liberty and a graveyard of shipwrecks.
+- [[theta|Theta]]: Large silvery-white gas giant of La Libertad (orbit 6), hazardous to skim, with an ice moon and a methane-lake moon.
+- [[vargholm|Vargholm]]: Tukera mining installation on a 200 km metallic asteroid in La Libertad — about 5,000 workers from the disgraced Hessian families.
 
 ---
 

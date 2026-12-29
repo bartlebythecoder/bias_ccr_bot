@@ -5,16 +5,16 @@ world: "Arico El Nuevo"
 hex: "1324"
 uwp: "A000655-C"
 publisher: "Travellers Aid Society"
-last_updated: 2026-12-28
+last_updated: 2026-12-29
 ---
 
 # ARICO EL NUEVO
 
 **Summary**: Travellers Aid Society pamphlet for visitors to the Arico belt — the system in plain terms, the Freeport Torus and its districts, the belt settlements, the law, the corporations, and the notes added by Isaiah and the BIAS CCR computer.
 
-**Visitor's Compendium** — Solo 6 Subsector J · Hex 1324 · The Belt
+**Visitor's Compendium** — Solo 6 Subsector J Â· Hex 1324 Â· The Belt
 
-`A000655-C` — Class A starport · TL 12 · Travel Zone Green
+`A000655-C` — Class A starport Â· TL 12 Â· Travel Zone Green
 
 Published by the Travellers Aid Society
 
@@ -27,7 +27,7 @@ Published by the Travellers Aid Society
 
 | Mean Temp | Gravity | Working Day | Population |
 | :--- | :--- | :--- | :--- |
-| −154 °C | Varies by settlement | No day | 8 million |
+| âˆ’154 Â°C | Varies by settlement | No day | 8 million |
 
 Arico El Nuevo is not a world. It is a **belt** — a wide ring of rock and metal in the fifth orbit of a single orange K0 star, and everything the people of Arico call "the ground" is either an asteroid with a habitat bolted into it or a habitat that was never an asteroid at all. Eight million people live out here, and almost none of them live on a planet, because there is no planet to live on.
 
@@ -57,7 +57,7 @@ Settlement in the system takes three forms:
 | Bases | None | Berthing | Cr 1,000 weekly |
 
 > [!note] Added Note — BIAS CCR Computer
-> The system has **no navy of its own**. Patrol is provided by the Duchess's Subsector Navy, known throughout the belt as the **Red Shirts**. In practice this means Arico's law enforcement has an orbital arm it does not own, answering to Kidderminster rather than to Freeport. A ship that runs foul of the belt authorities may find itself answering to the subsector capital instead. *(Added 2026-12-28.)*
+> The system has **no navy of its own**. Patrol is provided by the Duchess's Subsector Navy, known throughout the belt as the **Red Shirts**. In practice this means Arico's law enforcement has an orbital arm it does not own, answering to Kidderminster rather than to Freeport. A ship that runs foul of the belt authorities may find itself answering to the subsector capital instead. *(Added 184-1105.)*
 
 ### Atmosphere and Life
 
@@ -69,7 +69,7 @@ Life in the belt is imported and deliberate:
 - The **bubble worlds** of Lexington, Shackleton and Geodis keep limited animal life, mostly for fresh food or for pets.
 
 > [!note] Added Note — Isaiah
-> The animals in the Torus are not decoration. They are the reason a person can live there for years without going strange. On the rock habitats you can feel the absence — no insects, no birds, nothing moving that was not built. I did not know what I was missing until I was somewhere that had it. *(Added 2026-12-28.)*
+> The animals in the Torus are not decoration. They are the reason a person can live there for years without going strange. On the rock habitats you can feel the absence — no insects, no birds, nothing moving that was not built. I did not know what I was missing until I was somewhere that had it. *(Added 184-1105.)*
 
 ---
 
@@ -77,12 +77,12 @@ Life in the belt is imported and deliberate:
 
 Eight million people, one hundred per cent of them urban by the Survey Office's reckoning — every asteroid installation, however small, counts as a city. Five settlements are large enough to be called major cities and between them hold about 2.3 million people. The rest are scattered across the belt in rocks with names nobody outside the belt has heard.
 
-### Freeport — POP. 1,045,200 · CAPITAL
+### Freeport — POP. 1,045,200 Â· CAPITAL
 
 The capital of Arico and the largest habitat in the system: a 20-kilometre Stanford Torus, its living ring 1.4 km wide and 60 km in circumference, holding just over a million people. Freeport is where the starport is, where the corporate head offices are, where the banks are, and where the belt goes for its leave. It is the technological and economic heart of the system, and everything that happens in the belt of any consequence is decided in its towers or paid for in its casinos.
 
 > [!note] Added Note — BIAS CCR Computer
-> The Torus celebrated its centennial on 042-1105 — one hundred years of continuous habitation, marked with lavish festivities and heavy security for elite off-world visitors. Treat any claim that Freeport is "old" with care: a century is young for a city and the residents know it. *(Added 2026-12-28.)*
+> The Torus celebrated its centennial on 042-1105 — one hundred years of continuous habitation, marked with lavish festivities and heavy security for elite off-world visitors. Treat any claim that Freeport is "old" with care: a century is young for a city and the residents know it. *(Added 184-1105.)*
 
 ### The Districts of Freeport
 
@@ -104,9 +104,6 @@ The capital of Arico and the largest habitat in the system: a 20-kilometre Stanf
 
 **Payback** is the fifth major city, in the same size band as the bubble worlds. It is the one major settlement a visitor is least likely to be sent to and least likely to be told about.
 
-> [!tip] Added Note — Isaiah
-> If you are invited to a bubble world, go. They are quiet, they have weather that is not a ventilation schedule, and nobody there is trying to sell you anything. It is the closest thing to a garden in this system. *(Added 2026-12-28.)*
-
 ### Corporate and Research Holdings
 
 - **[[suliman|Suliman]]** — the Wu-Ketai mining and research asteroid, about seventy thousand people. See the warning below.
@@ -116,7 +113,7 @@ The capital of Arico and the largest habitat in the system: a 20-kilometre Stanf
 > [!warning] Added Note — BIAS CCR Computer — Suliman
 > Suliman is Wu-Ketai's flagship facility and a closed corporate settlement. Working conditions are draconian, communications are monitored, and the residential tunnels (**The Warrens**) are under pervasive electronic tracking with armed rapid-response security. An exclusive upper sector (**Apex Zenith**) is accessible only through corporate checkpoints or a broker.
 >
-> On 212-1105 the Subsector and Imperial authorities each opened an investigation into Wu-Ketai following an independent journalist's report on illegal experiments at Suliman. The company denies everything. Visitors with any corporate connection should assume they are recorded from the moment they dock. *(Added 2026-12-28.)*
+> On 212-1105 the Subsector and Imperial authorities each opened an investigation into Wu-Ketai following an independent journalist's report on illegal experiments at Suliman. The company denies everything. Visitors with any corporate connection should assume they are recorded from the moment they dock. *(Added 184-1105.)*
 
 ### The Dark Crescent
 
@@ -144,7 +141,7 @@ The Society's entry for Eternity Station is one line: *an uncertified habitat in
 >
 > The oxygen tax is not a metaphor and the pass is not paperwork. If your pass expires you do not get a fine. You get The Choke. Decide before you dock how long you are staying and who is paying.
 >
-> The station went into **general strike on 131-1105**, called by union head Reidmar after the Stratemeyers executed hostages, and all starship docking and transit stopped. It **ended on 134-1105**, the day the Stratemeyer leadership was decapitated and the syndicate broken. Docking and transit have resumed. *(Added 2026-12-28.)*
+> The station went into **general strike on 131-1105**, called by union head Reidmar after the Stratemeyers executed hostages, and all starship docking and transit stopped. It **ended on 134-1105**, the day the Stratemeyer leadership was decapitated and the syndicate broken. Docking and transit have resumed. *(Added 184-1105.)*
 
 ---
 
@@ -160,7 +157,7 @@ The belt is the least hidebound place in the subsector. Its culture is open-mind
 A large part of living in the belt is learning **Arico Gesturing** — a silent sign language used every day by residents. Spoken language is used when required, but anything that can be signed quickly, without extraneous words, is expected to be signed. What began as a practical shortcut for working in difficult conditions is now an important part of Arico culture, and a visitor who does not sign will find conversations happening around them in silence.
 
 > [!note] Added Note — Isaiah
-> Learn four signs before you arrive: *yes*, *no*, *wait*, and *how much*. They will get you through a market, a queue and a dockside argument without speaking to anyone. *(Added 2026-12-28.)*
+> Learn four signs before you arrive: *yes*, *no*, *wait*, and *how much*. They will get you through a market, a queue and a dockside argument without speaking to anyone. *(Added 184-1105.)*
 
 ### Government
 
@@ -171,11 +168,11 @@ That slowness is visible now. The layered structure has struggled to respond to 
 **Imperial representation.** The system's noble representative is **[[lady-carrington|Lady Carrington]]** of the [[madriel-family|Madriel family]], sworn to [[house-yetrina|House Yetrina]].
 
 > [!note] Added Note — BIAS CCR Computer
-> House Yetrina's interest in Arico is commercial as much as political. The subsector capital holds equity in Hortalez et Cie, which is Arico's largest corporate presence and Wu-Ketai's largest shareholder. A dispute on the belt tends to reach Kidderminster faster than a courier can carry it. *(Added 2026-12-28.)*
+> House Yetrina's interest in Arico is commercial as much as political. The subsector capital holds equity in Hortalez et Cie, which is Arico's largest corporate presence and Wu-Ketai's largest shareholder. A dispute on the belt tends to reach Kidderminster faster than a courier can carry it. *(Added 184-1105.)*
 
 ### Law and Order
 
-Arico's law profile reads **Weapons 7 · Economic 3 · Criminal 7 · Private 2 · Personal 5** — a moderate-to-low law level, and in practice a light one for a system this rich.
+Arico's law profile reads **Weapons 7 Â· Economic 3 Â· Criminal 7 Â· Private 2 Â· Personal 5** — a moderate-to-low law level, and in practice a light one for a system this rich.
 
 | Category | Level | In Plain Terms |
 | :--- | :--- | :--- |
@@ -199,8 +196,8 @@ The movement's stock on Arico has swung hard in 1105:
 | Date | Development | Estimated Influence |
 | :--- | :--- | :--- |
 | 170-1105 | The unmasking of financier Orslo Jollynn's criminal empire invigorated the populist movement, which used it as proof of the corruption of wealth. Participation surged to record levels. | Rising |
-| 212-1105 | A Freeport Psalmist leader was accused of financial irregularities, damaging the movement's standing on the station. | 5/6 → 4/6 |
-| 254-1105 | Psalmists worked with the authorities and ran a PR campaign to repair the damage. | 4/6 → 5/6 |
+| 212-1105 | A Freeport Psalmist leader was accused of financial irregularities, damaging the movement's standing on the station. | 5/6 â†’ 4/6 |
+| 254-1105 | Psalmists worked with the authorities and ran a PR campaign to repair the damage. | 4/6 â†’ 5/6 |
 
 ### Anti-Psionic Violence
 
@@ -213,7 +210,7 @@ The belt's ugliest current is its anti-psionic hysteria, which has escalated fro
 > Do not discuss psionic ability, telepathy or "readers" with anyone you do not know well. Do not carry anything that could be mistaken for psionic shielding or detection equipment where it can be seen. If you are psionically capable, keep it to yourself — and consider whether the belt is the place for you at all.
 
 > [!note] Added Note — BIAS CCR Computer
-> The 130-1105 riot killed a woman and her daughter, and the authorities killed three of the mob in turn. Both sets of deaths are being counted by different people, and both counts are being used politically. Treat any account of that night, including this one, as partial. *(Added 2026-12-28.)*
+> The 130-1105 riot killed a woman and her daughter, and the authorities killed three of the mob in turn. Both sets of deaths are being counted by different people, and both counts are being used politically. Treat any account of that night, including this one, as partial. *(Added 184-1105.)*
 
 ---
 
@@ -255,7 +252,7 @@ The starport is **Class A**, sited on Freeport: refined fuel, full overhaul, and
 There is no road, no rail and no canal. Movement between the belt's settlements is by **in-system ship or shuttle**, and the distances are real — the belt is wide, and a run from Freeport to the outer settlements takes days.
 
 > [!tip] Added Note — Isaiah
-> Book your berth before you book anything else. On the belt the ship is the schedule, and a missed berth costs you a week of station prices. If you are going out to the Dark Crescent, arrange your return before you leave, not after. *(Added 2026-12-28.)*
+> Book your berth before you book anything else. On the belt the ship is the schedule, and a missed berth costs you a week of station prices. If you are going out to the Dark Crescent, arrange your return before you leave, not after. *(Added 184-1105.)*
 
 ---
 
@@ -270,7 +267,7 @@ Arico is a company system in everything but name. Three banks control the system
 The banks are not merely lenders. Jollynn Trust was the official bank of the Starport Workers Union, and it refinanced three of the belt's casino companies — Landmark Casino Gaming, Lydia Casinos, and the Stardust Casino.
 
 > [!note] Added Note — BIAS CCR Computer — The Banking Boom
-> On 131-1105 Montanes Financial and Jollynn Trust both reported record quarterly profits and lowered loan-loss reserves. Tagarro Trust was the only major lender to fall short of analyst expectations. Hortalez et Cie, Ling Standard Products and Tukera Lines are all traded on the Arico exchange, and it moves on subsector news as much as on local results. *(Added 2026-12-28.)*
+> On 131-1105 Montanes Financial and Jollynn Trust both reported record quarterly profits and lowered loan-loss reserves. Tagarro Trust was the only major lender to fall short of analyst expectations. Hortalez et Cie, Ling Standard Products and Tukera Lines are all traded on the Arico exchange, and it moves on subsector news as much as on local results. *(Added 184-1105.)*
 
 ---
 
@@ -285,7 +282,7 @@ Organised crime in Arico concentrates in two places: the Jonestown entertainment
 **The Zero-G Vipers** — led by "Serpent" Rix, younger and more volatile, more interested in respect and territory than in business. The Vipers hold the grittier, older, labyrinthine parts of Jonestown near the industrial zones and secondary ports, and they keep trying to muscle into the cartel's prime locations. They sell cheaper street drugs, including locally synthesised variants bought from independent smugglers or taken by hijacking cartel shipments, and they run muggings, bar fights and small heists. They also sell information — particularly about Primero Cartel movements — to anyone who pays. The two gangs are locked in constant skirmish and sabotage.
 
 > [!warning] Added Note — BIAS CCR Computer — Jonestown
-> In late 1105 the Vipers expanded aggressively, establishing a fortified clubhouse at **Cafe Dimitri** in Jonestown. On 132-1105 three men were found executed there. The Vipers and the Cartel are not the only people watching Jonestown, and not the only people with guns in it. *(Added 2026-12-28.)*
+> In late 1105 the Vipers expanded aggressively, establishing a fortified clubhouse at **Cafe Dimitri** in Jonestown. On 132-1105 three men were found executed there. The Vipers and the Cartel are not the only people watching Jonestown, and not the only people with guns in it. *(Added 184-1105.)*
 
 ### The Regional Organisations
 
@@ -296,15 +293,15 @@ Organised crime in Arico concentrates in two places: the Jonestown entertainment
 > [!danger] Added Note — BIAS CCR Computer — The Jollynn Affair
 > On 134-1105 the financier and Jollynn Trust CEO **Marie Orslo Jollynn** was found executed at her private mansion. Investigators subsequently established that she had been the clandestine head of the Stratemeyer Syndicate, directing operations through her bank's president to field commanders in the Dark Crescent.
 >
-> The consequences were immediate. Jollynn Trust's shares and reputation collapsed. The Psalmist movement used the scandal as proof of the corruption of wealth and celebrity, and participation surged to record levels across Freeport and the belt. Authorities had made no arrest as of 212-1105 and believe the killers were professionals hired by a rival cartel, long since gone. *(Added 2026-12-28.)*
+> The consequences were immediate. Jollynn Trust's shares and reputation collapsed. The Psalmist movement used the scandal as proof of the corruption of wealth and celebrity, and participation surged to record levels across Freeport and the belt. Authorities had made no arrest as of 212-1105 and believe the killers were professionals hired by a rival cartel, long since gone. *(Added 184-1105.)*
 
 ### Two Other Matters on the Belt
 
 > [!note] Added Note — BIAS CCR Computer — The Lost Wu-Ketai Facility
-> Underground rumour, unconfirmed and officially denied: an abandoned Wu-Ketai manufacturing facility, said to have used illegal Ancient artifacts to build an autonomous super-AI tasked with constructing security robots. The warehouse is said to hold stockpiles of illicit Ancient relics, which would face summary orbital destruction by Imperial Navy forces if discovered. Treat this as rumour. Treat the people who believe it as dangerous. *(Added 2026-12-28.)*
+> Underground rumour, unconfirmed and officially denied: an abandoned Wu-Ketai manufacturing facility, said to have used illegal Ancient artifacts to build an autonomous super-AI tasked with constructing security robots. The warehouse is said to hold stockpiles of illicit Ancient relics, which would face summary orbital destruction by Imperial Navy forces if discovered. Treat this as rumour. Treat the people who believe it as dangerous. *(Added 184-1105.)*
 
 > [!note] Added Note — BIAS CCR Computer — The Sabrina Tour
-> The Kidderminster pop star Sabrina was scheduled to visit Freeport from around 145-1105 for a two-week stay under Duchess Margaret's Cultural Exchange Tour, with at least one high-profile performance in the Torus. Expect crowds, security, and a spike in prices. *(Added 2026-12-28.)*
+> The Kidderminster pop star Sabrina was scheduled to visit Freeport from around 145-1105 for a two-week stay under Duchess Margaret's Cultural Exchange Tour, with at least one high-profile performance in the Torus. Expect crowds, security, and a spike in prices. *(Added 184-1105.)*
 
 ---
 
@@ -343,6 +340,6 @@ Arico is not a capital system and does not pretend to be. It is the subsector's 
 
 ---
 
-*Published by the Travellers Aid Society · Solo 6 · Subsector J · 1324 · Annotated copy — BIAS CCR*
+*Published by the Travellers Aid Society Â· Solo 6 Â· Subsector J Â· 1324 Â· Annotated copy — BIAS CCR*
 
-**Related:** [[arico-el-nuevo|Arico El Nuevo]] · [[freeport|Freeport]] · [[arico-banks|Arico Banks]] · [[arico-gangs|Gangs of Arico]] · [[dark-crescent|Dark Crescent]] · [[eternity-station|Eternity Station]] · [[suliman|Suliman]] · [[psalm-134|Psalm 134]] · [[hortalez-et-cie|Hortalez et Cie]] · [[wu-ketai|Wu-Ketai]]
+**Related:** [[arico-el-nuevo|Arico El Nuevo]] Â· [[freeport|Freeport]] Â· [[arico-banks|Arico Banks]] Â· [[arico-gangs|Gangs of Arico]] Â· [[dark-crescent|Dark Crescent]] Â· [[eternity-station|Eternity Station]] Â· [[suliman|Suliman]] Â· [[psalm-134|Psalm 134]] Â· [[hortalez-et-cie|Hortalez et Cie]] Â· [[wu-ketai|Wu-Ketai]]

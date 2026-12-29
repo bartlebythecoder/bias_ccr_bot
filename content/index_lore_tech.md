@@ -62,6 +62,7 @@ title: "Lore, Technology, Science & Relics"
 ## Historical Events & Crises
 
 - [[battle-of-liberty|Battle of Liberty]]: Decisive 1069 fleet engagement that stopped House Gaval; La Libertad remains an interdicted graveyard.
+- [[beambats|Beambats]]: Crystalline vacuum-dwelling collectors native to La Libertad — sharp-edged, laser-emitting, and drawn to refined metal hulls.
 - [[hessian-revolt|Hessian Revolt]]: 11th-Century secessionist rebellion launched by House Gaval against the Kidderminster subsector.
 - [[imperial-timeline|Imperial History Timeline]]: Master chronological history of Sector Solo-6 from Emigration Wave 0 through the 1105 crises.
 - [[ruby-refinery-heist|Ruby Refinery Heist]]: Armed mercenary theft of rare super-metal containers from Marcolandia in 1104.
